@@ -16,6 +16,10 @@ export interface Props {
   structuredData?: object | object[];
   /** Keep this page out of search results (e.g. the 404 page). */
   noindex?: boolean;
+  /** Absolute URL of a social share image (ideally 1200×630). Omit for a text-only card. */
+  ogImage?: string;
+  /** Open Graph object type; blog guides can pass "article". */
+  ogType?: 'website' | 'article';
 }
 
 const {
@@ -26,7 +30,11 @@ const {
   hreflangAlternates = [],
   structuredData,
   noindex = false,
+  ogImage,
+  ogType = 'website',
 } = Astro.props;
+
+const metaDescription = description || "Professional image processing tools";
 
 // Get the canonical URL. With build.format 'file', Astro.url.pathname ends in
 // ".html" at build time (e.g. /blogs/foo.html), but the site serves clean URLs
@@ -59,7 +67,7 @@ const schemas = [
   <meta charset="utf-8" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content={description || "Professional image processing tools"} />
+  <meta name="description" content={metaDescription} />
   {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={finalCanonicalURL} />}
   <link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="alternate" type="text/markdown" href="/llms.txt" />
@@ -71,14 +79,32 @@ const schemas = [
     <link rel="alternate" hreflang={alt.lang} href={alt.href} />
   ))}
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-432HWBTEC5"></script>
-		<script is:inline>
-		  window.dataLayer = window.dataLayer || [];
-		    function gtag(){dataLayer.push(arguments);}
-			  gtag('js', new Date());
+  {/* Social share previews (WhatsApp, Facebook, X, LinkedIn, chat apps) */}
+  <meta property="og:site_name" content="Resize-It" />
+  <meta property="og:type" content={ogType} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={metaDescription} />
+  <meta property="og:url" content={finalCanonicalURL} />
+  {ogImage && <meta property="og:image" content={ogImage} />}
+  <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={metaDescription} />
+  {ogImage && <meta name="twitter:image" content={ogImage} />}
 
-			    gtag('config', 'G-432HWBTEC5');
-				</script>
+  {/* Google Analytics: only on the production host, so local dev, LAN and
+      *.pages.dev preview visits don't pollute the data. */}
+  <script is:inline>
+    if (location.hostname === 'www.resize-it.com') {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ window.dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-432HWBTEC5');
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-432HWBTEC5';
+      document.head.appendChild(ga);
+    }
+  </script>
   <title>{title}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
