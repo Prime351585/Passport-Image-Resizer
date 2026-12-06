@@ -92,9 +92,11 @@ const schemas = [
   {ogImage && <meta name="twitter:image" content={ogImage} />}
 
   {/* Google Analytics: only on the production host, so local dev, LAN and
-      *.pages.dev preview visits don't pollute the data. */}
+      *.pages.dev preview visits don't pollute the data. Also skipped for
+      automated browsers (headless Chrome, Selenium, Puppeteer set
+      navigator.webdriver), which caused zero-engagement bot sessions. */}
   <script is:inline>
-    if (location.hostname === 'www.resize-it.com') {
+    if (location.hostname === 'www.resize-it.com' && !navigator.webdriver) {
       window.dataLayer = window.dataLayer || [];
       window.gtag = function(){ window.dataLayer.push(arguments); };
       gtag('js', new Date());
