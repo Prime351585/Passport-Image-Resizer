@@ -1,30 +1,164 @@
 {
-  "meta_title": "Free YouTube Image Resizer | Resize to 1280x720 px Online",
-  "meta_description": "Resize your images instantly to fit YouTube standard sizes. Change size to exact 1280x720 px (16:9) online. 100% private and secure.",
-  "h1": "Free YouTube Image Resizer",
-  "subtitle": "Scale your photos perfectly for YouTube. Resize to exact 1280x720 px (16:9) instantly with no quality loss.",
+  "meta_title": "Resize Image to YouTube Thumbnail Size (3840x2160)",
+  "meta_description": "Resize any image to a 3840 × 2160 px, 16:9 YouTube thumbnail, with no stretching. Batch resize with ZIP download. Processed in your browser, never uploaded.",
+  "h1": "Resize Image for a YouTube Thumbnail",
+  "subtitle": "Turn a photo or screenshot into a 3840 × 2160 px, 16:9 thumbnail without stretching it. Your image is processed in your browser and never uploaded.",
   "tool_workspace": {
-    "h2": "Interactive YouTube Resizing Studio",
-    "description": "Upload your file to resize to official YouTube specs. Processed locally in your browser.",
-    "spec_badge": "1280 x 720 px",
-    "spec_ratio": "Ratio: 16:9"
+    "h2": "Resize to 3840 × 2160 px",
+    "description": "Add one or more images. Each is cropped from the centre to 16:9 and scaled to 3840 × 2160 px.",
+    "spec_badge": "3840 x 2160 px",
+    "spec_ratio": "Ratio: 16:9",
+    "features_list": [
+      "Starts at 3840 × 2160 px with no stretching",
+      "Several images at once, downloaded as a ZIP",
+      "JPG, PNG and WebP up to 20 MB each",
+      "No upload, no sign-up, no watermark"
+    ]
   },
   "how_to": {
-    "title": "How to Resize for YouTube Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select your JPG, PNG, or WebP. The file loads in client-side memory instantly.",
-    "step2_title": "2. Select Preset size",
-    "step2_text": "The width and height fields lock automatically to 1280x720 px.",
-    "step3_title": "3. Fit or Stretch Option",
-    "step3_text": "Choose whether to stretch the image to fit, pad the background, or crop the edges.",
-    "step4_title": "4. Download Resized Image",
-    "step4_text": "Click 'Resize' and download your perfectly scaled YouTube file."
+    "title": "How to resize an image for a YouTube thumbnail",
+    "step1_title": "1. Add your image",
+    "step1_text": "Select or drag in a JPG, PNG or WebP. It opens in your browser; nothing is uploaded.",
+    "step2_title": "2. Check the size",
+    "step2_text": "Width and height are already set to 3840 × 2160 px, and the method is Fill, so the picture is never stretched.",
+    "step3_title": "3. Choose how to fit it",
+    "step3_text": "Keep Fill to crop the overflow from the centre, or pick Fit to add white bars instead of cropping.",
+    "step4_title": "4. Download",
+    "step4_text": "Click the resize button and download the thumbnail. Several images come back as one ZIP file."
   },
+  "requirements": {
+    "h2": "YouTube thumbnail requirements",
+    "intro": "What YouTube Help says about custom thumbnails for videos, next to what this page produces.",
+    "rows": [
+      {
+        "label": "Recommended resolution",
+        "value": "3840 × 2160 px for videos (2160 × 3840 px for Shorts)"
+      },
+      {
+        "label": "Minimum size",
+        "value": "640 px wide for videos (640 px tall for Shorts)"
+      },
+      {
+        "label": "Aspect ratio",
+        "value": "16:9 for videos, 9:16 for Shorts"
+      },
+      {
+        "label": "File formats",
+        "value": "Image formats such as JPG or PNG"
+      },
+      {
+        "label": "Maximum file size",
+        "value": "50 MB on a computer; on mobile, 50 MB for video thumbnails and 10 MB for podcasts"
+      },
+      {
+        "label": "This page makes",
+        "value": "3840 × 2160 px, 16:9 (YouTube's recommended size)"
+      }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "3840 × 2160 px is the size YouTube recommends, and it meets the 16:9 ratio and 640 px minimum width.",
+      "If your source image is smaller than 3840 × 2160 px, it is enlarged, and enlarging does not add detail. Any smaller 16:9 size that is at least 640 px wide, such as 1920 × 1080, also meets YouTube's rules: type it into the width and height fields if you want a smaller file.",
+      "Shorts thumbnails are vertical. For a Shorts thumbnail, enter 2160 × 3840 or crop at 9:16 with the image cropper."
+    ],
+    "sources_label": "Source:",
+    "sources": [
+      {
+        "label": "YouTube Help: Add custom thumbnails",
+        "url": "https://support.google.com/youtube/answer/72431"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Why 3840 × 2160 px",
+      "paragraphs": [
+        "YouTube asks for a 16:9 thumbnail at least 640 px wide and recommends 3840 × 2160 px, so that is what this page makes. It keeps your thumbnail sharp on large TV and desktop screens.",
+        "A thumbnail is mostly seen small, in search results and next to other videos, so a clean, well-cropped image matters more than raw resolution. If your source is small, a 4K file will not look sharper than the original; a smaller 16:9 size such as 1920 × 1080 gives a lighter file with the same look."
+      ]
+    },
+    {
+      "h2": "When your image is not 16:9",
+      "paragraphs": [
+        "Phone photos are often 4:3 or tall 9:16, so they do not match a 16:9 thumbnail. The resizer gives you three ways to handle that:"
+      ],
+      "list": [
+        "Fill (the default here): the image is enlarged to cover 3840 × 2160 and the overflow is cut off equally from both sides. Nothing is stretched.",
+        "Fit: the whole image is kept and white bars fill the gaps.",
+        "Exact: the image is squeezed to 3840 × 2160. This distorts faces and text, so use it only if the source is already close to 16:9."
+      ]
+    },
+    {
+      "h2": "Choosing what stays in the frame",
+      "paragraphs": [
+        "Fill always crops from the centre. If your subject is off to one side, use the YouTube thumbnail cropper instead: you drag a 16:9 box over the part you want and it is saved at 3840 × 2160 px.",
+        "Keep important text and faces away from the bottom-right corner, where YouTube shows the video length on top of the thumbnail."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "YouTube Photo Resizer FAQs",
-    "q1": "Will my resized image stretch or distort?",
-    "a1": "No. By using standard aspect ratios and padding options, the resizer keeps your photos perfectly proportioned.",
-    "q2": "Are my images secure?",
-    "a2": "Yes. No files are uploaded to external servers. All operations happen in JavaScript on your device's browser."
+    "h2": "YouTube thumbnail resizer: common questions",
+    "items": [
+      {
+        "q": "What size should a YouTube thumbnail be?",
+        "a": "YouTube Help recommends 3840 × 2160 px for videos, with a 16:9 aspect ratio and a minimum width of 640 px. This page makes 3840 × 2160 px."
+      },
+      {
+        "q": "Why does YouTube reject my thumbnail?",
+        "a": "Check three things against YouTube Help: the file is an image format such as JPG or PNG, it is under the size limit (50 MB on a computer), and it is at least 640 px wide. If the custom thumbnail option is missing altogether, that is an account setting on YouTube, not a problem with the image."
+      },
+      {
+        "q": "Will my image be cropped or stretched?",
+        "a": "It will not be stretched. In the default Fill mode the image is scaled to cover 16:9 and the edges that stick out are trimmed equally. Choose Fit if you would rather keep the whole picture with white bars."
+      },
+      {
+        "q": "My screenshot is already 1920 × 1080. Do I need to resize it?",
+        "a": "No. 1920 × 1080 is already 16:9 and wider than 640 px, so YouTube accepts it as it is. Resizing it here makes it 3840 × 2160, YouTube's recommended size, but enlarging does not add detail."
+      },
+      {
+        "q": "Can I resize several thumbnails at once?",
+        "a": "Yes. Add several images and they are all resized to 3840 × 2160 px with the same settings, then downloaded together as a ZIP file."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Crop: YouTube thumbnail",
+        "href": "/crop/youtube-thumbnail",
+        "text": "Choose the 16:9 area yourself"
+      },
+      {
+        "label": "Resize: Instagram post",
+        "href": "/resize/instagram-post",
+        "text": "1080 × 1080 px square"
+      },
+      {
+        "label": "Resize: Facebook cover",
+        "href": "/resize/facebook-cover",
+        "text": "851 × 315 px"
+      },
+      {
+        "label": "Resize: Pinterest Pin",
+        "href": "/resize/pinterest-pin",
+        "text": "1000 × 1500 px, 2:3"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Any size in px, %, cm, mm or inches"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Make the file smaller in KB"
+      }
+    ]
   }
 }

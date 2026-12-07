@@ -86,6 +86,10 @@ export default function PDFMergeToolContainer({ className = '' }: { className?: 
         });
 
         const pdf = await PDFDocument.load(arrayBuffer, { ignoreEncryption: true });
+        if (pdf.isEncrypted) {
+          alert(`"${file.name}" is password-protected, so it cannot be merged here. Remove the password first, then try again.`);
+          return;
+        }
         const copiedPages = await mergedPdf.copyPages(pdf, pdf.getPageIndices());
         copiedPages.forEach((page) => mergedPdf.addPage(page));
       }

@@ -1,39 +1,29 @@
 {
-  "meta_title": "How to Lighten a Photo | Free Image Brightener",
-  "meta_description": "Learn how to lighten a photo online. Brighten dark images, fix underexposure, and enhance lighting instantly and securely in your browser.",
-  "h1": "How to Lighten a Photo",
-  "subtitle": "Easily brighten dark images or fix underexposed photos. Adjust the brightness intensity and download your enhanced photos instantly.",
+  "meta_title": "Lighten a Photo Online: Brighten Images Free | Resize-It",
+  "meta_description": "Brighten a dark photo, or darken one that is too bright, with one slider. Batch edit and download a ZIP. Runs in your browser; nothing is uploaded, no sign-up.",
+  "h1": "Lighten a Photo Online",
+  "subtitle": "Brighten dark photos, or darken ones that are too bright, with a single slider. Edit one image or a batch. Everything runs in your browser, so your photos are never uploaded.",
   "tool_workspace": {
-    "h2": "Interactive Image Lightener",
-    "description": "Upload your dark photos and use the intensity slider to brighten them instantly.",
+    "h2": "Lighten your photos",
+    "description": "Add your photos, set the brightness, then click the apply button to download.",
     "features_list": [
-      "Custom Brightness Slider",
-      "Batch Image Lightening",
-      "Zero Server Uploads (100% Privacy)"
+      "Brighten or darken (0 to 200%)",
+      "Batch editing with ZIP download",
+      "Keeps the original format",
+      "Processed in your browser, never uploaded",
+      "No sign-up, no watermark"
     ]
   },
   "requirements": {
     "h2": "How the brightness slider works",
     "intro": "The slider multiplies the brightness of every pixel. 100% leaves the image unchanged, values above 100% make it lighter, and values below 100% make it darker.",
     "rows": [
-      {
-        "label": "100%",
-        "value": "No change."
-      },
-      {
-        "label": "120–150%",
-        "value": "Good for slightly underexposed photos taken indoors or in shade. 150% is the starting value."
-      },
-      {
-        "label": "150–200%",
-        "value": "For very dark images. Bright areas such as sky or white walls can turn pure white and lose detail."
-      },
-      {
-        "label": "Below 100%",
-        "value": "Darkens the image, which helps with photos that are too bright or washed out."
-      }
+      { "label": "100%", "value": "No change." },
+      { "label": "120–150%", "value": "Good for slightly underexposed photos taken indoors or in shade. 150% is the starting value." },
+      { "label": "150–200%", "value": "For very dark images. Bright areas such as sky or white walls can turn pure white and lose detail." },
+      { "label": "Below 100%", "value": "Darkens the image, which helps with photos that are too bright or washed out. 0% is completely black." }
     ],
-    "notes_h3": "Tips for better results",
+    "notes_h3": "Tips for fixing a dark photo",
     "notes": [
       "Increase in small steps. If the brightest parts of the photo turn plain white, go back down a little.",
       "Very dark night photos also contain noise; brightening makes the noise more visible.",
@@ -47,31 +37,85 @@
   "how_to": {
     "title": "How to lighten a photo",
     "step1_title": "1. Add your photos",
-    "step1_text": "Select or drag in one or more JPG, PNG or WebP images. Nothing is uploaded.",
-    "step2_title": "2. Choose the brightness",
-    "step2_text": "Move the slider above 100% to lighten. Start around 120–150% and adjust.",
+    "step1_text": "Select, drag in or paste one or more JPG, PNG or WebP files, up to 20 MB each. They are processed in your browser and never uploaded.",
+    "step2_title": "2. Set the brightness",
+    "step2_text": "The slider starts at 150%. Move it up to brighten more, or below 100% to darken.",
     "step3_title": "3. Apply and download",
-    "step3_text": "Click the apply button. One photo downloads directly; several download as a ZIP with the same settings applied to all."
+    "step3_text": "Click the apply button. One photo downloads directly; several download together as a ZIP."
   },
+  "sections": [
+    {
+      "h2": "What this slider changes, and what it doesn't",
+      "paragraphs": [
+        "This is a simple brightness multiplier. Each pixel's value is multiplied by the setting, so 150% makes every pixel one and a half times as bright. Light areas therefore brighten more than dark ones, and pure black stays black. That keeps the image looking natural but means deep shadows only lift a little.",
+        "Photo editors often offer separate controls for exposure, contrast, shadows and highlights. This tool has one global slider only. It is quick for a photo that is evenly too dark or too bright. For a photo with a bright sky and a dark foreground, a full photo editor will do a better job."
+      ],
+      "table": {
+        "headers": ["Control", "What it does", "In this tool?"],
+        "rows": [
+          ["Brightness (multiply)", "Scales every pixel by the same factor", "Yes"],
+          ["Darken", "The same slider below 100%", "Yes"],
+          ["Contrast", "Pushes darks and lights further apart", "No"],
+          ["Shadows or highlights", "Lifts or lowers only the darkest or brightest parts", "No"],
+          ["Brighten one area", "Changes only part of the image", "No: the whole image is adjusted"]
+        ]
+      }
+    },
+    {
+      "h2": "Common uses",
+      "list": [
+        "Rescue an indoor or backlit photo that came out a little too dark.",
+        "Tone down a photo that is too bright or washed out by moving the slider below 100%.",
+        "Make a phone scan of a document look whiter. Paper that came out grey often looks cleaner at 120–150%; stop before the text starts to fade.",
+        "Apply the same correction to a whole set of photos taken in the same light, in one batch."
+      ]
+    }
+  ],
   "faq": {
     "h2": "Lightening photos: common questions",
     "items": [
       {
         "q": "How do I brighten a dark photo without losing detail?",
-        "a": "Use a moderate setting such as 120–150%. Higher values brighten shadows more, but already bright areas reach pure white and lose their detail."
+        "a": "Use a moderate setting such as 120–150%. Higher values brighten more, but already bright areas reach pure white and lose their detail."
       },
       {
         "q": "Can I make a photo darker instead?",
-        "a": "Yes. Move the slider below 100%."
+        "a": "Yes. Move the slider below 100%. At 0% the image is completely black."
+      },
+      {
+        "q": "Can I brighten only the face or only the background?",
+        "a": "No. The whole image is adjusted by the same amount. For local changes you need a photo editor with brushes or masks."
+      },
+      {
+        "q": "Is there a preview before downloading?",
+        "a": "Not yet. The effect is applied when you click the button. Try one photo first, then run the batch with the setting you like."
+      },
+      {
+        "q": "Does brightening reduce quality or change the file size?",
+        "a": "The width and height stay the same. JPG is saved at 92% quality, so the file size may change slightly. Strong brightening can turn bright areas plain white and make noise more visible."
+      },
+      {
+        "q": "Can I lighten a scanned document?",
+        "a": "Yes. A grey-looking scan often looks cleaner at around 120–150%. Check that thin text and signatures are still clear."
       },
       {
         "q": "Can I lighten many photos at once?",
-        "a": "Yes. Add several images and they are all brightened with the same setting and downloaded as a ZIP."
+        "a": "Yes. Add several images; they are all adjusted with the same setting and downloaded as a ZIP."
       },
       {
         "q": "Are my photos uploaded?",
-        "a": "No. The adjustment runs entirely in your browser."
+        "a": "No. The adjustment runs entirely in your browser. No account, no watermark."
       }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      { "label": "Change saturation", "href": "/saturate", "text": "Make colours richer or more muted." },
+      { "label": "Invert colours", "href": "/invert", "text": "Turn a photo into a negative." },
+      { "label": "Crop image", "href": "/crop", "text": "Remove distracting edges." },
+      { "label": "Resize image", "href": "/resize", "text": "Change the pixel size." },
+      { "label": "Compress image", "href": "/compress", "text": "Make the result smaller in KB." }
     ]
   }
 }

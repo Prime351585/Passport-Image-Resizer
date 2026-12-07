@@ -1,12 +1,12 @@
 {
-  "meta_title": "Ridimensionatore immagini YouTube gratuito | Ridimensiona a 1280x720 px Online",
-  "meta_description": "Ridimensiona istantaneamente le tue immagini per adattarle alle dimensioni standard di YouTube. Modifica le dimensioni online esattamente a 1280x720 px (16:9). 100% privato e sicuro.",
+  "meta_title": "Ridimensionatore immagini YouTube gratuito | Ridimensiona a 3840x2160 px Online",
+  "meta_description": "Ridimensiona istantaneamente le tue immagini per adattarle alle dimensioni standard di YouTube. Modifica le dimensioni online esattamente a 3840x2160 px (16:9). 100% privato e sicuro.",
   "h1": "Ridimensionatore di immagini YouTube gratuito",
-  "subtitle": "Ridimensiona perfettamente le tue foto per YouTube. Ridimensiona istantaneamente a 1280x720 px (16:9) esatti senza perdita di qualità.",
+  "subtitle": "Ridimensiona perfettamente le tue foto per YouTube. Ridimensiona istantaneamente a 3840x2160 px (16:9) esatti senza perdita di qualità.",
   "tool_workspace": {
     "h2": "Studio interattivo di ridimensionamento di YouTube",
     "description": "Carica il tuo file per ridimensionarlo secondo le specifiche ufficiali di YouTube. Elaborato localmente nel tuo browser.",
-    "spec_badge": "1280 x 720 pixel",
+    "spec_badge": "3840 x 2160 pixel",
     "spec_ratio": "Rapporto: 16:9"
   },
   "how_to": {
@@ -14,7 +14,7 @@
     "step1_title": "1. Carica la tua immagine",
     "step1_text": "Seleziona il tuo JPG, PNG o WebP. Il file viene caricato immediatamente nella memoria lato client.",
     "step2_title": "2. Selezionare Dimensioni preimpostate",
-    "step2_text": "I campi larghezza e altezza si bloccano automaticamente a 1280x720 px.",
+    "step2_text": "I campi larghezza e altezza si bloccano automaticamente a 3840x2160 px.",
     "step3_title": "3. Opzione Adatta o Allunga",
     "step3_text": "Scegli se allungare l'immagine per adattarla, riempire lo sfondo o ritagliare i bordi.",
     "step4_title": "4. Scarica l'immagine ridimensionata",

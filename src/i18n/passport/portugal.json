@@ -1,48 +1,115 @@
 {
-  "meta_title": "Criador de Tamanho Oficial de Foto para Passaporte de Portugal (35x45 mm) | 2026",
-  "meta_description": "Crie um passaporte português 100% compatível ou uma foto de visto online. Dimensões exatas de 35x45 mm (1,38x1,77 pol.), Fundo branco sólido liso necessário. Ferramenta rápida e privada do navegador.",
-  "h1": "Guia oficial de tamanho e requisitos da foto do passaporte de Portugal",
-  "subtitle": "Redimensione, recorte e compile uma grelha imprimível que corresponda aos padrões biométricos oficiais do passaporte português.",
+  "meta_title": "Portuguese Passport Photo: How It Works | Resize-It",
+  "meta_description": "A Portuguese passport is applied for in person at a counter, where your biometric data is collected. See what to bring, fees, validity and the official sources.",
+  "h1": "Portuguese Passport Photo: What You Need to Know",
+  "subtitle": "You apply for a Portuguese electronic passport in person. The official pages we checked list your Citizen Card and old passport as the documents to bring, not a photo, and a Portuguese consulate states that your photo is collected with your other biometric data.",
   "tool_workspace": {
-    "h2": "Ferramenta interativa de corte biométrico de Portugal",
-    "description": "Carregue o seu arquivo para alinhar com a grade de dimensões integrada de Portugal. Nenhuma imagem é enviada aos servidores; todo o processamento do canvas acontece localmente em JavaScript.",
-    "spec_badge_mm": "35x45mm",
-    "spec_badge_in": "1,38 x 1,77 pol.",
-    "spec_background": "Cenário necessário: Branco sólido liso"
+    "h2": "Photo Crop Tool (35 × 45 mm)",
+    "description": "You probably don't need this tool for a Portuguese electronic passport. We could not find an official Portuguese photo size, so 35 × 45 mm here is a common format, not an official requirement. Everything is processed in your browser; nothing is uploaded to a server.",
+    "spec_badge_mm": "35 × 45 mm",
+    "spec_badge_in": "1.38 × 1.77 in",
+    "spec_background": "Not an official Portuguese size: check with the service where you apply"
   },
-  "biometric_details": {
-    "h2": "Proporções Biométricas Oficiais para Portugal",
-    "head_size_label": "Proporção de altura da cabeça",
-    "head_size_text": "A distância da parte inferior do queixo até o topo do cabelo deve ocupar aproximadamente 75% da altura vertical da moldura.",
-    "eye_height_label": "Linha de alinhamento dos olhos",
-    "eye_height_text": "Seus olhos devem estar centralizados verticalmente dentro dos limites do quadro de alinhamento do alvo."
+  "requirements": {
+    "h2": "How to Apply for a Portuguese Passport",
+    "notes_h3": "Before you apply",
+    "rows": [
+      {
+        "label": "Where to apply in Portugal",
+        "value": "Civil registry services, Citizen Shops (Lojas de Cidadão), the passport shops at Lisbon and Porto airports (by appointment), or the regional governments of the Azores and Madeira"
+      },
+      {
+        "label": "Where to apply abroad",
+        "value": "Portuguese consulates"
+      },
+      {
+        "label": "What to bring",
+        "value": "A valid Citizen Card or Identity Card, plus your previous passport if you are renewing. If your ID card has expired, renew it first."
+      },
+      {
+        "label": "Photo and biometrics",
+        "value": "Collected in person. The Consulate General in Salvador da Bahia says your photo, height, fingerprints and signature are collected when you apply."
+      },
+      {
+        "label": "Children under 18",
+        "value": "The child must attend, with the person who holds parental responsibility (some consulates require both parents)"
+      },
+      {
+        "label": "Fee in Portugal",
+        "value": "€65 normal (5 working days), €85 express, €95 urgent; +€10 for delivery to an address"
+      },
+      {
+        "label": "Fee abroad",
+        "value": "Most countries: €75 normal, €110 express, €120 urgent; +€30 for delivery to an address. Times and options vary by country."
+      },
+      {
+        "label": "Validity",
+        "value": "5 years"
+      }
+    ],
+    "notes": [
+      "Some consulates ask for printed photos for other services, such as consular registration or a temporary passport. Follow the size your consulate gives.",
+      "Requirements can differ between consulates, so read your consulate's passport page before your appointment."
+    ],
+    "sources_label": "Official sources:",
+    "sources": [
+      {
+        "label": "Justiça.gov.pt: Passaporte eletrónico (where to apply, documents, fees)",
+        "url": "https://justica.gov.pt/Registos/Identificacao/Passaporte-eletronico"
+      },
+      {
+        "label": "gov.pt: Emitir o passaporte eletrónico português no estrangeiro (applying abroad, minors)",
+        "url": "https://www.gov.pt/en/servicos/emitir-o-passaporte-eletronico-portugues-no-estrangeiro"
+      },
+      {
+        "label": "Consulate General of Portugal in Salvador da Bahia: Travel documents (biometric data)",
+        "url": "https://salvadordabaia.consuladoportugal.mne.gov.pt/pt/o-consulado/avisos/documentos-de-viagem?layout=blog"
+      },
+      {
+        "label": "Consulate General of Portugal in Newark: Passport (validity, minors, temporary passport)",
+        "url": "https://newark.consuladoportugal.mne.gov.pt/pt/assuntos-consulares/servicos-consulares/passaporte"
+      },
+      {
+        "label": "Embassy of Portugal in Washington, D.C.: Electronic passport",
+        "url": "https://washingtondc.embaixadaportugal.mne.gov.pt/pt/seccao-consular/servicos-consulares/passaporte-eletronico-portugues"
+      }
+    ],
+    "checked": "Checked against these sources in December 2026. Rules can change, so confirm on the official page before you apply."
   },
   "how_to": {
-    "title": "Como fazer e imprimir uma foto para passaporte de Portugal",
-    "step1_title": "1. Inicialize as predefinições de Portugal",
-    "step1_text": "A janela de corte é dimensionada automaticamente para o tamanho regulamentar exato de 35x45 mm.",
-    "step2_title": "2. Upload de imagem local",
-    "step2_text": "Selecione sua foto de origem. Ele permanece totalmente protegido na memória de execução do navegador.",
-    "step3_title": "3. Alinhe com sobreposições biométricas",
-    "step3_text": "Dimensione e mova sua imagem até que seu rosto corresponda às camadas translúcidas de alinhamento da cabeça e dos olhos.",
-    "step4_title": "4. Gere grade e salve",
-    "step4_text": "Baixe um único arquivo de imagem otimizado ou uma folha de modelo pré-alinhada para impressão para layouts de impressão de fotos padrão de 4 x 6 polegadas."
+    "title": "How to Apply for a Portuguese Passport",
+    "step1_title": "1. Choose where to apply",
+    "step1_text": "In Portugal, go to a civil registry service or Citizen Shop. Abroad, apply at your Portuguese consulate; some require an online appointment.",
+    "step2_title": "2. Check your ID card",
+    "step2_text": "Bring a valid Citizen Card or Identity Card and your old passport. Renew an expired ID card first.",
+    "step3_title": "3. Go in person",
+    "step3_text": "Your biometric data, including your photo, is collected when you apply. Children must attend too.",
+    "step4_title": "4. Pay and collect",
+    "step4_text": "Pay the fee for normal, express or urgent processing. Collect the passport where you applied, or have it sent to an address."
   },
   "faq": {
-    "h2": "Perguntas frequentes sobre fotos de Portugal",
-    "q1": "Qual é a regra oficial de cor de fundo para Portugal?",
-    "a1": "O governo exige um cenário Branco sólido liso sólido e uniforme, sem sombras, objetos ou texturas presentes.",
-    "q2": "Posso usar óculos ou capacete na foto do meu documento em Portugal?",
-    "a2": "Os óculos devem ser removidos, a menos que seja estritamente necessário do ponto de vista médico (sem brilho, coloração ou armações grossas). Chapéus religiosos são permitidos desde que revelem todo o oval do rosto, do queixo à testa.",
-    "q3": "Como imprimo meu arquivo digital de Portugal gerado?",
-    "a3": "Baixe nossa opção de folha compilada para impressão, salve-a em um pen drive e imprima-a em um quiosque fotográfico digital local usando configurações padrão de papel fotográfico 4x6 de alta qualidade."
-  },
-  "cross_link_footer": {
-    "title": "Formatos de documentos relacionados",
-    "text": "Precisa de um tamanho alternativo? Veja os requisitos para as dimensões do Visto de Portugal ou procure formatos alternativos de documentação padrão global."
+    "h2": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Do I need to bring a photo for a Portuguese passport?",
+        "a": "The official pages we checked list a valid Citizen Card or Identity Card and your previous passport as the documents to bring, not a photo. A Portuguese consulate states that your photo is collected with your fingerprints, height and signature when you apply. Check your consulate's page, as some ask for photos for other services."
+      },
+      {
+        "q": "Can someone apply for me?",
+        "a": "No. The application is made in person by the applicant. For a child, the child and the person with parental responsibility must attend."
+      },
+      {
+        "q": "How much does a Portuguese passport cost?",
+        "a": "In mainland Portugal, €65 for a normal request (5 working days), €85 express and €95 urgent. Abroad, most countries pay €75 normal, €110 express or €120 urgent, with times and options that vary by country."
+      },
+      {
+        "q": "How long is a Portuguese passport valid?",
+        "a": "The standard passport is valid for 5 years."
+      }
+    ]
   },
   "country_code": "PT",
-  "inLanguage": "pt",
+  "inLanguage": "en",
   "raw_dimensions": {
     "width_mm": 35,
     "height_mm": 45,

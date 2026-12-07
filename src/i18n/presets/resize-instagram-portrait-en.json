@@ -1,0 +1,138 @@
+{
+  "meta_title": "Resize Image for Instagram Portrait (1080x1350)",
+  "meta_description": "Resize photos to 1080 × 1350 px, a 4:5 portrait size inside Instagram's supported range. No stretching, batch ZIP download. Runs in your browser, no upload.",
+  "h1": "Resize Image for an Instagram Portrait Post",
+  "subtitle": "Make a 1080 × 1350 px portrait (4:5) at the full width Instagram keeps. Your images are processed in your browser and never uploaded.",
+  "tool_workspace": {
+    "h2": "Resize to 1080 × 1350 px",
+    "description": "Add one or more images. Each is cropped from the centre to the 4:5 shape and scaled to 1080 × 1350 px.",
+    "spec_badge": "1080 x 1350 px",
+    "spec_ratio": "Ratio: 4:5",
+    "features_list": [
+      "Starts at 1080 × 1350 px with no stretching",
+      "Several images at once, downloaded as a ZIP",
+      "JPG, PNG and WebP up to 20 MB each",
+      "No upload, no sign-up, no watermark"
+    ]
+  },
+  "how_to": {
+    "title": "How to resize a photo for an Instagram portrait post",
+    "step1_title": "1. Add your photos",
+    "step1_text": "Select or drag in JPG, PNG or WebP files. They open in your browser; nothing is uploaded.",
+    "step2_title": "2. Check the size",
+    "step2_text": "Width and height are already 1080 × 1350 and the method is Fill, so the picture is never stretched.",
+    "step3_title": "3. Crop or pad",
+    "step3_text": "Keep Fill to trim the edges from the centre, or pick Fit to keep the whole photo on a white 4:5 background.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the image, or a ZIP if you added several, and post it from your phone or computer."
+  },
+  "requirements": {
+    "h2": "Instagram photo size rules",
+    "intro": "What Instagram's Help Centre says about photo resolution, next to what this page produces.",
+    "rows": [
+      { "label": "Largest width kept", "value": "1080 px" },
+      { "label": "Supported aspect ratios", "value": "From 1.91:1 (landscape) to 3:4 (portrait); at 1080 px wide, a height of 566 to 1440 px" },
+      { "label": "Width 320–1080 px", "value": "Kept at the original resolution if the ratio is supported" },
+      { "label": "Narrower than 320 px", "value": "Enlarged to 320 px wide" },
+      { "label": "Wider than 1080 px", "value": "Reduced to 1080 px wide" },
+      { "label": "Unsupported ratio", "value": "Cropped to fit a supported ratio" },
+      { "label": "4:5 by name", "value": "Not mentioned on this help page; 1080 × 1350 falls inside the stated range" },
+      { "label": "File formats and file size", "value": "Not stated on this help page" },
+      { "label": "This page makes", "value": "1080 × 1350 px, 4:5 (portrait)" }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "A 1080 × 1350 image is at the full 1080 px width and its height is inside the 566 to 1440 px range, so by Instagram's stated rules it should be neither cropped nor resized.",
+      "Instagram's page gives a range, not a single recommended portrait size. 4:5 is a common choice; 3:4 (1080 × 1440) is the tallest shape the page lists, and you can type it into the fields instead."
+    ],
+    "sources_label": "Source:",
+    "sources": [
+      {
+        "label": "Instagram Help Centre: Image resolution of photos you share on Instagram",
+        "url": "https://help.instagram.com/1631821640426723"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Why 1080 × 1350",
+      "paragraphs": [
+        "Instagram's Help Centre says photos are shared at up to 1080 px wide, and that photos between 1.91:1 and 3:4 keep their original resolution. A portrait at 1080 × 1350 is a 4:5 shape: taller than a square, so it fills more of the screen in the feed, but still inside the supported range.",
+        "Making the image this size yourself means you decide how it is trimmed, instead of leaving it to the app."
+      ]
+    },
+    {
+      "h2": "Fill or Fit",
+      "paragraphs": [
+        "Most phone photos are 3:4 or 9:16, so they are taller and narrower than 4:5. With Fill, the resizer scales the photo to cover 1080 × 1350 and trims the overflow equally from the top and bottom (or the sides). With Fit, the whole photo is placed on a white 1080 × 1350 background, so nothing is cut off but you may see white bars.",
+        "If the subject is near the top or bottom of the photo, a centre crop can cut it off. In that case, use the Instagram portrait cropper to choose the area yourself."
+      ]
+    },
+    {
+      "h2": "Other Instagram shapes",
+      "paragraphs": [
+        "Any size inside Instagram's range works. Type one of these into the width and height fields:"
+      ],
+      "table": {
+        "headers": ["Shape", "Ratio", "Size at 1080 px wide"],
+        "rows": [
+          ["Portrait (this page)", "4:5", "1080 × 1350 px"],
+          ["Tallest portrait", "3:4", "1080 × 1440 px"],
+          ["Square", "1:1", "1080 × 1080 px"],
+          ["Landscape", "1.91:1", "1080 × 566 px"]
+        ]
+      }
+    },
+    {
+      "h2": "Output format and quality",
+      "paragraphs": [
+        "The resizer keeps your format: JPG stays JPG, PNG stays PNG and WebP stays WebP. JPG and WebP are saved at 92% quality. Instagram's help page does not list file formats; JPG is the usual choice for photos."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Instagram portrait resizer: common questions",
+    "items": [
+      {
+        "q": "What size is an Instagram portrait post?",
+        "a": "Instagram keeps photos up to 1080 px wide with a ratio between 1.91:1 and 3:4. A common portrait choice is 4:5, which is 1080 × 1350 px; this page makes that size."
+      },
+      {
+        "q": "Is 4:5 the official Instagram portrait ratio?",
+        "a": "The Instagram help page we checked does not name 4:5. It gives a supported range of 1.91:1 to 3:4, and 4:5 falls inside it."
+      },
+      {
+        "q": "Can I post a taller photo than 4:5?",
+        "a": "Up to 3:4, which is 1080 × 1440 px. Instagram says photos outside the supported range are cropped to fit."
+      },
+      {
+        "q": "Will my photo be stretched?",
+        "a": "No. Fill crops the overflow from the centre and Fit pads with white. Neither changes the shape of what is in the photo."
+      },
+      {
+        "q": "Why does my photo look blurry on Instagram?",
+        "a": "If the source is smaller than 1080 × 1350, it has to be enlarged, which softens it. Start from a photo at least 1080 px wide."
+      },
+      {
+        "q": "Can I resize a whole carousel at once?",
+        "a": "Yes. Add all the photos; they are resized with the same settings and downloaded as one ZIP file."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      { "label": "Crop: Instagram portrait", "href": "/crop/instagram-portrait", "text": "Pick the 4:5 area yourself" },
+      { "label": "Resize: Instagram post", "href": "/resize/instagram-post", "text": "1080 × 1080 px square" },
+      { "label": "Resize: Instagram story", "href": "/resize/instagram-story", "text": "1080 × 1920 px, 9:16" },
+      { "label": "Resize: Pinterest Pin", "href": "/resize/pinterest-pin", "text": "1000 × 1500 px, 2:3" },
+      { "label": "Image resizer", "href": "/resize", "text": "Any size in px, %, cm, mm or inches" },
+      { "label": "Image compressor", "href": "/compress", "text": "Make the file smaller in KB" }
+    ]
+  }
+}

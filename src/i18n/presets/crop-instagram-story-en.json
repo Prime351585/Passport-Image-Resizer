@@ -1,0 +1,121 @@
+{
+  "meta_title": "Crop Image for Instagram Story (9:16, 1080x1920)",
+  "meta_description": "Crop a photo to the 9:16 Instagram Story shape and save it at 1080 × 1920 px. Drag the frame to choose what stays. Runs in your browser, never uploaded.",
+  "h1": "Crop Image for an Instagram Story",
+  "subtitle": "Drag a 9:16 frame over your photo and save it at 1080 × 1920 px. Your image is processed in your browser and never uploaded.",
+  "tool_workspace": {
+    "h2": "Crop to 1080 × 1920 px",
+    "description": "Add an image, move or resize the 9:16 frame, and the selected area is saved at 1080 × 1920 px.",
+    "spec_badge": "1080 x 1920 px",
+    "spec_ratio": "Ratio: 9:16",
+    "features_list": [
+      "Frame locked to 9:16",
+      "Saved at exactly 1080 × 1920 px",
+      "JPG, PNG and WebP up to 20 MB",
+      "No upload, no sign-up, no watermark"
+    ]
+  },
+  "how_to": {
+    "title": "How to crop a photo for an Instagram Story",
+    "step1_title": "1. Add your photo",
+    "step1_text": "Select or drag in a JPG, PNG or WebP. It opens in your browser; nothing is uploaded.",
+    "step2_title": "2. Use the 9:16 frame",
+    "step2_text": "The frame starts at 9:16. If you try another ratio, click 9:16 to go back to the Story shape and size.",
+    "step3_title": "3. Frame your subject",
+    "step3_text": "Drag the frame and its handles. Keep faces and text away from the top and bottom edges.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the crop at 1080 × 1920 px. It keeps your original file format."
+  },
+  "requirements": {
+    "h2": "Instagram Story image size",
+    "intro": "We did not find a pixel size for ordinary (non-ad) Stories in Instagram's Help Centre. The figures below come from Meta's Ads Guide for image ads in Instagram Stories, which is the closest official guidance.",
+    "rows": [
+      { "label": "Organic Story size", "value": "Not stated in Instagram's Help Centre" },
+      { "label": "Story ad ratio (Meta Ads Guide)", "value": "9:16" },
+      { "label": "Story ad resolution (Meta Ads Guide)", "value": "1440 × 2560 px recommended" },
+      { "label": "Story ad file type", "value": "JPG or PNG" },
+      { "label": "Story ad file size", "value": "Up to 30 MB" },
+      { "label": "Story ad minimum width", "value": "500 px" },
+      { "label": "Space to keep clear (ads)", "value": "About 14% at the top, 35% at the bottom and 6% on each side" },
+      { "label": "This page makes", "value": "1080 × 1920 px, 9:16" }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "1080 × 1920 is a common Story size, not an official Instagram requirement. It has the same 9:16 shape as Meta's recommended 1440 × 2560 for Story ads.",
+      "Meta's ad guidance lists JPG and PNG. The cropper keeps your format, so a WebP stays WebP; convert it with the WebP to JPG tool if you need a JPG."
+    ],
+    "sources_label": "Source:",
+    "sources": [
+      {
+        "label": "Meta Ads Guide: Image ad specs on Instagram Stories",
+        "url": "https://www.facebook.com/business/ads-guide/update/image/instagram-story"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Why crop a Story yourself",
+      "paragraphs": [
+        "9:16 is narrower than almost any photo, including the 3:4 shape most phone cameras use. Turning a photo into a Story means losing a lot from the sides, and from a landscape photo you keep only a narrow vertical slice. Cropping lets you choose that slice, instead of always taking the middle.",
+        "If your subjects are centred, or you have several images, the Instagram Story resizer is quicker: it crops from the centre and handles a batch. The cropper works on one image at a time."
+      ]
+    },
+    {
+      "h2": "Leave room for the Story interface",
+      "paragraphs": [
+        "Meta's Ads Guide suggests keeping roughly the top 14%, the bottom 35% and 6% on each side free of text and logos in Story ads. On a 1080 × 1920 image that is about 270 px at the top, 670 px at the bottom and 65 px at each side. Ordinary Stories have less on screen at the bottom, but framing the subject in the middle keeps it clear of the profile name and reply bar."
+      ]
+    },
+    {
+      "h2": "Output size and quality",
+      "paragraphs": [
+        "While the 9:16 ratio is selected, the crop is scaled to exactly 1080 × 1920 px. JPG and WebP are saved at 95% quality and PNG stays PNG. A narrow strip from a small photo is enlarged to 1080 px wide and can look soft, so start from the largest original you have."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Instagram Story cropper: common questions",
+    "items": [
+      {
+        "q": "What size does this cropper make?",
+        "a": "1080 × 1920 px, a full-screen 9:16 image."
+      },
+      {
+        "q": "Is 1080 × 1920 the official Instagram Story size?",
+        "a": "Instagram's Help Centre does not give a pixel size for ordinary Stories. Meta's Ads Guide recommends 9:16 at 1440 × 2560 px for Story image ads; 1080 × 1920 is the same shape and a common choice."
+      },
+      {
+        "q": "How do I fit a landscape photo into a Story?",
+        "a": "Cropping keeps only a narrow vertical part of it. To keep the whole landscape photo, use the Instagram Story resizer with the Fit method, which places it on a white 9:16 background."
+      },
+      {
+        "q": "Why is my crop blurry?",
+        "a": "A small framed area is enlarged to 1080 × 1920. Frame more of the photo or start from a larger original."
+      },
+      {
+        "q": "Does cropping change the file format?",
+        "a": "No. JPG stays JPG, PNG stays PNG and WebP stays WebP. Meta's Story ad specs list JPG or PNG."
+      },
+      {
+        "q": "Can I crop several Stories at once?",
+        "a": "No, the cropper handles one image at a time. The Instagram Story resizer can process a batch with a centre crop and give you a ZIP."
+      },
+      {
+        "q": "Are my photos uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      { "label": "Resize: Instagram story", "href": "/resize/instagram-story", "text": "Batch, centre-cropped to 1080 × 1920" },
+      { "label": "Crop: Instagram portrait", "href": "/crop/instagram-portrait", "text": "1080 × 1350 px, 4:5" },
+      { "label": "Crop: Instagram post", "href": "/crop/instagram-post", "text": "Square 1080 × 1080 px" },
+      { "label": "WebP to JPG", "href": "/webp-to-jpeg", "text": "Convert WebP files to JPG" },
+      { "label": "Image cropper", "href": "/crop", "text": "Pick exactly what stays in the frame" },
+      { "label": "Image compressor", "href": "/compress", "text": "Make the file smaller in KB" }
+    ]
+  }
+}

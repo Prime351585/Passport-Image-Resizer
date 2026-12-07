@@ -16,7 +16,7 @@
   },
   "requirements": {
     "h2": "What fits in 20 KB",
-    "intro": "20 KB is very small: about the size of a short text document. A phone photo is usually 2–5 MB, so it has to shrink 100–250 times. We compressed three 12-megapixel (3000 × 4000) phone photos with this tool:",
+    "intro": "20 KB is very small: about the size of a short text document. A phone photo is usually 2–5 MB, so it has to shrink 100–250 times. We compressed three 12-megapixel (3000 × 4000) phone photos with this tool: Later we ran two photos from Wikimedia Commons through the same method in Chrome (the \"Second test\" rows).",
     "rows": [
       {
         "label": "Simple portrait",
@@ -32,7 +32,15 @@
       },
       {
         "label": "Passport-size photo",
-        "value": "At 413 × 531 px (35 × 45 mm at 300 dpi) a portrait fits under 20 KB at 57% quality."
+        "value": "At 413 × 531 px (35 × 45 mm at 300 dpi) our test portrait needed about 57% quality to fit in 20 KB. That is below this tool's 60% quality floor, so the tool keeps 60% or more and makes the image slightly smaller instead."
+      },
+      {
+        "label": "Second test: simple photo (3000 × 2000 px, cat on snow)",
+        "value": "547 × 365 px at 60% quality (19.8 KB)"
+      },
+      {
+        "label": "Second test: detailed photo (3840 × 2579 px, forest river)",
+        "value": "389 × 261 px at 69% quality (20.0 KB)"
       }
     ],
     "notes_h3": "Getting a good result at 20 KB",
@@ -79,8 +87,89 @@
         "a": "Yes. The result is just under the limit (about 19–20 KB). If it must be above a minimum such as 10 KB, check the size shown after compressing; for a whole photo it will be well above 10 KB."
       },
       {
+        "q": "My image is already under 20 KB. What happens?",
+        "a": "It is saved again at the highest quality that stays under 20 KB (up to 95%), so the new file can be a little larger than the original but will still be under the limit. If your file already fits, you can also upload it as it is."
+      },
+      {
+        "q": "Does 1 KB mean 1000 or 1024 bytes?",
+        "a": "Sites differ. We count 1 KB as 1000 bytes, so a 20 KB file from this page is at most 20,000 bytes. That is also under the limit for sites that count 1 KB as 1024 bytes (20,480 bytes)."
+      },
+      {
+        "q": "Why did my PNG become a JPEG?",
+        "a": "A PNG cannot be compressed to a set size without changing format, so with the Auto output the tool saves a JPEG, or a WebP if the PNG has transparency. You can pick JPEG or WebP yourself under output format."
+      },
+      {
+        "q": "Can I compress several images to 20 KB at once?",
+        "a": "Yes. Add them all; each one is compressed to the limit and they download together as a ZIP file."
+      },
+      {
         "q": "Is my photo uploaded?",
         "a": "No. Compression happens in your browser on your own device."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "h2": "How the tool gets a file under 20 KB",
+      "paragraphs": [
+        "First it tries your image at full size and looks for the highest JPEG or WebP quality (up to 95%) that stays under 20 KB. If even 60% quality is too big, it does not go lower: it makes the image smaller in pixels, step by step, until it fits, and shows you the new size.",
+        "We stop at 60% because below that, JPEG blocks and smudged edges become obvious. A slightly smaller image at decent quality usually looks better than a full-size one that is badly compressed."
+      ]
+    },
+    {
+      "h2": "Forms with a 20 KB limit",
+      "paragraphs": [
+        "Online application forms, job portals and exam sites often set a maximum file size like 20 KB for photos or signatures. The notice for each form usually also sets the pixel size, file type and sometimes a minimum size, and these rules change between years, so always check the current official notice.",
+        "If the notice gives both pixels and KB, do it in this order:"
+      ],
+      "list": [
+        "Crop to what the form asks for (a face, or just the signature) with the image cropper.",
+        "Resize to the exact pixel size with the image resizer.",
+        "Compress here to 20 KB. If the image already fits at good quality, its pixel size will not change."
+      ]
+    }
+  ],
+  "related_tools": {
+    "h2": "Other sizes and tools",
+    "links": [
+      {
+        "label": "Compress to 10 KB",
+        "href": "/compress/10kb"
+      },
+      {
+        "label": "Compress to 30 KB",
+        "href": "/compress/30kb"
+      },
+      {
+        "label": "Compress to 50 KB",
+        "href": "/compress/50kb"
+      },
+      {
+        "label": "Compress to 100 KB",
+        "href": "/compress/100kb"
+      },
+      {
+        "label": "Compress to 200 KB",
+        "href": "/compress/200kb"
+      },
+      {
+        "label": "Compress to 500 KB",
+        "href": "/compress/500kb"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Any limit, or compress by quality"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Set exact pixel dimensions first"
+      },
+      {
+        "label": "Image cropper",
+        "href": "/crop",
+        "text": "Crop to the face or signature"
       }
     ]
   }

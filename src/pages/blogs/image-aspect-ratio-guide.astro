@@ -1,335 +1,155 @@
 ---
-import Layout from '../../layouts/Layout.astro';
-import { generateArticleSchema } from '../../utils/schemas';
-
-const articleSchema = generateArticleSchema({
-  headline: "Image Aspect Ratio Guide: Understanding Picture Ratios for Every Platform",
-  description: "Complete guide to image aspect ratios. Learn what 3:2, 4:3, 16:9, and 1:1 mean, how to change aspect ratios, and the correct picture ratio for every platform.",
-  url: 'https://www.resize-it.com/blogs/image-aspect-ratio-guide',
-  datePublished: '2026-02-25',
-});
+import GuideLayout from './_GuideLayout.astro';
 ---
 
-<Layout
-  title="Image Aspect Ratio Guide: Ratios for Every Platform"
-  description="Complete guide to image aspect ratios. Learn what 3:2, 4:3, 16:9, and 1:1 mean, how to change aspect ratios, and the correct picture ratio for every platform."
-  structuredData={articleSchema}
+<GuideLayout
+  slug="image-aspect-ratio-guide"
+  metaTitle="Image Aspect Ratio Guide: 16:9, 4:3, 3:2, 1:1 and 9:16 (2026)"
+  description="What image aspect ratios mean, how to calculate them, which ratios Instagram, YouTube, X, Facebook and Pinterest use (checked December 2026), and how to change a ratio without stretching."
+  headline="Image Aspect Ratio Guide: Understanding Picture Ratios for Every Platform"
+  h1="Image Aspect Ratio Guide: Ratios for Every Platform"
+  breadcrumb="Aspect Ratio Guide"
+  category="Tutorials"
+  datePublished="2026-02-25"
+  dateModified="2026-12-07"
+  readTime="9 min read"
+  related={[
+    { href: '/blogs/photo-frame-sizes-guide', title: 'Photo Frame Sizes', text: 'Frame sizes and the ratios they need.' },
+    { href: '/blogs/twitter-image-size-guide', title: 'X (Twitter) Image Sizes', text: 'Header, profile and post sizes.' },
+    { href: '/blogs/standard-photo-print-sizes', title: 'Photo Print Sizes', text: 'Print sizes and pixels.' },
+  ]}
 >
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-[80px] md:mt-10">
+  <div class="box">
+    <p><strong>In one line:</strong> the aspect ratio is the shape of an image, written as width : height. 1920 × 1080 and 1280 × 720 are different sizes but the same 16:9 shape. To change the shape without stretching, you either crop (lose edges) or pad (add bars).</p>
+    <p><a class="btn" href="/crop">Crop to a ratio</a> <a class="btn alt" href="/resize">Resize an image</a></p>
+  </div>
 
-    <!-- Breadcrumbs -->
-    <nav class="mb-8">
-      <ol class="flex items-center space-x-2 text-sm text-gray-600">
-        <li><a href="/" class="hover:text-primary transition-colors">Home</a></li>
-        <li><span class="text-gray-400">/</span></li>
-        <li><a href="/blogs" class="hover:text-primary transition-colors">Blog</a></li>
-        <li><span class="text-gray-400">/</span></li>
-        <li class="text-gray-900">Image Aspect Ratio Guide</li>
-      </ol>
-    </nav>
+  <h2>Aspect ratio calculator</h2>
+  <div class="box" id="ar-calc">
+    <p><strong>Find the ratio:</strong> enter a width and height in pixels.</p>
+    <p>
+      <label>Width <input id="ar-w" type="number" min="1" value="1920" class="border-2 border-gray-300 rounded-lg px-2 py-1 w-28" /></label>
+      <label class="ml-3">Height <input id="ar-h" type="number" min="1" value="1080" class="border-2 border-gray-300 rounded-lg px-2 py-1 w-28" /></label>
+    </p>
+    <p>Ratio: <strong id="ar-out">16:9</strong></p>
+    <p><strong>Find a missing side:</strong> keep a ratio and enter a new width.</p>
+    <p>
+      <label>Ratio <input id="ar-rw" type="number" min="1" value="16" class="border-2 border-gray-300 rounded-lg px-2 py-1 w-20" /></label> :
+      <input id="ar-rh" type="number" min="1" value="9" aria-label="Ratio height" class="border-2 border-gray-300 rounded-lg px-2 py-1 w-20" />
+      <label class="ml-3">New width <input id="ar-nw" type="number" min="1" value="1280" class="border-2 border-gray-300 rounded-lg px-2 py-1 w-28" /></label>
+    </p>
+    <p>Height: <strong id="ar-nh">720</strong> px</p>
+  </div>
+  <script>
+    const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+    const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a);
+    function update() {
+      const w = Math.round(Number($('ar-w').value)), h = Math.round(Number($('ar-h').value));
+      const out = document.getElementById('ar-out')!;
+      if (w > 0 && h > 0) { const g = gcd(w, h); out.textContent = `${w / g}:${h / g} (${(w / h).toFixed(3)}:1)`; } else out.textContent = '–';
+      const rw = Number($('ar-rw').value), rh = Number($('ar-rh').value), nw = Number($('ar-nw').value);
+      document.getElementById('ar-nh')!.textContent = rw > 0 && rh > 0 && nw > 0 ? String(Math.round((nw * rh) / rw)) : '–';
+    }
+    ['ar-w', 'ar-h', 'ar-rw', 'ar-rh', 'ar-nw'].forEach((id) => $(id)?.addEventListener('input', update));
+    update();
+  </script>
 
-    <div class="mb-6">
-      <span class="px-4 py-2 bg-primary text-white text-sm font-crimson font-medium rounded-full">
-        Tutorials
-      </span>
-    </div>
+  <h2>What is an aspect ratio?</h2>
+  <p>It is the proportion between an image's width and its height. A 3:2 image is one and a half times as wide as it is tall, whatever its pixel count. The ratio decides the shape; the pixel size decides how much detail there is.</p>
+  <h3>Ratio vs size</h3>
+  <p>Two images with the same ratio can be scaled to each other without cropping or distortion. Two images with different ratios cannot: making a 4:3 photo fit a 16:9 frame means cutting the top and bottom, adding bars at the sides, or stretching it (which distorts faces and circles).</p>
+  <h3>How to calculate it</h3>
+  <p>Divide both sides by their greatest common divisor. 1920 and 1080 share 120, so 1920 ÷ 120 = 16 and 1080 ÷ 120 = 9, giving 16:9. Some sizes do not reduce to neat numbers; 1080 × 1350 reduces to 4:5, but 851 × 315 does not simplify much, so it is easier to describe as about 2.7:1.</p>
+  <p>To find a missing side, multiply: for 16:9 at 1280 px wide, height = 1280 × 9 ÷ 16 = 720.</p>
 
-    <h1 class="font-crimson text-[40px] md:text-[60px] leading-tight text-gray-900 mb-6">
-      Image Aspect Ratio Guide: Understanding Picture Ratios for Every Platform
-    </h1>
+  <h2>Common ratios</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Ratio</th><th>Shape</th><th>Example sizes</th><th>Typical uses</th></tr></thead>
+      <tbody>
+        <tr><td>1:1</td><td>Square</td><td>1080 × 1080, 3000 × 3000</td><td>Profile photos, album art, product grids</td></tr>
+        <tr><td>4:5</td><td>Slightly tall</td><td>1080 × 1350</td><td>Portrait social posts, 8 × 10 in prints</td></tr>
+        <tr><td>3:4 / 4:3</td><td>Classic</td><td>1080 × 1440 / 1600 × 1200</td><td>Phone camera photos, tablets, older screens</td></tr>
+        <tr><td>2:3 / 3:2</td><td>Camera</td><td>1000 × 1500 / 6000 × 4000</td><td>DSLR and mirrorless photos, 4 × 6 in prints, Pinterest pins</td></tr>
+        <tr><td>16:9</td><td>Widescreen</td><td>1920 × 1080, 3840 × 2160</td><td>Video, YouTube thumbnails, slides, monitors</td></tr>
+        <tr><td>9:16</td><td>Tall</td><td>1080 × 1920</td><td>Stories, Shorts, Reels, phone wallpapers</td></tr>
+        <tr><td>3:1</td><td>Banner</td><td>1500 × 500</td><td>X (Twitter) header</td></tr>
+      </tbody>
+    </table>
+  </div>
 
-    <div class="flex flex-wrap items-center gap-4 text-gray-600 mb-8 pb-8 border-b-2 border-gray-200">
-      <div class="flex items-center space-x-2">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-        </svg>
-        <span>February 25, 2026</span>
-      </div>
-      <span class="text-gray-400">•</span>
-      <div class="flex items-center space-x-2">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-        </svg>
-        <span>9 min read</span>
-      </div>
-    </div>
+  <h2>Platform ratios (checked December 2026)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Platform and image</th><th>Ratio</th><th>Size guidance</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>Instagram feed photo</td><td>Between 1.91:1 and 3:4</td><td>Up to 1,080 px wide (height 566 to 1,440 px at that width); other ratios are cropped</td><td><a href="https://help.instagram.com/1631821640426723" rel="noopener" target="_blank">Instagram Help</a></td></tr>
+        <tr><td>YouTube video thumbnail</td><td>16:9</td><td>3840 × 2160 recommended, minimum width 640 px, JPG or PNG</td><td><a href="https://support.google.com/youtube/answer/72431" rel="noopener" target="_blank">YouTube Help</a></td></tr>
+        <tr><td>YouTube Shorts thumbnail</td><td>9:16</td><td>2160 × 3840, minimum height 640 px</td><td><a href="https://support.google.com/youtube/answer/72431" rel="noopener" target="_blank">YouTube Help</a></td></tr>
+        <tr><td>YouTube podcast playlist</td><td>1:1</td><td>Square</td><td><a href="https://support.google.com/youtube/answer/72431" rel="noopener" target="_blank">YouTube Help</a></td></tr>
+        <tr><td>X header</td><td>3:1</td><td>1500 × 500 recommended</td><td><a href="https://help.x.com/en/managing-your-account/how-to-customize-your-profile" rel="noopener" target="_blank">X Help</a></td></tr>
+        <tr><td>X single photo in a post</td><td>2:1 to 3:4 shown in full</td><td>Up to 5 MB</td><td><a href="https://help.x.com/en/using-x/posting-gifs-and-pictures" rel="noopener" target="_blank">X Help</a></td></tr>
+        <tr><td>Facebook Page cover</td><td>Shown at 16:9 on desktop, 2.4:1 on mobile</td><td>851 × 315 px sRGB JPG under 100 KB loads fastest; at least 400 × 150</td><td><a href="https://www.facebook.com/help/125379114252045" rel="noopener" target="_blank">Facebook Help</a></td></tr>
+        <tr><td>Pinterest standard pin</td><td>2:3</td><td>1000 × 1500 recommended</td><td><a href="https://help.pinterest.com/en/business/article/pinterest-product-specs" rel="noopener" target="_blank">Pinterest Help</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Platforms change these often. The links go to each platform's own help page.</p>
 
-    <!-- Featured Image -->
-    <div class="mb-12 rounded-2xl overflow-hidden">
-      <img
-        src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1200&h=600&fit=crop"
-        alt="Image aspect ratio guide — picture ratios explained"
-        class="w-full h-auto"
-        width="1200"
-        height="600"
-        loading="eager"
-      />
-    </div>
+  <h2>Matching photos to print sizes</h2>
+  <p>Most cameras shoot 3:2, and most phones 4:3. Print sizes come in several ratios, so some crop is often needed:</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Print</th><th>Ratio</th><th>From a 3:2 camera photo</th><th>From a 4:3 phone photo</th></tr></thead>
+      <tbody>
+        <tr><td>4 × 6 in</td><td>2:3</td><td>No crop</td><td>Some crop (about 11%)</td></tr>
+        <tr><td>5 × 7 in</td><td>5:7</td><td>Small crop</td><td>Small crop</td></tr>
+        <tr><td>8 × 10 in</td><td>4:5</td><td>Noticeable crop</td><td>Small crop</td></tr>
+        <tr><td>8 × 12 in</td><td>2:3</td><td>No crop</td><td>Some crop (about 11%)</td></tr>
+        <tr><td>A4 (210 × 297 mm)</td><td>1:1.414</td><td>Small crop</td><td>Small crop</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>See <a href="/blogs/standard-photo-print-sizes">standard photo print sizes</a> for the pixels each size needs.</p>
 
-    <div class="prose prose-lg max-w-none">
+  <h2>How to change an image's aspect ratio</h2>
+  <h3>Crop (remove edges)</h3>
+  <p>The <a href="/crop">image cropper</a> has 1:1, 16:9, 4:3, 3:2 and 9:16 buttons plus a free mode. Choose a ratio, drag the frame over what you want to keep, and download. Platform presets are also available: <a href="/crop/youtube-thumbnail">YouTube thumbnail</a>, <a href="/crop/instagram-post">Instagram post</a>, <a href="/crop/facebook-cover">Facebook cover</a> and <a href="/crop/pinterest-pin">Pinterest pin</a>.</p>
+  <h3>Resize with fill (automatic centre crop)</h3>
+  <p>In the <a href="/resize">resizer</a>, enter the target width and height with "Lock aspect ratio" off and choose <strong>Fill</strong> under Advanced Settings. The image covers the new shape and the edges are trimmed evenly. Good for batches where every subject is centred.</p>
+  <h3>Pad (keep everything)</h3>
+  <p>Choose <strong>Fit</strong> instead of Fill. The whole image is kept and white bars fill the gap. For squares, the <a href="/resize/square">square resizer</a> does this in one step.</p>
+  <h3>Avoid stretching</h3>
+  <p>The resizer's <strong>Exact</strong> method forces the image into the new shape and distorts it. Use it only when the ratio is unchanged.</p>
 
-      <div class="bg-gradient-to-br from-tertiary to-green-50 border-2 border-secondary/30 rounded-2xl p-8 mb-8">
-        <p class="text-lg text-gray-700 leading-relaxed mb-0">
-          Image aspect ratio is the proportional relationship between an image's width and height. It determines whether a photo looks square, landscape, or portrait — and getting it wrong means cropped, stretched, or letterboxed images on every platform you post to. This guide explains every common ratio and where to use each one.
-        </p>
-      </div>
+  <div class="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>What is a 3:2 aspect ratio in pixels?</h3>
+    <p>Any size where the width is 1.5 times the height: 1500 × 1000, 3000 × 2000, 6000 × 4000.</p>
+    <h3>What aspect ratio should I use for Instagram?</h3>
+    <p>Anything from 1.91:1 (landscape) to 3:4 (portrait) at 1,080 px wide is kept without cropping, according to Instagram Help. 1:1 and 4:5 are the most common choices.</p>
+    <h3>Is 1920 × 1080 the same as 16:9?</h3>
+    <p>Yes. So are 1280 × 720 and 3840 × 2160.</p>
+    <h3>Does changing the ratio reduce quality?</h3>
+    <p>Cropping removes pixels but does not blur what is left. Stretching distorts. Padding keeps every pixel.</p>
+    <h3>Is my image uploaded?</h3>
+    <p>No. The cropper and resizer run in your browser.</p>
+  </div>
 
-      <h2 class="font-crimson text-[30px] md:text-[40px] text-gray-900 mt-12 mb-6">What Is an Aspect Ratio?</h2>
-      <p class="text-gray-700 text-lg leading-relaxed mb-6">
-        An aspect ratio is written as <strong>width:height</strong> (e.g., 16:9). It describes the shape of an image independent of its actual pixel size. A 1920×1080px image and a 1280×720px image have the same 16:9 aspect ratio — they're just different resolutions of the same shape.
-      </p>
-      <p class="text-gray-700 text-lg leading-relaxed mb-6">
-        Understanding this distinction matters because you can resize an image to any resolution while keeping the same ratio, or you can change the ratio by cropping.
-      </p>
+  <div class="sources">
+    <h2>Sources (checked December 2026)</h2>
+    <ul>
+      <li><a href="https://help.instagram.com/1631821640426723" rel="noopener" target="_blank">Instagram Help: Image resolution of photos you share</a></li>
+      <li><a href="https://support.google.com/youtube/answer/72431" rel="noopener" target="_blank">YouTube Help: Add video thumbnails</a></li>
+      <li><a href="https://help.x.com/en/managing-your-account/how-to-customize-your-profile" rel="noopener" target="_blank">X Help: How to customize your profile</a> and <a href="https://help.x.com/en/using-x/posting-gifs-and-pictures" rel="noopener" target="_blank">How to post photos or GIFs</a></li>
+      <li><a href="https://www.facebook.com/help/125379114252045" rel="noopener" target="_blank">Facebook Help: Cover photo</a></li>
+      <li><a href="https://help.pinterest.com/en/business/article/pinterest-product-specs" rel="noopener" target="_blank">Pinterest Help: Product specs</a></li>
+    </ul>
+  </div>
 
-      <h2 class="font-crimson text-[30px] md:text-[40px] text-gray-900 mt-12 mb-6">Most Common Aspect Ratios Explained</h2>
-
-      <div class="space-y-6 mb-8">
-        <div class="bg-white border-2 border-gray-200 rounded-xl p-6">
-          <div class="flex items-start gap-4">
-            <div class="w-16 h-10 bg-gradient-to-br from-primary to-secondary rounded flex-shrink-0 flex items-center justify-center text-white font-crimson font-bold text-sm">16:9</div>
-            <div>
-              <h3 class="font-crimson text-xl text-gray-900 mb-2">16:9 — Widescreen (Landscape)</h3>
-              <p class="text-gray-700 text-sm mb-2">The dominant video and screen ratio. Used by virtually every TV, laptop, and monitor. Standard for YouTube videos, presentations, and landscape photography.</p>
-              <p class="text-gray-600 text-sm"><strong>Common resolutions:</strong> 1920×1080 (1080p), 2560×1440 (1440p), 3840×2160 (4K)</p>
-              <p class="text-gray-600 text-sm"><strong>Best for:</strong> YouTube, video content, banner ads, wallpapers</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="bg-white border-2 border-gray-200 rounded-xl p-6">
-          <div class="flex items-start gap-4">
-            <div class="w-16 h-12 bg-gradient-to-br from-primary to-secondary rounded flex-shrink-0 flex items-center justify-center text-white font-crimson font-bold text-sm">4:3</div>
-            <div>
-              <h3 class="font-crimson text-xl text-gray-900 mb-2">4:3 — Standard (Classic TV)</h3>
-              <p class="text-gray-700 text-sm mb-2">The classic photo and TV format from before widescreen became standard. Still used by many tablet screens (iPad) and compact cameras.</p>
-              <p class="text-gray-600 text-sm"><strong>Common resolutions:</strong> 1024×768, 1600×1200, 2048×1536</p>
-              <p class="text-gray-600 text-sm"><strong>Best for:</strong> Tablets, older displays, some cameras</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="bg-white border-2 border-gray-200 rounded-xl p-6">
-          <div class="flex items-start gap-4">
-            <div class="w-14 h-14 bg-gradient-to-br from-primary to-secondary rounded flex-shrink-0 flex items-center justify-center text-white font-crimson font-bold text-sm">1:1</div>
-            <div>
-              <h3 class="font-crimson text-xl text-gray-900 mb-2">1:1 — Square</h3>
-              <p class="text-gray-700 text-sm mb-2">Equal width and height. Originally popularized by Instagram before they added other ratios. Still important for profile photos, album art, and platform thumbnails.</p>
-              <p class="text-gray-600 text-sm"><strong>Common resolutions:</strong> 1080×1080, 3000×3000 (album art)</p>
-              <p class="text-gray-600 text-sm"><strong>Best for:</strong> Instagram posts, profile pictures, album covers, Discord emotes</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="bg-white border-2 border-gray-200 rounded-xl p-6">
-          <div class="flex items-start gap-4">
-            <div class="w-12 h-16 bg-gradient-to-br from-primary to-secondary rounded flex-shrink-0 flex items-center justify-center text-white font-crimson font-bold text-sm">3:2</div>
-            <div>
-              <h3 class="font-crimson text-xl text-gray-900 mb-2">3:2 — DSLR Standard</h3>
-              <p class="text-gray-700 text-sm mb-2">The native ratio of most DSLR and mirrorless cameras, as well as 35mm film. It's slightly wider than 4:3 and matches common print sizes like 4×6" and 6×4".</p>
-              <p class="text-gray-600 text-sm"><strong>Common resolutions:</strong> 3000×2000, 6000×4000, 7952×5304</p>
-              <p class="text-gray-600 text-sm"><strong>Best for:</strong> 4×6" prints, DSLR photography, landscape photos</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="bg-white border-2 border-gray-200 rounded-xl p-6">
-          <div class="flex items-start gap-4">
-            <div class="w-10 h-16 bg-gradient-to-br from-primary to-secondary rounded flex-shrink-0 flex items-center justify-center text-white font-crimson font-bold text-sm">9:16</div>
-            <div>
-              <h3 class="font-crimson text-xl text-gray-900 mb-2">9:16 — Vertical Video</h3>
-              <p class="text-gray-700 text-sm mb-2">The portrait version of 16:9. Dominant for mobile video, Instagram Reels, TikTok, and YouTube Shorts. Designed to fill a phone screen without requiring rotation.</p>
-              <p class="text-gray-600 text-sm"><strong>Common resolutions:</strong> 1080×1920, 720×1280</p>
-              <p class="text-gray-600 text-sm"><strong>Best for:</strong> TikTok, Instagram Reels, YouTube Shorts, Instagram Stories</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <h2 class="font-crimson text-[30px] md:text-[40px] text-gray-900 mt-12 mb-6">Aspect Ratio Quick Reference Chart</h2>
-
-      <div class="bg-white border-2 border-gray-200 rounded-xl overflow-hidden mb-8">
-        <table class="w-full">
-          <thead class="bg-gradient-to-r from-tertiary to-green-50">
-            <tr>
-              <th class="px-6 py-4 text-left font-crimson text-lg text-gray-900">Platform</th>
-              <th class="px-6 py-4 text-left font-crimson text-lg text-gray-900">Ratio</th>
-              <th class="px-6 py-4 text-left font-crimson text-lg text-gray-900">Pixels</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-gray-200">
-            <tr><td class="px-6 py-4 text-gray-700">Instagram Post (square)</td><td class="px-6 py-4 text-gray-700">1:1</td><td class="px-6 py-4 text-gray-700">1080 × 1080</td></tr>
-            <tr class="bg-gray-50"><td class="px-6 py-4 text-gray-700">Instagram Post (landscape)</td><td class="px-6 py-4 text-gray-700">1.91:1</td><td class="px-6 py-4 text-gray-700">1080 × 566</td></tr>
-            <tr><td class="px-6 py-4 text-gray-700">Instagram Post (portrait)</td><td class="px-6 py-4 text-gray-700">4:5</td><td class="px-6 py-4 text-gray-700">1080 × 1350</td></tr>
-            <tr class="bg-gray-50"><td class="px-6 py-4 text-gray-700">Instagram Story / Reel</td><td class="px-6 py-4 text-gray-700">9:16</td><td class="px-6 py-4 text-gray-700">1080 × 1920</td></tr>
-            <tr><td class="px-6 py-4 text-gray-700">YouTube Video</td><td class="px-6 py-4 text-gray-700">16:9</td><td class="px-6 py-4 text-gray-700">1920 × 1080</td></tr>
-            <tr class="bg-gray-50"><td class="px-6 py-4 text-gray-700">YouTube Thumbnail</td><td class="px-6 py-4 text-gray-700">16:9</td><td class="px-6 py-4 text-gray-700">1280 × 720</td></tr>
-            <tr><td class="px-6 py-4 text-gray-700">TikTok Video</td><td class="px-6 py-4 text-gray-700">9:16</td><td class="px-6 py-4 text-gray-700">1080 × 1920</td></tr>
-            <tr class="bg-gray-50"><td class="px-6 py-4 text-gray-700">Facebook Post</td><td class="px-6 py-4 text-gray-700">1.91:1</td><td class="px-6 py-4 text-gray-700">1200 × 630</td></tr>
-            <tr><td class="px-6 py-4 text-gray-700">Twitter / X Post</td><td class="px-6 py-4 text-gray-700">16:9</td><td class="px-6 py-4 text-gray-700">1600 × 900</td></tr>
-            <tr class="bg-gray-50"><td class="px-6 py-4 text-gray-700">Distrokid / Album Art</td><td class="px-6 py-4 text-gray-700">1:1</td><td class="px-6 py-4 text-gray-700">3000 × 3000</td></tr>
-            <tr><td class="px-6 py-4 text-gray-700">Discord Emote</td><td class="px-6 py-4 text-gray-700">1:1</td><td class="px-6 py-4 text-gray-700">128 × 128 (max)</td></tr>
-            <tr class="bg-gray-50"><td class="px-6 py-4 text-gray-700">Profile Photo (most platforms)</td><td class="px-6 py-4 text-gray-700">1:1</td><td class="px-6 py-4 text-gray-700">400–800 × 400–800</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2 class="font-crimson text-[30px] md:text-[40px] text-gray-900 mt-12 mb-6">Understanding the 3:2 Aspect Ratio</h2>
-      <p class="text-gray-700 text-lg leading-relaxed mb-6">
-        The 3:2 ratio is the native format of 35mm film cameras and the vast majority of DSLRs and mirrorless cameras. If you've wondered why your photo prints often have thin strips cropped off, it's because common print sizes don't always match 3:2:
-      </p>
-
-      <div class="bg-white border-2 border-gray-200 rounded-xl overflow-hidden mb-8">
-        <table class="w-full">
-          <thead class="bg-gradient-to-r from-tertiary to-green-50">
-            <tr>
-              <th class="px-6 py-4 text-left font-crimson text-lg text-gray-900">Print Size</th>
-              <th class="px-6 py-4 text-left font-crimson text-lg text-gray-900">Actual Ratio</th>
-              <th class="px-6 py-4 text-left font-crimson text-lg text-gray-900">Matches 3:2?</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-gray-200">
-            <tr><td class="px-6 py-4 text-gray-700">4×6"</td><td class="px-6 py-4 text-gray-700">3:2 (2:3)</td><td class="px-6 py-4 text-green-600 font-medium">✓ Yes</td></tr>
-            <tr class="bg-gray-50"><td class="px-6 py-4 text-gray-700">5×7"</td><td class="px-6 py-4 text-gray-700">5:7</td><td class="px-6 py-4 text-red-600 font-medium">✗ No — slight crop</td></tr>
-            <tr><td class="px-6 py-4 text-gray-700">8×10"</td><td class="px-6 py-4 text-gray-700">4:5</td><td class="px-6 py-4 text-red-600 font-medium">✗ No — crop needed</td></tr>
-            <tr class="bg-gray-50"><td class="px-6 py-4 text-gray-700">8×12"</td><td class="px-6 py-4 text-gray-700">2:3</td><td class="px-6 py-4 text-green-600 font-medium">✓ Yes</td></tr>
-            <tr><td class="px-6 py-4 text-gray-700">12×18"</td><td class="px-6 py-4 text-gray-700">2:3</td><td class="px-6 py-4 text-green-600 font-medium">✓ Yes</td></tr>
-            <tr class="bg-gray-50"><td class="px-6 py-4 text-gray-700">16×24"</td><td class="px-6 py-4 text-gray-700">2:3</td><td class="px-6 py-4 text-green-600 font-medium">✓ Yes</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2 class="font-crimson text-[30px] md:text-[40px] text-gray-900 mt-12 mb-6">How to Change an Image's Aspect Ratio</h2>
-      <p class="text-gray-700 text-lg leading-relaxed mb-6">
-        Changing an image's aspect ratio requires either <strong>cropping</strong> (removing pixels from the edges) or <strong>adding padding</strong> (adding blank space / letterboxing). You should never simply "stretch" an image — this distorts your subject.
-      </p>
-
-      <ol class="space-y-6 mb-8">
-        <li class="flex items-start space-x-4">
-          <div class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center flex-shrink-0">
-            <span class="text-white font-crimson font-bold">1</span>
-          </div>
-          <div>
-            <h3 class="font-crimson text-xl font-medium text-gray-900 mb-2">Cropping (remove pixels)</h3>
-            <p class="text-gray-700">Best when your subject is centered and you have some margin to trim. Cropping always reduces the image size, so start with the highest resolution original possible.</p>
-          </div>
-        </li>
-        <li class="flex items-start space-x-4">
-          <div class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center flex-shrink-0">
-            <span class="text-white font-crimson font-bold">2</span>
-          </div>
-          <div>
-            <h3 class="font-crimson text-xl font-medium text-gray-900 mb-2">Padding / Canvas Expand (add space)</h3>
-            <p class="text-gray-700">Add white, black, or blurred background to reach the target ratio without losing any of the original image. Common for album artwork, social media banners, and product photos.</p>
-          </div>
-        </li>
-        <li class="flex items-start space-x-4">
-          <div class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center flex-shrink-0">
-            <span class="text-white font-crimson font-bold">3</span>
-          </div>
-          <div>
-            <h3 class="font-crimson text-xl font-medium text-gray-900 mb-2">Use an Online Aspect Ratio Converter</h3>
-            <p class="text-gray-700">Tools like our Image Resizer let you enter exact target dimensions and choose whether to crop or pad — giving you the right ratio in seconds without any manual calculation.</p>
-          </div>
-        </li>
-      </ol>
-
-      <div class="bg-gradient-to-br from-blue-50 to-indigo-50 border-2 border-blue-200 rounded-xl p-6 mb-8">
-        <div class="flex items-start space-x-3">
-          <svg class="w-6 h-6 text-blue-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-          </svg>
-          <div>
-            <h4 class="font-crimson text-lg font-medium text-blue-900 mb-2">Never stretch — always crop or pad</h4>
-            <p class="text-blue-800 text-sm">
-              Stretching an image to change its ratio distorts your subject and looks unprofessional. Use our free <a href="/resize" class="underline font-medium hover:text-blue-600">Image Resizer</a> to crop to any aspect ratio while preserving the subject.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <h2 class="font-crimson text-[30px] md:text-[40px] text-gray-900 mt-12 mb-6">Frequently Asked Questions</h2>
-
-      <div class="space-y-6 mb-8">
-        <div class="bg-white border-2 border-gray-200 rounded-xl p-6">
-          <h3 class="font-crimson text-xl text-gray-900 mb-3">What is a 3:2 aspect ratio in pixels?</h3>
-          <p class="text-gray-700">A 3:2 ratio means for every 3 pixels of width there are 2 pixels of height. Common 3:2 resolutions: 3000×2000, 4500×3000, 6000×4000. This is the standard ratio for DSLR cameras and matches a 4×6" print.</p>
-        </div>
-        <div class="bg-white border-2 border-gray-200 rounded-xl p-6">
-          <h3 class="font-crimson text-xl text-gray-900 mb-3">What aspect ratio should I use for Instagram?</h3>
-          <p class="text-gray-700">Instagram supports 1:1 (square, 1080×1080), 4:5 (portrait, 1080×1350), and 1.91:1 (landscape, 1080×566). The 4:5 portrait ratio gets the most screen real estate in the feed.</p>
-        </div>
-        <div class="bg-white border-2 border-gray-200 rounded-xl p-6">
-          <h3 class="font-crimson text-xl text-gray-900 mb-3">How do I calculate an aspect ratio from pixel dimensions?</h3>
-          <p class="text-gray-700">Divide both dimensions by their Greatest Common Divisor (GCD). For 1920×1080: GCD is 120, so 1920÷120 = 16 and 1080÷120 = 9 → ratio is 16:9. Or simply divide width by height: 1920÷1080 = 1.78 ≈ 16:9.</p>
-        </div>
-      </div>
-
-      <!-- CTA -->
-      <div class="bg-gradient-to-br from-tertiary to-green-50 border-2 border-secondary/30 rounded-2xl p-8 text-center">
-        <h3 class="font-crimson text-2xl md:text-3xl text-gray-900 mb-4">Change Your Image Aspect Ratio Instantly</h3>
-        <p class="text-gray-700 mb-6">Use our free Image Resizer to crop or resize any image to the exact aspect ratio you need for any platform.</p>
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/resize" class="px-6 py-3 bg-gradient-to-br from-primary to-secondary hover:from-secondary hover:to-primary text-white rounded-xl font-crimson font-semibold transition-all duration-300 hover:scale-105 shadow-lg">
-            Resize Image Free
-          </a>
-          <a href="/blogs" class="px-6 py-3 bg-white hover:bg-gray-50 text-primary border-2 border-primary rounded-xl font-crimson font-semibold transition-all duration-300">
-            More Guides
-          </a>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Share Section -->
-    <div class="mt-12 pt-8 border-t-2 border-gray-200">
-      <p class="font-crimson text-lg font-medium text-gray-900 mb-4">Share this article</p>
-      <div class="flex space-x-4">
-        <button class="w-10 h-10 bg-gradient-to-br from-primary to-secondary hover:from-secondary hover:to-primary text-white rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-        </button>
-        <button class="w-10 h-10 bg-gradient-to-br from-primary to-secondary hover:from-secondary hover:to-primary text-white rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
-        </button>
-        <button class="w-10 h-10 bg-gradient-to-br from-primary to-secondary hover:from-secondary hover:to-primary text-white rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- Related Articles -->
-    <div class="mt-16 mb-16">
-      <h2 class="font-crimson text-[30px] md:text-[40px] text-gray-900 mb-8">Related Articles</h2>
-      <div class="grid md:grid-cols-3 gap-6">
-        <a href="/blogs/photo-frame-sizes-guide" class="group">
-          <div class="bg-white border-2 border-gray-200 rounded-xl overflow-hidden hover:border-primary transition-all duration-300">
-            <div class="h-40 bg-gradient-to-br from-tertiary to-green-50"></div>
-            <div class="p-4">
-              <h3 class="font-crimson text-lg text-gray-900 group-hover:text-primary transition-colors mb-2">Standard Photo Frame Sizes</h3>
-              <p class="text-gray-600 text-sm">Complete frame dimension guide...</p>
-            </div>
-          </div>
-        </a>
-        <a href="/blogs/twitter-image-size-guide" class="group">
-          <div class="bg-white border-2 border-gray-200 rounded-xl overflow-hidden hover:border-primary transition-all duration-300">
-            <div class="h-40 bg-gradient-to-br from-tertiary to-green-50"></div>
-            <div class="p-4">
-              <h3 class="font-crimson text-lg text-gray-900 group-hover:text-primary transition-colors mb-2">Twitter / X Image Size Guide</h3>
-              <p class="text-gray-600 text-sm">Perfect dimensions for Twitter...</p>
-            </div>
-          </div>
-        </a>
-        <a href="/blogs/standard-photo-print-sizes" class="group">
-          <div class="bg-white border-2 border-gray-200 rounded-xl overflow-hidden hover:border-primary transition-all duration-300">
-            <div class="h-40 bg-gradient-to-br from-tertiary to-green-50"></div>
-            <div class="p-4">
-              <h3 class="font-crimson text-lg text-gray-900 group-hover:text-primary transition-colors mb-2">Standard Photo Print Sizes</h3>
-              <p class="text-gray-600 text-sm">All print sizes guide...</p>
-            </div>
-          </div>
-        </a>
-      </div>
-    </div>
-
-  </article>
-</Layout>
+  <div class="cta">
+    <h2>Change your image's aspect ratio</h2>
+    <a class="btn" href="/crop">Crop to a ratio</a>
+    <a class="btn alt" href="/resize">Resize with fill or fit</a>
+  </div>
+</GuideLayout>

@@ -1,0 +1,121 @@
+{
+  "meta_title": "Crop Image for Instagram Portrait (4:5, 1080x1350)",
+  "meta_description": "Crop any photo to a 4:5 Instagram portrait and save it at 1080 × 1350 px. Drag the frame to choose what stays. Processed in your browser, never uploaded.",
+  "h1": "Crop Image for an Instagram Portrait Post",
+  "subtitle": "Drag a 4:5 frame over your photo and save it at 1080 × 1350 px. Your image is processed in your browser and never uploaded.",
+  "tool_workspace": {
+    "h2": "Crop to 1080 × 1350 px",
+    "description": "Add an image, move or resize the 4:5 frame, and the selected area is saved at 1080 × 1350 px.",
+    "spec_badge": "1080 x 1350 px",
+    "spec_ratio": "Ratio: 4:5",
+    "features_list": [
+      "Frame locked to the 1080 × 1350 shape",
+      "Saved at exactly 1080 × 1350 px",
+      "JPG, PNG and WebP up to 20 MB",
+      "No upload, no sign-up, no watermark"
+    ]
+  },
+  "how_to": {
+    "title": "How to crop a photo for an Instagram portrait post",
+    "step1_title": "1. Add your photo",
+    "step1_text": "Select or drag in a JPG, PNG or WebP. It opens in your browser; nothing is uploaded.",
+    "step2_title": "2. Use the portrait frame",
+    "step2_text": "The 1080×1350 ratio button is already selected, so the frame keeps the 4:5 shape.",
+    "step3_title": "3. Frame your subject",
+    "step3_text": "Drag the frame and its handles until the subject sits where you want it.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the crop at 1080 × 1350 px. It keeps your original file format."
+  },
+  "requirements": {
+    "h2": "Instagram photo size rules",
+    "intro": "What Instagram's Help Centre says about photo resolution, next to what this page produces.",
+    "rows": [
+      { "label": "Largest width kept", "value": "1080 px" },
+      { "label": "Supported aspect ratios", "value": "From 1.91:1 (landscape) to 3:4 (portrait); at 1080 px wide, a height of 566 to 1440 px" },
+      { "label": "Width 320–1080 px", "value": "Kept at the original resolution if the ratio is supported" },
+      { "label": "Narrower than 320 px", "value": "Enlarged to 320 px wide" },
+      { "label": "Wider than 1080 px", "value": "Reduced to 1080 px wide" },
+      { "label": "Unsupported ratio", "value": "Cropped to fit a supported ratio" },
+      { "label": "4:5 by name", "value": "Not mentioned on this help page; 1080 × 1350 falls inside the stated range" },
+      { "label": "This page makes", "value": "1080 × 1350 px, 4:5 (portrait)" }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "A 1080 × 1350 crop is at the full 1080 px width and inside Instagram's supported range, so by the rules on the help page it should be posted as you framed it.",
+      "Instagram's page gives a range rather than one recommended portrait size. 4:5 is a common choice, not a figure Instagram names."
+    ],
+    "sources_label": "Source:",
+    "sources": [
+      {
+        "label": "Instagram Help Centre: Image resolution of photos you share on Instagram",
+        "url": "https://help.instagram.com/1631821640426723"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Why crop a portrait yourself",
+      "paragraphs": [
+        "Phone photos are usually 3:4 or 9:16, so turning one into a 4:5 portrait means losing a strip from the top or bottom. Cropping lets you choose which strip goes, for example keeping a face near the top of the frame or the feet in a full-length shot.",
+        "If your subjects are centred, or you have a whole carousel to prepare, the Instagram portrait resizer is quicker: it crops from the centre and handles several files at once. The cropper works on one image at a time."
+      ]
+    },
+    {
+      "h2": "Other Instagram shapes",
+      "paragraphs": [
+        "The cropper also has 1:1, 16:9, 4:3, 3:2 and 9:16 buttons and a Free mode, but only the 1080×1350 button scales the result to an exact size. For a square post, use the Instagram post cropper, which saves at 1080 × 1080 px. For 3:4, crop with Free and then set 1080 × 1440 in the image resizer."
+      ]
+    },
+    {
+      "h2": "Output size and quality",
+      "paragraphs": [
+        "While the 1080×1350 ratio is selected, the crop is scaled to exactly 1080 × 1350 px. JPG and WebP are saved at 95% quality and PNG stays PNG. If you frame a small area of a small photo, it is enlarged to 1080 px wide and may look soft, so frame generously or start from a larger original."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Instagram portrait cropper: common questions",
+    "items": [
+      {
+        "q": "What size does this cropper make?",
+        "a": "1080 × 1350 px, a 4:5 portrait at the full 1080 px width Instagram keeps."
+      },
+      {
+        "q": "Will Instagram crop my 4:5 photo again?",
+        "a": "Instagram says it crops photos outside 1.91:1 to 3:4. A 4:5 crop is inside that range, so it should be posted as you framed it."
+      },
+      {
+        "q": "Is 4:5 the official Instagram portrait size?",
+        "a": "The Instagram help page we checked does not name 4:5. It gives a range up to 3:4, and 4:5 is a common choice inside it."
+      },
+      {
+        "q": "Can I crop to 3:4 instead?",
+        "a": "There is no 3:4 button. Choose Free and crop by eye, then use the image resizer to set 1080 × 1440 px."
+      },
+      {
+        "q": "Why is my crop blurry?",
+        "a": "A small framed area is enlarged to 1080 × 1350. Frame more of the photo or start from a larger original."
+      },
+      {
+        "q": "Can I crop several photos at once?",
+        "a": "No, the cropper handles one image at a time. The Instagram portrait resizer can process a batch with a centre crop and give you a ZIP."
+      },
+      {
+        "q": "Are my photos uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      { "label": "Resize: Instagram portrait", "href": "/resize/instagram-portrait", "text": "Batch, centre-cropped to 1080 × 1350" },
+      { "label": "Crop: Instagram post", "href": "/crop/instagram-post", "text": "Square 1080 × 1080 px" },
+      { "label": "Crop: Instagram story", "href": "/crop/instagram-story", "text": "1080 × 1920 px, 9:16" },
+      { "label": "Crop: Pinterest Pin", "href": "/crop/pinterest-pin", "text": "1000 × 1500 px, 2:3" },
+      { "label": "Image resizer", "href": "/resize", "text": "Any size in px, %, cm, mm or inches" },
+      { "label": "Image cropper", "href": "/crop", "text": "Pick exactly what stays in the frame" }
+    ]
+  }
+}

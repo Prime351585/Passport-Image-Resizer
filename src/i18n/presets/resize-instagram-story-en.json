@@ -1,0 +1,123 @@
+{
+  "meta_title": "Resize Image for Instagram Story (1080x1920)",
+  "meta_description": "Resize photos to 1080 × 1920 px, a full-screen 9:16 Instagram Story size. No stretching, batch ZIP download. Processed in your browser and never uploaded.",
+  "h1": "Resize Image for an Instagram Story",
+  "subtitle": "Make a full-screen 9:16 image at 1080 × 1920 px. Your images are processed in your browser and never uploaded.",
+  "tool_workspace": {
+    "h2": "Resize to 1080 × 1920 px",
+    "description": "Add one or more images. Each is cropped from the centre to the 9:16 shape and scaled to 1080 × 1920 px.",
+    "spec_badge": "1080 x 1920 px",
+    "spec_ratio": "Ratio: 9:16",
+    "features_list": [
+      "Starts at 1080 × 1920 px with no stretching",
+      "Several images at once, downloaded as a ZIP",
+      "JPG, PNG and WebP up to 20 MB each",
+      "No upload, no sign-up, no watermark"
+    ]
+  },
+  "how_to": {
+    "title": "How to resize an image for an Instagram Story",
+    "step1_title": "1. Add your images",
+    "step1_text": "Select or drag in JPG, PNG or WebP files. They open in your browser; nothing is uploaded.",
+    "step2_title": "2. Check the size",
+    "step2_text": "Width and height are already 1080 × 1920 and the method is Fill, so the picture is never stretched.",
+    "step3_title": "3. Crop or pad",
+    "step3_text": "Keep Fill to trim the sides from the centre, or pick Fit to keep the whole picture on a white 9:16 background.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the image, or a ZIP if you added several, and add it to your Story."
+  },
+  "requirements": {
+    "h2": "Instagram Story image size",
+    "intro": "We did not find a pixel size for ordinary (non-ad) Stories in Instagram's Help Centre. The figures below come from Meta's Ads Guide for image ads in Instagram Stories, which is the closest official guidance.",
+    "rows": [
+      { "label": "Organic Story size", "value": "Not stated in Instagram's Help Centre" },
+      { "label": "Story ad ratio (Meta Ads Guide)", "value": "9:16" },
+      { "label": "Story ad resolution (Meta Ads Guide)", "value": "1440 × 2560 px recommended" },
+      { "label": "Story ad file type", "value": "JPG or PNG" },
+      { "label": "Story ad file size", "value": "Up to 30 MB" },
+      { "label": "Story ad minimum width", "value": "500 px" },
+      { "label": "Space to keep clear (ads)", "value": "About 14% at the top, 35% at the bottom and 6% on each side" },
+      { "label": "This page makes", "value": "1080 × 1920 px, 9:16" }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "1080 × 1920 is a common Story size, not an official Instagram requirement. It has the same 9:16 shape as Meta's recommended 1440 × 2560 for Story ads. If your source is large enough and you want the ad resolution, type 1440 × 2560 into the fields.",
+      "Meta's ad guidance lists JPG and PNG. The resizer keeps your format, so if you start from a WebP, convert it with the WebP to JPG tool afterwards.",
+      "The clear-space figures are for ads, where the call-to-action sits at the bottom. For ordinary Stories they are still a useful margin for text and faces."
+    ],
+    "sources_label": "Source:",
+    "sources": [
+      {
+        "label": "Meta Ads Guide: Image ad specs on Instagram Stories",
+        "url": "https://www.facebook.com/business/ads-guide/update/image/instagram-story"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Why 1080 × 1920",
+      "paragraphs": [
+        "Stories fill a phone screen in portrait, and Meta's Ads Guide gives 9:16 as the ratio for Story images. 1080 × 1920 is that shape at 1080 px wide, the same width Instagram's Help Centre gives as the maximum for feed photos. Instagram does not publish a pixel size for organic Stories, so treat 1080 × 1920 as a sensible choice rather than a rule."
+      ]
+    },
+    {
+      "h2": "Fitting a photo into 9:16",
+      "paragraphs": [
+        "Most phone photos are 3:4, which is wider than 9:16. With Fill, the resizer scales the photo to cover the full 1080 × 1920 and trims the sides equally. A landscape photo loses a lot from each side, so check that the subject is near the middle.",
+        "With Fit, the whole photo is kept and placed on a white 1080 × 1920 background. That works for a landscape photo or a screenshot you want to show complete; you can add text or stickers in the white space inside Instagram.",
+        "If the subject is off-centre, use the Instagram Story cropper to choose the area yourself."
+      ]
+    },
+    {
+      "h2": "Keeping text and faces visible",
+      "paragraphs": [
+        "Meta's Ads Guide suggests keeping roughly the top 14%, the bottom 35% and 6% on each side free of text and logos in Story ads, so they are not covered by the profile icon or the call-to-action. On a 1080 × 1920 image that is about 270 px at the top, 670 px at the bottom and 65 px at each side. Ordinary Stories have less on screen at the bottom, but keeping key content in the middle is a safe habit."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Instagram Story resizer: common questions",
+    "items": [
+      {
+        "q": "What size is an Instagram Story?",
+        "a": "Instagram's Help Centre does not give a pixel size for ordinary Stories. Meta's Ads Guide recommends 9:16 at 1440 × 2560 px for Story image ads. 1080 × 1920, which this page makes, is the same 9:16 shape."
+      },
+      {
+        "q": "Should I use 1080 × 1920 or 1440 × 2560?",
+        "a": "Both are 9:16. 1440 × 2560 is Meta's recommended resolution for Story ads; 1080 × 1920 is a common size and gives a smaller file. Only go bigger if your source photo is at least that large."
+      },
+      {
+        "q": "Why is my Story photo zoomed in or cut off?",
+        "a": "A photo that is wider than 9:16 has to be cropped or zoomed to fill the screen. Resize it to 1080 × 1920 with Fill to choose a centre crop, or Fit to keep the whole photo with white space."
+      },
+      {
+        "q": "Which file format should I use?",
+        "a": "Meta's Story ad specs list JPG or PNG. This tool keeps your format, so JPG stays JPG and PNG stays PNG. Convert a WebP to JPG first if you are unsure."
+      },
+      {
+        "q": "Where should I put text on a Story?",
+        "a": "Away from the edges. Meta's ad guidance suggests keeping about 14% at the top, 35% at the bottom and 6% at each side clear."
+      },
+      {
+        "q": "Can I resize several Story images at once?",
+        "a": "Yes. Add them all; they are resized with the same settings and downloaded as one ZIP file."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      { "label": "Crop: Instagram story", "href": "/crop/instagram-story", "text": "Pick the 9:16 area yourself" },
+      { "label": "Resize: Instagram portrait", "href": "/resize/instagram-portrait", "text": "1080 × 1350 px, 4:5" },
+      { "label": "Resize: Instagram post", "href": "/resize/instagram-post", "text": "1080 × 1080 px square" },
+      { "label": "WebP to JPG", "href": "/webp-to-jpeg", "text": "Convert WebP files to JPG" },
+      { "label": "Image resizer", "href": "/resize", "text": "Any size in px, %, cm, mm or inches" },
+      { "label": "Image compressor", "href": "/compress", "text": "Make the file smaller in KB" }
+    ]
+  }
+}

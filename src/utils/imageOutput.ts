@@ -10,6 +10,24 @@ export function mimeOfDataUrl(dataUrl: string): OutputMime {
   return 'image/jpeg';
 }
 
+/**
+ * Can this browser encode WebP from a canvas? Safari can't: it quietly returns
+ * PNG instead, which would give a PNG file named .webp. Cached after first call.
+ */
+let webpEncodeSupport: boolean | undefined;
+export function supportsWebpEncoding(): boolean {
+  if (webpEncodeSupport === undefined) {
+    try {
+      const c = document.createElement('canvas');
+      c.width = c.height = 1;
+      webpEncodeSupport = c.toDataURL('image/webp').startsWith('data:image/webp');
+    } catch {
+      webpEncodeSupport = false;
+    }
+  }
+  return webpEncodeSupport;
+}
+
 export function extForMime(mime: string): string {
   if (mime === 'image/png') return 'png';
   if (mime === 'image/webp') return 'webp';

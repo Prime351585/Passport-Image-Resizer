@@ -1,0 +1,109 @@
+---
+// Shared shell for blog guides. Files starting with "_" are not routes in Astro.
+import Layout from '../../layouts/Layout.astro';
+import { generateArticleSchema } from '../../utils/schemas';
+
+interface RelatedLink { href: string; title: string; text: string }
+
+interface Props {
+  slug: string;              // URL slug under /blogs/
+  metaTitle: string;         // <title>
+  description: string;       // meta description
+  headline: string;          // schema headline
+  h1: string;
+  breadcrumb: string;
+  category: string;
+  datePublished: string;     // YYYY-MM-DD
+  dateModified: string;      // YYYY-MM-DD
+  readTime: string;
+  related?: RelatedLink[];
+}
+
+const {
+  slug, metaTitle, description, headline, h1, breadcrumb, category,
+  datePublished, dateModified, readTime, related = [],
+} = Astro.props;
+
+const url = `https://www.resize-it.com/blogs/${slug}`;
+const articleSchema = generateArticleSchema({ headline, description, url, datePublished, dateModified });
+
+const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const fmtMonth = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', timeZone: 'UTC' });
+---
+
+<Layout title={metaTitle} description={description} structuredData={articleSchema} ogType="article">
+  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-[80px] md:mt-10 mb-16">
+
+    <nav class="mb-8" aria-label="Breadcrumb">
+      <ol class="flex items-center space-x-2 text-sm text-gray-600">
+        <li><a href="/" class="hover:text-primary transition-colors">Home</a></li>
+        <li><span class="text-gray-400">/</span></li>
+        <li><a href="/blogs" class="hover:text-primary transition-colors">Blog</a></li>
+        <li><span class="text-gray-400">/</span></li>
+        <li class="text-gray-900">{breadcrumb}</li>
+      </ol>
+    </nav>
+
+    <div class="mb-6">
+      <span class="px-4 py-2 bg-primary text-white text-sm font-crimson font-medium rounded-full">{category}</span>
+    </div>
+
+    <h1 class="font-crimson text-[40px] md:text-[56px] leading-tight text-gray-900 mb-6">{h1}</h1>
+
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-gray-600 mb-8 pb-8 border-b-2 border-gray-200 text-sm md:text-base">
+      <span>By the Resize-It team</span>
+      <span class="text-gray-400">•</span>
+      <span><strong class="text-gray-900">Updated {fmtMonth(dateModified)}</strong> (<time datetime={dateModified}>{fmt(dateModified)}</time>)</span>
+      <span class="text-gray-400">•</span>
+      <span>First published <time datetime={datePublished}>{fmt(datePublished)}</time></span>
+      <span class="text-gray-400">•</span>
+      <span>{readTime}</span>
+    </div>
+
+    <div class="guide-body">
+      <slot />
+    </div>
+
+    {related.length > 0 && (
+      <div class="mt-16">
+        <h2 class="font-crimson text-[30px] md:text-[40px] text-gray-900 mb-8">Related guides</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          {related.map((r) => (
+            <a href={r.href} class="group block bg-white border-2 border-gray-200 rounded-xl p-5 hover:border-primary transition-all duration-300">
+              <h3 class="font-crimson text-xl text-gray-900 group-hover:text-primary transition-colors mb-2">{r.title}</h3>
+              <p class="text-gray-600 text-sm">{r.text}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+  </article>
+</Layout>
+
+<style is:global>
+  .guide-body { color: #374151; font-size: 1.125rem; line-height: 1.75; }
+  .guide-body > * + * { margin-top: 1.1rem; }
+  .guide-body h2 { font-family: var(--font-crimson); font-size: 2.1rem; line-height: 1.2; color: #111827; margin-top: 3rem; margin-bottom: 1rem; }
+  .guide-body h3 { font-family: var(--font-crimson); font-size: 1.5rem; line-height: 1.3; color: #111827; margin-top: 2rem; margin-bottom: 0.5rem; }
+  .guide-body a { color: var(--color-primary); text-decoration: underline; text-underline-offset: 2px; }
+  .guide-body a:hover { color: var(--color-secondary); }
+  .guide-body ul { list-style: disc; padding-left: 1.5rem; }
+  .guide-body ol { list-style: decimal; padding-left: 1.5rem; }
+  .guide-body li + li { margin-top: 0.4rem; }
+  .guide-body code { background: #f3f4f6; padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.95em; }
+  .guide-body .table-wrap { overflow-x: auto; border: 2px solid #e5e7eb; border-radius: 0.75rem; }
+  .guide-body table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+  .guide-body th { background: var(--color-tertiary); text-align: left; padding: 0.75rem 1rem; font-family: var(--font-crimson); font-size: 1.1rem; color: #111827; }
+  .guide-body td { padding: 0.75rem 1rem; border-top: 1px solid #e5e7eb; vertical-align: top; }
+  .guide-body tbody tr:nth-child(even) { background: #f9fafb; }
+  .guide-body .box { background: linear-gradient(135deg, var(--color-tertiary), #f0fdf4); border: 2px solid rgba(107, 142, 35, 0.3); border-radius: 1rem; padding: 1.5rem; }
+  .guide-body .note { background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 0.5rem; padding: 1rem 1.25rem; }
+  .guide-body .sources { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 0.75rem; padding: 1.25rem 1.5rem; font-size: 1rem; }
+  .guide-body .sources h2 { margin-top: 0; font-size: 1.6rem; }
+  .guide-body .cta { background: linear-gradient(135deg, var(--color-tertiary), #f0fdf4); border: 2px solid rgba(107, 142, 35, 0.3); border-radius: 1rem; padding: 2rem; text-align: center; margin-top: 2.5rem; }
+  .guide-body .cta h2, .guide-body .cta h3 { margin-top: 0; }
+  .guide-body .btn { display: inline-block; margin: 0.35rem; padding: 0.85rem 1.75rem; border-radius: 0.75rem; font-family: var(--font-crimson); font-weight: 600; font-size: 1.15rem; text-decoration: none; background: var(--color-primary); color: #fff; }
+  .guide-body .btn:hover { background: var(--color-secondary); color: #fff; }
+  .guide-body .btn.alt { background: #fff; color: var(--color-primary); border: 2px solid var(--color-primary); }
+  .guide-body .faq h3 { font-size: 1.3rem; margin-top: 1.5rem; }
+</style>

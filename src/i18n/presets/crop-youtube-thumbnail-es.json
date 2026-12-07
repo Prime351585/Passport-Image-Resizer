@@ -2,11 +2,11 @@
   "meta_title": "Recortador de imágenes YouTube gratis | Recortar a 16:9 en línea",
   "meta_description": "Recorta imágenes online al instante para adaptarlas a la proporción oficial de YouTube (16:9). 100% privado en su navegador.",
   "h1": "Recortador de imágenes YouTube gratis",
-  "subtitle": "Recorte fotos perfectamente para YouTube. Graba exactamente 1280x720 píxeles (16:9) al instante.",
+  "subtitle": "Recorte fotos perfectamente para YouTube. Graba exactamente 3840x2160 píxeles (16:9) al instante.",
   "tool_workspace": {
     "h2": "Estudio interactivo de recorte para YouTube",
     "description": "Suba su archivo para alinearlo con el cuadro de recorte oficial de YouTube (16:9). Proceso local.",
-    "spec_badge": "1280 x 720 píxeles",
+    "spec_badge": "3840 x 2160 píxeles",
     "spec_ratio": "Relación: 16:9"
   },
   "how_to": {
@@ -23,7 +23,7 @@
   "faq": {
     "h2": "Preguntas frecuentes sobre recorte en YouTube",
     "q1": "¿Cuál es el tamaño oficial para publicaciones de YouTube?",
-    "a1": "Las dimensiones recomendadas son 1280x720 píxeles, que corresponden a la proporción 16:9.",
+    "a1": "Las dimensiones recomendadas son 3840x2160 píxeles, que corresponden a la proporción 16:9.",
     "q2": "¿Se suben mis fotos?",
     "a2": "No. La herramienta procesa su imagen de forma local en su متصفح."
   }

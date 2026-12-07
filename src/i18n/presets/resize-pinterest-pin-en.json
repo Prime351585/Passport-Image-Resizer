@@ -1,30 +1,173 @@
 {
-  "meta_title": "Free Pinterest Image Resizer | Resize to 1000x1500 px Online",
-  "meta_description": "Resize your images instantly to fit Pinterest standard sizes. Change size to exact 1000x1500 px (2:3) online. 100% private and secure.",
-  "h1": "Free Pinterest Image Resizer",
-  "subtitle": "Scale your photos perfectly for Pinterest. Resize to exact 1000x1500 px (2:3) instantly with no quality loss.",
+  "meta_title": "Resize Image for Pinterest Pin (1000x1500, 2:3)",
+  "meta_description": "Resize images to 1000 × 1500 px, the 2:3 size Pinterest recommends for Pins, without stretching. Batch resize with ZIP. Processed in your browser, not uploaded.",
+  "h1": "Resize Image for a Pinterest Pin",
+  "subtitle": "Make a 1000 × 1500 px, 2:3 Pin, the size Pinterest recommends. Your image is processed in your browser and never uploaded.",
   "tool_workspace": {
-    "h2": "Interactive Pinterest Resizing Studio",
-    "description": "Upload your file to resize to official Pinterest specs. Processed locally in your browser.",
+    "h2": "Resize to 1000 × 1500 px",
+    "description": "Add one or more images. Each is cropped from the centre to 2:3 and scaled to 1000 × 1500 px.",
     "spec_badge": "1000 x 1500 px",
-    "spec_ratio": "Ratio: 2:3"
+    "spec_ratio": "Ratio: 2:3",
+    "features_list": [
+      "Starts at 1000 × 1500 px with no stretching",
+      "Several images at once, downloaded as a ZIP",
+      "JPG, PNG and WebP up to 20 MB each",
+      "No upload, no sign-up, no watermark"
+    ]
   },
   "how_to": {
-    "title": "How to Resize for Pinterest Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select your JPG, PNG, or WebP. The file loads in client-side memory instantly.",
-    "step2_title": "2. Select Preset size",
-    "step2_text": "The width and height fields lock automatically to 1000x1500 px.",
-    "step3_title": "3. Fit or Stretch Option",
-    "step3_text": "Choose whether to stretch the image to fit, pad the background, or crop the edges.",
-    "step4_title": "4. Download Resized Image",
-    "step4_text": "Click 'Resize' and download your perfectly scaled Pinterest file."
+    "title": "How to resize an image for Pinterest",
+    "step1_title": "1. Add your images",
+    "step1_text": "Select or drag in JPG, PNG or WebP files. They open in your browser; nothing is uploaded.",
+    "step2_title": "2. Check the size",
+    "step2_text": "Width and height are already 1000 × 1500 px, and the method is Fill, so nothing is stretched.",
+    "step3_title": "3. Crop or pad",
+    "step3_text": "Keep Fill to crop the sides from the centre, or pick Fit to keep the whole image with white bars.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the Pin, or a ZIP if you added several images."
   },
+  "requirements": {
+    "h2": "Pinterest image Pin requirements",
+    "intro": "What Pinterest's help pages say about image Pins, next to what this page produces.",
+    "rows": [
+      {
+        "label": "Recommended size",
+        "value": "2:3 aspect ratio, or 1000 × 1500 px"
+      },
+      {
+        "label": "Taller than 2:3",
+        "value": "May get cut off in people's feeds"
+      },
+      {
+        "label": "File types",
+        "value": "BMP, JPEG, PNG, TIFF or WebP for Pins; PNG or JPEG for standard image ads"
+      },
+      {
+        "label": "Maximum file size",
+        "value": "20 MB on the web (standard image ads: 20 MB on desktop, 32 MB in the app)"
+      },
+      {
+        "label": "Colour",
+        "value": "Images are converted to 8-bit RGB JPEG; Pinterest suggests uploading sRGB PNG to avoid a loss in quality"
+      },
+      {
+        "label": "This page makes",
+        "value": "1000 × 1500 px, 2:3"
+      }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "The 2:3 and 1000 × 1500 px recommendation is in Pinterest's ad specs for standard image Pins, which Pinterest says can also be used for organic (unpaid) Pins. The general Pin specs page lists file types and size limits but no pixel size.",
+      "Pinterest adds a faint colour layer to image Pins with a white or black background in the home feed, so a pure white Pin can look slightly grey. That is Pinterest, not your file."
+    ],
+    "sources_label": "Sources:",
+    "sources": [
+      {
+        "label": "Pinterest Business help: Review ad specs",
+        "url": "https://help.pinterest.com/en/business/article/pinterest-product-specs"
+      },
+      {
+        "label": "Pinterest help: Review Pin specs",
+        "url": "https://help.pinterest.com/en/article/review-pin-specs"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Why 2:3 and 1000 × 1500 px",
+      "paragraphs": [
+        "Pinterest's ad specs recommend a 2:3 aspect ratio, or 1000 × 1500 px, for standard image Pins, and warn that Pins taller than 2:3 might get cut off in feeds. A 2:3 Pin is tall enough to stand out in the grid without losing its bottom edge."
+      ]
+    },
+    {
+      "h2": "Fitting a landscape photo into a tall Pin",
+      "paragraphs": [
+        "Most camera photos are wider than 2:3, so something has to give:"
+      ],
+      "list": [
+        "Fill (the default here) keeps the full height and trims the sides equally. Good when the subject is in the middle.",
+        "Fit keeps the whole photo and adds white space above and below. Useful if you plan to add text in that space with another app.",
+        "The Pinterest Pin cropper lets you choose which part of a wide photo becomes the Pin."
+      ]
+    },
+    {
+      "h2": "PNG or JPG",
+      "paragraphs": [
+        "Pinterest says it converts every image to an 8-bit RGB JPEG and suggests uploading sRGB PNG files to avoid a loss in quality. This resizer keeps a PNG as PNG. A PNG is larger, but far below Pinterest's 20 MB web limit at 1000 × 1500 px."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "Pinterest Photo Resizer FAQs",
-    "q1": "Will my resized image stretch or distort?",
-    "a1": "No. By using standard aspect ratios and padding options, the resizer keeps your photos perfectly proportioned.",
-    "q2": "Are my images secure?",
-    "a2": "Yes. No files are uploaded to external servers. All operations happen in JavaScript on your device's browser."
+    "h2": "Pinterest resizer: common questions",
+    "items": [
+      {
+        "q": "What is the best size for a Pinterest Pin?",
+        "a": "Pinterest recommends a 2:3 aspect ratio, or 1000 × 1500 px, for standard image Pins. This page resizes to 1000 × 1500 px."
+      },
+      {
+        "q": "Why is my Pin cut off in the feed?",
+        "a": "Pinterest says Pins with an aspect ratio taller than 2:3 might get cut off. Resize to 1000 × 1500 px so the whole Pin shows."
+      },
+      {
+        "q": "Which file types does Pinterest accept?",
+        "a": "Pinterest's Pin specs list BMP, JPEG, PNG, TIFF and WebP. Its ad specs for standard image ads list PNG and JPEG."
+      },
+      {
+        "q": "What is the maximum file size for a Pin?",
+        "a": "20 MB on the web, according to Pinterest's Pin specs. Standard image ads allow 20 MB on desktop and 32 MB in the app."
+      },
+      {
+        "q": "Why does my white Pin look slightly grey?",
+        "a": "Pinterest adds a faint colour layer to image Pins with a white or black background in the home feed. It is applied by Pinterest, not to your file."
+      },
+      {
+        "q": "Can I make a wide photo into a Pin without cropping?",
+        "a": "Yes. Switch the method to Fit: the whole photo is kept and white space fills the top and bottom."
+      },
+      {
+        "q": "Can I resize several Pins at once?",
+        "a": "Yes. Add several images; they are resized with the same settings and downloaded as a ZIP."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Crop: Pinterest Pin",
+        "href": "/crop/pinterest-pin",
+        "text": "Choose the 2:3 area yourself"
+      },
+      {
+        "label": "Resize: YouTube thumbnail",
+        "href": "/resize/youtube-thumbnail",
+        "text": "1280 × 720 px, 16:9"
+      },
+      {
+        "label": "Resize: Instagram post",
+        "href": "/resize/instagram-post",
+        "text": "1080 × 1080 px square"
+      },
+      {
+        "label": "Resize: Facebook cover",
+        "href": "/resize/facebook-cover",
+        "text": "851 × 315 px"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Any size in px, %, cm, mm or inches"
+      },
+      {
+        "label": "PNG to WebP",
+        "href": "/png-to-webp",
+        "text": "Convert format in the browser"
+      }
+    ]
   }
 }

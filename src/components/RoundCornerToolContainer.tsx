@@ -80,7 +80,6 @@ export default function RoundCornerToolContainer({ className = '' }: RoundCorner
         });
 
         const base64Data = resultUrl.split(',')[1];
-        let ext = img.name.split('.').pop() || 'png';
         const newName = `${img.name.substring(0, img.name.lastIndexOf('.'))}_rounded.png`;
         
         zip.file(newName, base64Data, {base64: true});

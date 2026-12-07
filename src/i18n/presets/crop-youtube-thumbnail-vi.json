@@ -2,11 +2,11 @@
   "meta_title": "Trình cắt hình ảnh YouTube miễn phí | Cắt thành hình vuông 16:9 trực tuyến",
   "meta_description": "Cắt hình ảnh trực tuyến ngay lập tức để phù hợp với tỷ lệ khung hình chính thức của YouTube (16:9). Cắt xén dựa trên trình duyệt, riêng tư 100% mà không làm giảm chất lượng.",
   "h1": "Trình cắt hình ảnh YouTube miễn phí",
-  "subtitle": "Cắt ảnh hoàn hảo cho YouTube. Cắt ngay lập tức đến độ phân giải chính xác 1280x720 pixel (16:9) mà không cần tải lên máy chủ.",
+  "subtitle": "Cắt ảnh hoàn hảo cho YouTube. Cắt ngay lập tức đến độ phân giải chính xác 3840x2160 pixel (16:9) mà không cần tải lên máy chủ.",
   "tool_workspace": {
     "h2": "Studio cắt xén YouTube tương tác",
     "description": "Tải tệp của bạn lên để phù hợp với hộp cắt chính thức của YouTube (16:9). Được xử lý cục bộ trong trình duyệt của bạn.",
-    "spec_badge": "1280 x 720 pixel",
+    "spec_badge": "3840 x 2160 pixel",
     "spec_ratio": "Tỷ lệ: 16:9"
   },
   "how_to": {
@@ -23,7 +23,7 @@
   "faq": {
     "h2": "Câu hỏi thường gặp về Trình cắt ảnh trên YouTube",
     "q1": "Kích thước chính thức cho bài đăng trên YouTube là gì?",
-    "a1": "Kích thước tiêu chuẩn được đề xuất là 1280x720 pixel, phù hợp với tỷ lệ khung hình 16:9.",
+    "a1": "Kích thước tiêu chuẩn được đề xuất là 3840x2160 pixel, phù hợp với tỷ lệ khung hình 16:9.",
     "q2": "Ảnh của tôi có được tải lên không?",
     "a2": "Không. Công cụ xử lý hình ảnh phía máy khách trên trình duyệt của thiết bị, giữ an toàn cho dữ liệu của bạn."
   }

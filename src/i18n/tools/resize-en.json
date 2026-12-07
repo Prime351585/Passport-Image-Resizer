@@ -1,54 +1,283 @@
 {
-  "meta_title": "Free Online Image Resizer | Change Image Size Securely",
-  "meta_description": "Resize images online instantly. Adjust width, height, or file size in pixels, percentages, inches, or cm. 100% private, browser-side scaling for JPG, PNG, and WebP.",
-  "h1": "Free Online Image Resizer",
-  "subtitle": "Scale your photos perfectly without losing quality. Adjust dimensions, change sizes, and format images for print, social media, or web performance—all processed securely within your browser.",
-  
+  "meta_title": "Resize Image Online: Pixels or %, Batch & Free | Resize-It",
+  "meta_description": "Resize one photo or a whole batch to exact pixels or a percentage. JPG, PNG and WebP. Runs in your browser, nothing is uploaded. No sign-up, no watermark.",
+  "h1": "Resize Image Online",
+  "subtitle": "Change the width and height of one photo or a whole batch, in pixels or percent. Everything happens in your browser, so your images are never uploaded. Free, with no sign-up and no watermark.",
   "tool_workspace": {
-    "h2": "Interactive Photo Resizing Studio",
-    "description": "Drag and drop your image below. Adjust width, height, or target file size to instantly resize your picture.",
+    "h2": "Resize your images",
+    "description": "Add one or more images, set the new size, then click Resize Image.",
     "features_list": [
-      "Multi-Unit Scaling (Pixels, %, Inches, mm, cm)",
-      "Lock Aspect Ratio (Prevent Distortion)",
-      "Smart Compression (Reduce File Size/KB)",
-      "Zero Server Uploads (100% Privacy)"
+      "Batch resize with ZIP download",
+      "Pixels, %, mm, cm or inches",
+      "Exact, Fit, Fill and Crop modes",
+      "Processed in your browser, never uploaded",
+      "No sign-up, no watermark"
     ]
   },
-
   "social_presets": {
-    "h2": "Resize for Social Media & Web Instantly",
-    "description": "Don't guess the dimensions. Use our one-click presets to perfectly scale your content for major platforms.",
-    "preset_1": "Instagram Square (1080x1080px)",
-    "preset_2": "YouTube Thumbnail (1280x720px)",
-    "preset_3": "Facebook Cover (1200x630px)",
-    "preset_4": "Pinterest Pin (1000x1500px)"
+    "h2": "Quick presets inside the tool",
+    "description": "Open Quick Presets in the resize settings to fill in a common size with one click. Presets switch the method to Fill, so the photo is cropped to the new shape instead of stretched; choose Fit under Advanced Settings if you would rather keep the whole picture with white bars.",
+    "preset_1": "Instagram Square (1080x1080 px)",
+    "preset_2": "YouTube Thumbnail (3840x2160 px)",
+    "preset_3": "Facebook Cover",
+    "preset_4": "Pinterest Pin (2:3)"
   },
-
   "how_to": {
-    "title": "How to Resize an Image Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select a JPG, PNG, GIF, or WebP file. Your image loads instantly directly into your browser memory without uploading to a remote server.",
-    "step2_title": "2. Choose Dimensions or Percentage",
-    "step2_text": "Enter exact new width and height values, select a standard print size (like 4x6 inches), or choose a percentage scale.",
-    "step3_title": "3. Lock Aspect Ratio",
-    "step3_text": "Ensure the 'Lock Proportions' chain icon is checked to prevent stretching, squeezing, or distorting your photo during the resize.",
-    "step4_title": "4. Apply and Download",
-    "step4_text": "Click 'Resize Image' to apply high-quality resampling algorithms locally, then download your optimized file."
+    "title": "How to resize an image",
+    "step1_title": "1. Add your images",
+    "step1_text": "Click to choose files, drag them in, or paste with Ctrl+V. JPG, PNG and WebP up to 20 MB each. Add several to resize them all at once.",
+    "step2_title": "2. Set the new size",
+    "step2_text": "Type a width and height and pick a unit: px, %, mm, cm or in. Keep Lock aspect ratio ticked to change both sides in proportion, or open Quick Presets for common sizes.",
+    "step3_title": "3. Choose a resize method",
+    "step3_text": "Under Advanced Settings pick Exact, Fit, Fill or Crop from center. The panel shows the final size in pixels before you download.",
+    "step4_title": "4. Resize and download",
+    "step4_text": "Click Resize Image. One image downloads directly; several download together as a ZIP. Each file keeps its original format."
   },
-
+  "sections": [
+    {
+      "h2": "Exact, Fit, Fill or Crop: which method to use",
+      "paragraphs": [
+        "When the new size has a different shape from your photo, something has to give. The photo can be stretched, padded or trimmed. The Resize Method menu under Advanced Settings lets you choose which."
+      ],
+      "table": {
+        "headers": [
+          "Method",
+          "What happens",
+          "Use it when"
+        ],
+        "rows": [
+          [
+            "Exact",
+            "The image is scaled to exactly the width and height you enter. If the shape differs, it is stretched or squeezed. With Lock aspect ratio ticked, the height follows each image's own proportions instead, so nothing is distorted.",
+            "You only care about the width, or the new size has the same shape as the photo."
+          ],
+          [
+            "Fit",
+            "The whole image is scaled to fit inside the box. Any space left over is filled with white bars. Nothing is cut off.",
+            "You must keep the whole picture, for example a square image made from a portrait photo."
+          ],
+          [
+            "Fill",
+            "The image is scaled to cover the whole box, and the overflow is trimmed equally from both sides. No stretching, no bars.",
+            "You need an exact size such as 1280x720 and can lose a little from the edges."
+          ],
+          [
+            "Crop from center",
+            "A window of the size you enter is cut from the center of the image at its original scale, with no resizing. If the image is smaller than that window, it is scaled up to cover it first, like Fill.",
+            "You want an exact-size piece of a large photo at full sharpness, such as a 1080 x 1080 detail from a 4000 px photo."
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Notes on Fit, transparency and format",
+      "list": [
+        "Fit paints the padding white. It also turns any transparent areas of a PNG or WebP white, because the white is painted under the whole image.",
+        "The output keeps the input format: a JPG stays a JPG, a PNG stays a PNG. JPG and WebP files are saved at 92% quality. PNG is lossless.",
+        "To change the format as well, resize first and then use one of the converters, such as JPG to WebP."
+      ]
+    },
+    {
+      "h2": "Resize vs compress: smaller in pixels or smaller in KB",
+      "paragraphs": [
+        "Resizing changes the number of pixels: the width and height. Compressing changes how many bytes are used to store those pixels: the file size in KB or MB. They are related but not the same.",
+        "Making an image smaller in pixels usually makes the file smaller too. Halve the width and the height and you keep only a quarter of the pixels, so the file often shrinks a lot. But this resizer has no quality or file-size setting. If an upload form gives you a KB limit, use the image compressor, which can aim at a maximum size such as 20, 50 or 100 KB and scales the image down only if it must.",
+        "If a form asks for both, for example 200x230 px and under 50 KB, resize to the pixel size here first, then compress the result.",
+        "A resized file can sometimes be larger than the original. This happens when you enlarge an image, or when the original JPG was saved at low quality and is re-saved here at 92%."
+      ]
+    },
+    {
+      "h2": "Pixels, print size and DPI",
+      "paragraphs": [
+        "Screens and upload forms only care about pixels. Print size depends on how many pixels are printed per inch, known as DPI or PPI. The maths is simple: pixels = inches x DPI. About 300 DPI is a common target for sharp photo prints; lower values can be fine for large prints viewed from a distance.",
+        "Be careful with the mm, cm and in units in this tool. They convert at 96 DPI, which is the size of an inch on a computer screen. So 4 x 6 in becomes 384 x 576 px. That works for on-screen layouts but is far too small for a sharp print. For printing, work out the pixels at 300 DPI and enter them in px instead.",
+        "The saved file does not carry a DPI value. When you print, set the paper size in the print dialog or tell the print shop the size you want. For passport and visa photos with head-size rules, use the passport photo maker instead."
+      ],
+      "table": {
+        "headers": [
+          "Print size",
+          "Pixels at 300 DPI (enter these in px)",
+          "What the in, cm or mm units here give (96 DPI)"
+        ],
+        "rows": [
+          [
+            "2 x 2 in",
+            "600 x 600",
+            "192 x 192"
+          ],
+          [
+            "35 x 45 mm",
+            "413 x 531",
+            "132 x 170"
+          ],
+          [
+            "4 x 6 in",
+            "1200 x 1800",
+            "384 x 576"
+          ],
+          [
+            "5 x 7 in",
+            "1500 x 2100",
+            "480 x 672"
+          ],
+          [
+            "8 x 10 in",
+            "2400 x 3000",
+            "768 x 960"
+          ],
+          [
+            "A4 (210 x 297 mm)",
+            "2480 x 3508",
+            "794 x 1123"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Enlarging a small image",
+      "paragraphs": [
+        "You can enter a size larger than the original and the tool will scale the image up. The browser fills in the new pixels by smoothing between the old ones, so the result looks softer. No resizer can add detail that was never captured.",
+        "Small enlargements usually look acceptable. Large ones, such as turning a 400 px photo into 3000 px, look blurry. If you need a big image, start from the largest original you have."
+      ]
+    },
+    {
+      "h2": "Popular sizes",
+      "paragraphs": [
+        "These are the sizes our presets use. Each preset page opens the resizer with the size filled in and Fill selected, so the photo is trimmed rather than stretched. The square preset uses Fit instead and adds white padding. Platforms change their recommendations, so check the platform's own help page if an exact size matters."
+      ],
+      "table": {
+        "headers": [
+          "Use",
+          "Pixels used by our preset",
+          "Where to find it"
+        ],
+        "rows": [
+          [
+            "Instagram square post",
+            "1080 x 1080",
+            "Instagram post preset page, or Quick Presets"
+          ],
+          [
+            "Instagram story",
+            "1080 x 1920",
+            "Quick Presets"
+          ],
+          [
+            "YouTube thumbnail",
+            "3840 x 2160",
+            "YouTube thumbnail preset page, or Quick Presets"
+          ],
+          [
+            "Pinterest pin",
+            "2:3 portrait",
+            "Pinterest pin preset page, or Quick Presets"
+          ],
+          [
+            "X (Twitter) header",
+            "1500 x 500",
+            "Quick Presets"
+          ],
+          [
+            "Full HD banner",
+            "1920 x 1080",
+            "Quick Presets (Web Banner)"
+          ],
+          [
+            "Album cover or large square",
+            "3000 x 3000",
+            "3000x3000 preset page"
+          ],
+          [
+            "Square without cropping",
+            "Longest side, with white padding",
+            "Square preset page"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Resizing many photos at once",
+      "paragraphs": [
+        "Add as many images as you like. You set the size on the first image and the same settings are applied to all of them. The download is a single ZIP file, and each image keeps its name with _resized added.",
+        "How each image turns out depends on the method. With Exact and Lock aspect ratio ticked, every image gets the width you chose and keeps its own proportions, so a mix of portrait and landscape photos is never stretched. With the % unit, each image is scaled relative to its own size. With Fit or Fill, every image comes out at exactly the same width and height.",
+        "Speed depends on your device, because the work happens there. Split very large batches into smaller groups if the browser slows down."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "Image Resizer FAQs",
-    "q1": "Will resizing my image make it blurry or lose quality?",
-    "a1": "Reducing an image size maintains sharp quality. Enlarging an image (upscaling) can cause some blurriness, but our tool uses advanced HTML5 Canvas high-fidelity resampling algorithms (like bicubic interpolation) to retain maximum visual quality.",
-    "q2": "Are my images safe and private?",
-    "a2": "Yes, completely. No files are uploaded to cloud servers. All resizing operations happen in JavaScript securely on your device's browser.",
-    "q3": "Can I resize an image for printing?",
-    "a3": "Yes! Switch the unit selector from 'Pixels' to 'Inches', 'Millimeters' or 'Centimeters'. You can easily resize photos to standard print dimensions.",
-    "q4": "Can I reduce the file size (KB/MB) with this tool?",
-    "a4": "Yes, by reducing the pixel dimensions or adjusting the 'Quality' slider for JPG/WebP outputs, you can significantly compress the file size for faster web loading or email attachment.",
-    "q5": "What are Quick Presets?",
-    "a5": "Quick Presets allow you to instantly resize your images to perfect dimensions for platforms like Instagram, YouTube, Facebook, and more with a single click.",
-    "q6": "How do the different resize methods work?",
-    "a6": "We offer four advanced resize methods: 'Exact' stretches the image to your exact dimensions (may distort). 'Fit' scales the image to fit inside the dimensions while maintaining aspect ratio. 'Fill' fills the dimensions and may crop edges. 'Crop' crops directly from the center to perfectly fit the dimensions."
+    "h2": "Image resizer: common questions",
+    "items": [
+      {
+        "q": "Will resizing make my image blurry?",
+        "a": "Making an image smaller keeps it sharp, because pixels are only being removed. Making it larger spreads the existing detail over more pixels, so big enlargements look soft. JPG and WebP output is saved at 92% quality, which is visually close to the original."
+      },
+      {
+        "q": "Can I enlarge a small image?",
+        "a": "Yes. Enter a bigger width and height. The browser smooths the new pixels, so small enlargements look fine, but large ones look blurry. No tool can recover detail that is not in the original."
+      },
+      {
+        "q": "How do I resize without stretching the photo?",
+        "a": "Keep Lock aspect ratio ticked and change only the width or height. If you need an exact size with a different shape, open Advanced Settings and choose Fill to trim the edges, or Fit to add white bars instead."
+      },
+      {
+        "q": "Can I resize many photos at once?",
+        "a": "Yes. Add several images, set the size once, and click Resize. All of them are resized with the same settings and download together as one ZIP file."
+      },
+      {
+        "q": "Can I reduce the file size in KB with this tool?",
+        "a": "Only indirectly: fewer pixels usually means a smaller file. There is no KB or quality setting here. To hit a limit such as 50 KB, use the image compressor, which works to a maximum file size."
+      },
+      {
+        "q": "How many pixels do I need for a 4x6 or A4 print?",
+        "a": "At 300 DPI, a 4 x 6 in print needs 1200 x 1800 px and A4 needs 2480 x 3508 px. Enter these in px. The in and cm units in this tool convert at 96 DPI, which suits screens, not print."
+      },
+      {
+        "q": "Which formats can I resize?",
+        "a": "JPG, PNG and WebP, up to 20 MB per file. The result is saved in the same format. HEIC and GIF are not accepted. On an iPhone you can get JPG photos by setting Camera > Formats to Most Compatible."
+      },
+      {
+        "q": "Does it work on a phone?",
+        "a": "Yes. The tool runs in mobile browsers. Very large images or big batches may be slow or fail on phones with little memory."
+      },
+      {
+        "q": "Are my photos uploaded?",
+        "a": "No. The images are read and resized by your browser on your own device. They are not sent to our server. There is no account and no watermark."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Compress image",
+        "href": "/compress",
+        "text": "Make files smaller in KB, by quality or to a maximum size."
+      },
+      {
+        "label": "Crop image",
+        "href": "/crop",
+        "text": "Choose exactly which part of the photo to keep."
+      },
+      {
+        "label": "Compress to 50 KB",
+        "href": "/compress/50kb",
+        "text": "For upload forms with a file-size limit."
+      },
+      {
+        "label": "Make an image square",
+        "href": "/resize/square",
+        "text": "Pad a photo to a square without cutting anything off."
+      },
+      {
+        "label": "Passport photo maker",
+        "href": "/passport",
+        "text": "Photos sized to country rules, with print sheets."
+      },
+      {
+        "label": "Photo print sizes guide",
+        "href": "/blogs/standard-photo-print-sizes",
+        "text": "Common print sizes and the pixels they need."
+      }
+    ]
   }
-} 
+}

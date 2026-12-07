@@ -1,30 +1,186 @@
 {
-  "meta_title": "Square Image Resizer | 1:1 Aspect Ratio Converter",
-  "meta_description": "Make your image square instantly. Perfect 1:1 aspect ratio converter for profile pictures, social media grids, and square PNGs. 100% private.",
-  "h1": "Square Image Resizer",
-  "subtitle": "Convert any rectangle picture to a perfect square (1:1 aspect ratio). Crop, pad, or stretch to make your image square instantly.",
+  "meta_title": "Make Image Square Without Cropping – Free | Resize-It",
+  "meta_description": "Make any photo square without cropping: it is centred on a white square as wide as its longest side. Batch with ZIP. Processed in your browser, no upload.",
+  "h1": "Make an Image Square Without Cropping",
+  "subtitle": "Place a whole photo on a white square, with nothing cut off. Your image is processed in your browser and never uploaded.",
   "tool_workspace": {
-    "h2": "Square Image Editor",
-    "description": "Upload an image to make it square. It automatically sets the aspect ratio to 1:1.",
-    "spec_badge": "Square 1:1",
-    "spec_ratio": "Ratio: 1:1"
+    "h2": "Pad to a square",
+    "description": "Add one or more images. Each is centred on a white square as wide as its longest side.",
+    "spec_badge": "Square (1:1)",
+    "spec_ratio": "Ratio: 1:1",
+    "features_list": [
+      "Nothing is cropped or stretched",
+      "Several images at once, downloaded as a ZIP",
+      "JPG, PNG and WebP up to 20 MB each",
+      "No upload, no sign-up, no watermark"
+    ]
   },
   "how_to": {
-    "title": "How to Make an Image Square",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select your JPG or PNG file.",
-    "step2_title": "2. Select Square Preset",
-    "step2_text": "The dimensions will automatically lock to a 1:1 ratio.",
-    "step3_title": "3. Crop or Pad",
-    "step3_text": "Choose 'Fit' to add padding or 'Crop' to trim the edges.",
+    "title": "How to make an image square",
+    "step1_title": "1. Add your images",
+    "step1_text": "Select or drag in JPG, PNG or WebP files. They open in your browser; nothing is uploaded.",
+    "step2_title": "2. Check the square",
+    "step2_text": "The size is set to your image's longest side and the method is Fit, so the photo is padded, not cut.",
+    "step3_title": "3. Change the size if needed",
+    "step3_text": "Type a smaller square such as 1080 × 1080 if you want a lighter file. Keep the method on Fit.",
     "step4_title": "4. Download",
-    "step4_text": "Click resize to get your perfectly square image."
+    "step4_text": "Download the square image, or a ZIP if you added several images."
   },
+  "requirements": {
+    "h2": "How this page squares your image",
+    "intro": "What happens to your image, step by step.",
+    "rows": [
+      {
+        "label": "Shape",
+        "value": "1:1 square"
+      },
+      {
+        "label": "Square size",
+        "value": "The longest side of your image; a 3000 × 2000 photo becomes 3000 × 3000 px"
+      },
+      {
+        "label": "Padding",
+        "value": "White, added equally on both sides of the shorter edge"
+      },
+      {
+        "label": "Output format",
+        "value": "Same as your file: JPG and WebP at 92% quality, PNG stays PNG"
+      },
+      {
+        "label": "Transparency",
+        "value": "Transparent areas of a PNG or WebP become white"
+      },
+      {
+        "label": "Instagram",
+        "value": "Square is inside the 1.91:1 to 3:4 range Instagram supports; it keeps widths up to 1080 px"
+      }
+    ],
+    "notes_h3": "Good to know",
+    "notes": [
+      "The padding colour is always white; there is no colour picker or blurred background option.",
+      "If you would rather fill the square and lose the edges, switch the method to Fill, or use the image cropper with the 1:1 ratio."
+    ],
+    "sources_label": "Instagram rule source:",
+    "sources": [
+      {
+        "label": "Instagram Help Centre: Image resolution of photos you share on Instagram",
+        "url": "https://help.instagram.com/1631821640426723"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "When a padded square is the right choice",
+      "paragraphs": [
+        "Some places show every image as a square: profile pictures, product grids in online shops, marketplace listings and some social feeds. If you upload a rectangle, they crop it for you, often cutting off the top of a head or the end of a product.",
+        "Padding avoids that. The whole picture stays visible, centred on white, so you control what people see."
+      ]
+    },
+    {
+      "h2": "Pad or crop?",
+      "table": {
+        "headers": [
+          "Method",
+          "What you get",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Fit (this page)",
+            "Whole image on a white square",
+            "Products, logos, group photos, artwork"
+          ],
+          [
+            "Fill",
+            "Square filled edge to edge, sides trimmed from the centre",
+            "Portraits and photos with a centred subject"
+          ],
+          [
+            "Crop tool at 1:1",
+            "You drag the square to the part you want",
+            "Off-centre subjects"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Choosing a square size",
+      "paragraphs": [
+        "By default the square is as big as your longest side, so no detail is lost. For social posts, 1080 × 1080 px is plenty; for print or cover art, see the 3000 × 3000 page. Type the size you need into the width and height fields and keep the method on Fit."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "Square Image FAQs",
-    "q1": "Why do I need a 1:1 aspect ratio?",
-    "a1": "A 1:1 aspect ratio (square) is the standard format for profile pictures, Instagram grids, and many product listings.",
-    "q2": "Will it stretch my photo?",
-    "a2": "Not unless you want it to! You can use the 'Crop' mode to cut off the edges, or 'Fit' mode to add borders to your rectangle picture to make it square without stretching."
+    "h2": "Square image maker: common questions",
+    "items": [
+      {
+        "q": "How do I make a picture square without cropping?",
+        "a": "Add it on this page and download. The image is centred on a white square as wide as its longest side, so nothing is cut off."
+      },
+      {
+        "q": "Can I choose a different background colour?",
+        "a": "No. The padding is always white. If you need another colour, you will need an image editor."
+      },
+      {
+        "q": "What happens to a transparent PNG?",
+        "a": "The square is filled with white before your image is placed on it, so transparent areas become white. The file stays a PNG."
+      },
+      {
+        "q": "What size will my square be?",
+        "a": "The same as your image's longest side, for example 4000 × 3000 becomes 4000 × 4000 px. You can type a smaller size such as 1080 × 1080."
+      },
+      {
+        "q": "Is a square image good for Instagram?",
+        "a": "Yes. Instagram supports shapes from 1.91:1 to 3:4, and a square is in that range. Instagram keeps widths up to 1080 px, so 1080 × 1080 is enough."
+      },
+      {
+        "q": "I want the square filled, not padded. How?",
+        "a": "Switch the method to Fill to trim the sides from the centre, or use the image cropper at 1:1 to choose the area yourself."
+      },
+      {
+        "q": "Can I square many images at once?",
+        "a": "Yes. Add them all; each is padded to its own square and they download together as a ZIP."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Resize: Instagram post",
+        "href": "/resize/instagram-post",
+        "text": "1080 × 1080 px square"
+      },
+      {
+        "label": "Resize: 3000 × 3000 px",
+        "href": "/resize/3000x3000",
+        "text": "Square album cover or print size"
+      },
+      {
+        "label": "Crop: Instagram post",
+        "href": "/crop/instagram-post",
+        "text": "Choose a square area yourself"
+      },
+      {
+        "label": "Round corners",
+        "href": "/round-corners",
+        "text": "Rounded corners for avatars and cards"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Any size in px, %, cm, mm or inches"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Make the file smaller in KB"
+      }
+    ]
   }
 }

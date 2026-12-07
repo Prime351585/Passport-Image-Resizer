@@ -24,7 +24,13 @@ export default function CropToolContainer({ className = '', initialAspectRatio, 
   const [croppedImage, setCroppedImage] = useState<string>('');
   const [originalFileName, setOriginalFileName] = useState<string>('image');
   const [imageDimensions, setImageDimensions] = useState<{ width: number; height: number }>({ width: 0, height: 0 });
-  const [aspectRatio, setAspectRatio] = useState<AspectRatio>(initialAspectRatio || 'free');
+  // A preset like "3840:2160" starts on its matching standard button ("16:9"),
+  // so that button shows as selected.
+  const [aspectRatio, setAspectRatio] = useState<AspectRatio>(
+    initialAspectRatio
+      ? BASE_RATIOS.find(r => r !== 'free' && sameRatio(r, initialAspectRatio)) ?? initialAspectRatio
+      : 'free'
+  );
   // Preset ratio gets its own button when it is not one of the standard ones.
   const ratioOptions = initialAspectRatio && !BASE_RATIOS.some(r => sameRatio(r, initialAspectRatio))
     ? [...BASE_RATIOS, initialAspectRatio] : BASE_RATIOS;

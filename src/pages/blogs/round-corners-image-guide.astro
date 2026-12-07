@@ -1,148 +1,94 @@
 ---
-import Layout from '../../layouts/Layout.astro';
-import { generateArticleSchema } from '../../utils/schemas';
-
-const articleSchema = generateArticleSchema({
-  headline: "How to Round the Corners of an Image (Free & Online) | Resize-It",
-  description: "Learn how to effortlessly round the corners of an image online for free. Step-by-step guide to creating rounded picture corners without Photoshop or design skills.",
-  url: 'https://www.resize-it.com/blogs/round-corners-image-guide',
-  datePublished: '2026-08-04',
-});
+import GuideLayout from './_GuideLayout.astro';
 ---
 
-<Layout
-  title="How to Round the Corners of an Image (Free & Online) | Resize-It"
-  description="Learn how to effortlessly round the corners of an image online for free. Step-by-step guide to creating rounded picture corners without Photoshop or design skills."
-  structuredData={articleSchema}
+<GuideLayout
+  slug="round-corners-image-guide"
+  metaTitle="How to Round the Corners of an Image (Free, Online)"
+  description="Round image corners online in a few seconds. How the corner radius works, how to get a circle from a square, why the result must be PNG for transparent corners, and common uses."
+  headline="How to Round the Corners of an Image (Free and Online)"
+  h1="How to Round the Corners of an Image (Free and Online)"
+  breadcrumb="Round Corners Guide"
+  category="Tutorials"
+  datePublished="2026-08-04"
+  dateModified="2026-12-07"
+  readTime="6 min read"
+  related={[
+    { href: '/blogs/square-image-online-guide', title: 'Make a Square Image', text: 'Square first, then round into a circle.' },
+    { href: '/blogs/jpg-vs-png-vs-webp', title: 'JPG vs PNG vs WebP', text: 'Which formats keep transparency.' },
+    { href: '/blogs/optimize-images-for-web', title: 'Optimize Images for the Web', text: 'Smaller files for your site.' },
+  ]}
 >
-  <!-- Article Header -->
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-[80px] md:mt-10 mb-16">
-    
-    <!-- Breadcrumbs -->
-    <nav class="mb-8" aria-label="Breadcrumb">
-      <ol class="flex items-center space-x-2 text-sm text-gray-600">
-        <li><a href="/" class="hover:text-primary transition-colors">Home</a></li>
-        <li><span class="text-gray-400">/</span></li>
-        <li><a href="/blogs" class="hover:text-primary transition-colors">Blog</a></li>
-        <li><span class="text-gray-400">/</span></li>
-        <li class="text-gray-900">Round Image Corners Guide</li>
-      </ol>
-    </nav>
+  <div class="box">
+    <p><strong>Quick answer:</strong> open the <a href="/round-corners">round corners tool</a>, add one or more images, set the Corner Radius slider, and click <strong>Apply Rounded Corners &amp; Download</strong>. The corners become transparent, so the result is a PNG. At 100% a square image becomes a circle and a rectangle becomes a pill shape. Everything runs in your browser; nothing is uploaded.</p>
+    <p><a class="btn" href="/round-corners">Round image corners</a></p>
+  </div>
 
-    <!-- Category Badge -->
-    <div class="mb-6">
-      <span class="px-4 py-2 bg-primary text-white text-sm font-crimson font-medium rounded-full">
-        Tutorials
-      </span>
-    </div>
+  <h2>At a glance</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>You want</th><th>Start with</th><th>Radius setting</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Softly rounded photo or card</td><td>Any image</td><td>About 10–20%</td><td>Gentle rounded corners</td></tr>
+        <tr><td>App-icon style</td><td>A square image</td><td>About 30–45%</td><td>Rounded square</td></tr>
+        <tr><td>Circle (profile picture)</td><td>A square image (1:1)</td><td>100%</td><td>Circle</td></tr>
+        <tr><td>Pill or capsule</td><td>A wide or tall rectangle</td><td>100%</td><td>Fully rounded ends</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The percentages are starting points. The tool has no live preview, so if the first result is not right, adjust the slider and apply again; it only takes a second.</p>
 
-    <!-- Title -->
-    <h1 class="font-crimson text-[40px] md:text-[60px] leading-tight text-gray-900 mb-6">
-      How to Round the Corners of an Image Online (Free)
-    </h1>
+  <h2>How the radius works</h2>
+  <p>The slider sets the corner radius as a percentage of the largest possible radius, which is half of the image's shorter side. On a 1000 × 600 px image, 100% means a radius of 300 px, 50% means 150 px, and so on. That is why the same percentage looks different on a square and on a wide banner, and why 100% on a square gives a perfect circle: the radius equals half the width.</p>
 
-    <!-- Meta Information -->
-    <div class="flex flex-wrap items-center gap-4 text-gray-600 mb-8 pb-8 border-b-2 border-gray-200">
-      <div class="flex items-center space-x-2">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
-        </svg>
-        <span>By Resize-It Editorial Team</span>
-      </div>
-      <span class="text-gray-400">•</span>
-      <div class="flex items-center space-x-2">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-        </svg>
-        <span>August 4, 2026</span>
-      </div>
-      <span class="text-gray-400">•</span>
-      <div class="flex items-center space-x-2">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-        </svg>
-        <span>4 min read</span>
-      </div>
-    </div>
+  <h2>Step by step</h2>
+  <ol>
+    <li><strong>Open the tool.</strong> Go to the <a href="/round-corners">round corners page</a>.</li>
+    <li><strong>Add images.</strong> Select one or several files. Each is processed on your device.</li>
+    <li><strong>Set the radius.</strong> Drag the Corner Radius slider (0–100%).</li>
+    <li><strong>Apply and download.</strong> Click <strong>Apply Rounded Corners &amp; Download</strong>. One image downloads as a PNG named with <code>_rounded</code>; several download together as a ZIP.</li>
+  </ol>
 
-    <!-- Article Content -->
-    <div class="prose prose-lg max-w-none text-gray-700">
-      
-      <!-- Introduction -->
-      <div class="bg-gradient-to-br from-tertiary to-green-50 border-2 border-secondary/30 rounded-2xl p-8 mb-8">
-        <p class="text-lg leading-relaxed mb-4">
-          In modern web design and app interfaces, sharp, 90-degree corners are a thing of the past. Rounded corners are easier on the eyes, feel more approachable, and seamlessly blend into modern UI layouts.
-        </p>
-        <p class="text-lg leading-relaxed mb-0">
-          Whether you're preparing images for a presentation, a website, or an app icon, you might be wondering how to achieve this effect without purchasing expensive software like Adobe Photoshop. In this guide, we'll show you exactly <strong>how to round the corners of an image</strong> online, instantly, and for free.
-        </p>
-      </div>
+  <h2>Want a circle? Make the image square first</h2>
+  <p>A circle needs a 1:1 image. If your photo is a rectangle, either crop it to a square with the <a href="/crop">cropper</a> (choose 1:1 and position the face in the middle), or pad it to a square with the <a href="/resize/square">square resizer</a>, which adds white bars. Then round it at 100%.</p>
 
-      <h2 class="font-crimson text-[30px] md:text-[40px] text-gray-900 mt-12 mb-6">Why Use Rounded Corners?</h2>
-      
-      <p class="mb-6">
-        Rounded corners (often referred to as <code>border-radius</code> in web design) offer significant psychological and aesthetic benefits:
-      </p>
+  <h2>Why the output is PNG</h2>
+  <p>The cut-off corners are transparent. JPG cannot store transparency, so a JPG version would show the corners as a solid colour (usually white or black, depending on the program). That is why the tool always saves PNG. Keep these points in mind:</p>
+  <ul>
+    <li><strong>Re-saving as JPG fills the corners.</strong> If you later convert or compress to JPG, the transparency is lost.</li>
+    <li><strong>WebP keeps transparency too.</strong> If you need a smaller file for a website, convert with <a href="/png-to-webp">PNG to WebP</a>.</li>
+    <li><strong>Some apps flatten images.</strong> Social networks and chat apps often re-encode uploads; transparent corners may show as white or black there. Platforms that already show profile pictures as circles do not need pre-rounded images at all.</li>
+    <li><strong>PNG files are larger</strong> than JPG for photos. Resize the image to the size you need before rounding to keep the file small.</li>
+  </ul>
 
-      <ul class="list-disc list-inside space-y-3 mb-8 bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
-        <li><strong>Friendlier Aesthetic:</strong> Sharp edges trigger a subconscious warning in the human brain (think of sharp knives or jagged rocks). Rounded edges feel softer and safer.</li>
-        <li><strong>Modern UI Standard:</strong> Apple's iOS, Google's Material Design, and modern websites all heavily feature rounded corners. If you want your graphics to look current, rounding them is an easy win.</li>
-        <li><strong>Focus Control:</strong> Sharp corners draw the eye outward. Rounded corners gently push the viewer's focus inward toward the center of the image.</li>
-      </ul>
+  <h2>Where rounded corners help</h2>
+  <ul>
+    <li><strong>Slides and documents:</strong> rounded photos sit more softly next to text and shapes.</li>
+    <li><strong>Email signatures and newsletters:</strong> some email clients ignore CSS <code>border-radius</code>, so a pre-rounded PNG looks the same everywhere.</li>
+    <li><strong>Product and card images:</strong> for a consistent look in a grid.</li>
+    <li><strong>App and website icons:</strong> for a rounded-square style.</li>
+    <li><strong>Profile pictures</strong> on sites that show them as squares, if you prefer a circle.</li>
+  </ul>
+  <p>On your own website, CSS <code>border-radius</code> rounds images without editing the files and is usually the better option. Pre-rounded images are useful where you cannot control the CSS.</p>
 
-      <h2 class="font-crimson text-[30px] md:text-[40px] text-gray-900 mt-12 mb-6">Step-by-Step: Rounding Image Corners Online</h2>
-      
-      <p class="mb-6">
-        You don't need any graphic design experience to do this. Follow these simple steps using our free browser-based tool:
-      </p>
+  <div class="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>How do I make an image a circle?</h3>
+    <p>Make it square (1:1) first, then set the radius to 100%.</p>
+    <h3>Why are my corners white or black instead of transparent?</h3>
+    <p>The image was saved or re-encoded as JPG somewhere along the way, or the app you uploaded it to does not keep transparency. Use the PNG straight from the tool.</p>
+    <h3>Can I round several images at once?</h3>
+    <p>Yes. Add multiple files and they download together as a ZIP, all with the same radius.</p>
+    <h3>Can I add a border or shadow?</h3>
+    <p>Not in this tool. It rounds the corners only.</p>
+    <h3>Is my image uploaded?</h3>
+    <p>No. The rounding happens in your browser.</p>
+  </div>
 
-      <div class="space-y-6 mb-8">
-        <div class="flex flex-col md:flex-row gap-6 items-center bg-gray-50 border border-gray-200 rounded-xl p-6">
-          <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold flex-shrink-0">1</div>
-          <div>
-            <h3 class="font-crimson text-2xl text-gray-900 mb-2">Open the Tool</h3>
-            <p>Navigate to our free <a href="/round-corners" class="text-primary hover:underline font-semibold">Round Corners Image Tool</a>. It works entirely in your browser, meaning your images are never uploaded to a server—guaranteeing your privacy.</p>
-          </div>
-        </div>
-
-        <div class="flex flex-col md:flex-row gap-6 items-center bg-gray-50 border border-gray-200 rounded-xl p-6">
-          <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold flex-shrink-0">2</div>
-          <div>
-            <h3 class="font-crimson text-2xl text-gray-900 mb-2">Upload Your Photo</h3>
-            <p>Drag and drop your JPG, PNG, or WebP file into the upload area, or click to select a file from your device.</p>
-          </div>
-        </div>
-
-        <div class="flex flex-col md:flex-row gap-6 items-center bg-gray-50 border border-gray-200 rounded-xl p-6">
-          <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold flex-shrink-0">3</div>
-          <div>
-            <h3 class="font-crimson text-2xl text-gray-900 mb-2">Adjust the Radius</h3>
-            <p>Use the slider to adjust the "Border Radius." You can set a subtle curve (e.g., 10px) or drag it all the way up to create a perfect circle or pill shape.</p>
-          </div>
-        </div>
-
-        <div class="flex flex-col md:flex-row gap-6 items-center bg-gray-50 border border-gray-200 rounded-xl p-6">
-          <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold flex-shrink-0">4</div>
-          <div>
-            <h3 class="font-crimson text-2xl text-gray-900 mb-2">Download as PNG</h3>
-            <p>This is crucial: when you round corners, the empty space created at the edges needs to be transparent. The tool will automatically export your new image as a PNG to preserve this transparency. Click "Apply & Download".</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- CTA Box -->
-      <div class="bg-gradient-to-br from-tertiary to-green-50 border-2 border-secondary/30 rounded-2xl p-8 text-center mt-12">
-        <h3 class="font-crimson text-2xl md:text-3xl text-gray-900 mb-4">Try it right now!</h3>
-        <p class="text-gray-700 mb-6">
-          Ready to soften those sharp edges? Round your image corners in seconds.
-        </p>
-        <div class="flex justify-center">
-          <a href="/round-corners" class="px-8 py-4 bg-gradient-to-br from-primary to-secondary hover:from-secondary hover:to-primary text-white rounded-xl font-crimson font-semibold text-lg transition-all duration-300 shadow-lg inline-block">
-            Round Corners Tool
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </article>
-</Layout>
+  <div class="cta">
+    <h2>Round your image corners</h2>
+    <p>Free, private, and batch-ready.</p>
+    <a class="btn" href="/round-corners">Open the round corners tool</a>
+    <a class="btn alt" href="/crop">Crop to a square first</a>
+  </div>
+</GuideLayout>

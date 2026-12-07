@@ -1,0 +1,169 @@
+{
+  "target_kb": 10,
+  "meta_title": "Compress Image to 10 KB Online, Free | Resize-It",
+  "meta_description": "Compress a photo or signature to under 10 KB for online forms. Keeps quality at 60% or better by reducing pixels instead. Free, no upload, no sign-up needed.",
+  "h1": "Compress Image to 10 KB",
+  "subtitle": "Get a signature or small photo under 10 KB for an online form. Everything runs in your browser, so your files never leave your device.",
+  "tool_workspace": {
+    "h2": "Compress to 10 KB",
+    "description": "Add one or more images; each is compressed to 10 KB or less.",
+    "features_list": [
+      "Preset to 10 KB",
+      "Quality kept at 60% or better",
+      "JPG, PNG and WebP input",
+      "No uploads, no sign-up"
+    ]
+  },
+  "requirements": {
+    "h2": "What fits in 10 KB",
+    "intro": "We compressed two photos from Wikimedia Commons to 10 KB with the same method this tool uses (Chrome, JPEG output):",
+    "rows": [
+      {
+        "label": "Simple photo (3000 × 2000 px, cat on snow)",
+        "value": "332 × 222 px at 65% quality (10.0 KB)"
+      },
+      {
+        "label": "Detailed photo (3840 × 2579 px, forest river)",
+        "value": "267 × 179 px at 67% quality (9.8 KB)"
+      }
+    ],
+    "notes_h3": "Getting a good result at 10 KB",
+    "notes": [
+      "10 KB is tiny. Expect a whole photo to come out around 270–330 px wide: enough for a small thumbnail or a signature, not for a clear portrait.",
+      "Crop first. A signature cropped tightly on white paper fits in 10 KB at a much larger size than a full page photo.",
+      "Plain, light backgrounds compress far better than busy ones.",
+      "We count 1 KB as 1000 bytes, so the file is at most 10,000 bytes, which also fits forms that count 1 KB as 1024 bytes."
+    ],
+    "sources_label": "",
+    "sources": [],
+    "checked": ""
+  },
+  "how_to": {
+    "title": "How to compress an image to 10 KB",
+    "step1_title": "1. Add your image",
+    "step1_text": "Select or drag in a JPG, PNG or WebP image (or several). It is processed in your browser and never uploaded.",
+    "step2_title": "2. Check the limit",
+    "step2_text": "\"To a file size\" is already selected with 10 KB. Change the number if you need a different limit.",
+    "step3_title": "3. Compress",
+    "step3_text": "Click Compress Image. The tool finds the best quality that fits; if needed it also makes the image smaller in pixels and tells you the new size.",
+    "step4_title": "4. Upload the result",
+    "step4_text": "The file downloads automatically and is 10 KB or less, whether the site counts 1 KB as 1000 or 1024 bytes. Several images download as a ZIP."
+  },
+  "sections": [
+    {
+      "h2": "Signatures at 10 KB",
+      "paragraphs": [
+        "Signature uploads are where 10 KB limits are most common, and they are the easiest case. A signature is dark lines on a plain background, which JPEG stores very efficiently."
+      ],
+      "list": [
+        "Sign with a dark pen on plain white paper and photograph it in daylight, without shadows.",
+        "Crop tightly around the signature with the image cropper, leaving a small margin.",
+        "If the form gives pixel dimensions, resize to them first, then compress here."
+      ]
+    },
+    {
+      "h2": "How the tool gets a file under 10 KB",
+      "paragraphs": [
+        "First it tries your image at full size and looks for the highest JPEG or WebP quality (up to 95%) that stays under 10 KB. If even 60% quality is too big, it does not go lower: it makes the image smaller in pixels, step by step, until it fits, and shows you the new size.",
+        "We stop at 60% because below that, JPEG blocks and smudged edges become obvious. A slightly smaller image at decent quality usually looks better than a full-size one that is badly compressed."
+      ]
+    },
+    {
+      "h2": "Forms with a 10 KB limit",
+      "paragraphs": [
+        "Online application forms, job portals and exam sites often set a maximum file size like 10 KB for photos or signatures. The notice for each form usually also sets the pixel size, file type and sometimes a minimum size, and these rules change between years, so always check the current official notice.",
+        "If the notice gives both pixels and KB, do it in this order:"
+      ],
+      "list": [
+        "Crop to what the form asks for (a face, or just the signature) with the image cropper.",
+        "Resize to the exact pixel size with the image resizer.",
+        "Compress here to 10 KB. If the image already fits at good quality, its pixel size will not change."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Compress to 10 KB: common questions",
+    "items": [
+      {
+        "q": "How do I reduce an image to under 10 KB?",
+        "a": "Add it on this page and click Compress Image. The limit is already 10 KB; the tool lowers quality and, if needed, pixel size until the file fits."
+      },
+      {
+        "q": "Can a photo really fit in 10 KB?",
+        "a": "Yes, but only at a small size. In our tests whole photos came out roughly 270–330 px wide. Cropping to just the face lets more detail survive."
+      },
+      {
+        "q": "Why is my signature blurry after compressing?",
+        "a": "Usually because the photo of the signature included a lot of paper, so the whole image had to shrink. Crop tightly first, and photograph it on a plain white background."
+      },
+      {
+        "q": "My image is already under 10 KB. What happens?",
+        "a": "It is saved again at the highest quality that stays under 10 KB (up to 95%), so the new file can be a little larger than the original but will still be under the limit. If your file already fits, you can also upload it as it is."
+      },
+      {
+        "q": "Does 1 KB mean 1000 or 1024 bytes?",
+        "a": "Sites differ. We count 1 KB as 1000 bytes, so a 10 KB file from this page is at most 10,000 bytes. That is also under the limit for sites that count 1 KB as 1024 bytes (10,240 bytes)."
+      },
+      {
+        "q": "Why did my PNG become a JPEG?",
+        "a": "A PNG cannot be compressed to a set size without changing format, so with the Auto output the tool saves a JPEG, or a WebP if the PNG has transparency. You can pick JPEG or WebP yourself under output format."
+      },
+      {
+        "q": "Can I compress several images to 10 KB at once?",
+        "a": "Yes. Add them all; each one is compressed to the limit and they download together as a ZIP file."
+      },
+      {
+        "q": "My form also has a minimum size. Can I set one?",
+        "a": "There is no minimum setting. Large photos usually come out just under 10 KB, so check the size shown after compressing. If a small image ends up below the minimum, resize it to larger pixel dimensions first, then compress again."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. Compression happens in your browser on your own device. The image is never sent to our server."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Other sizes and tools",
+    "links": [
+      {
+        "label": "Compress to 20 KB",
+        "href": "/compress/20kb"
+      },
+      {
+        "label": "Compress to 30 KB",
+        "href": "/compress/30kb"
+      },
+      {
+        "label": "Compress to 50 KB",
+        "href": "/compress/50kb"
+      },
+      {
+        "label": "Compress to 100 KB",
+        "href": "/compress/100kb"
+      },
+      {
+        "label": "Compress to 200 KB",
+        "href": "/compress/200kb"
+      },
+      {
+        "label": "Compress to 500 KB",
+        "href": "/compress/500kb"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Any limit, or compress by quality"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Set exact pixel dimensions first"
+      },
+      {
+        "label": "Image cropper",
+        "href": "/crop",
+        "text": "Crop to the face or signature"
+      }
+    ]
+  }
+}

@@ -1,79 +1,192 @@
 {
   "meta_title": "JPG to WebP Converter: Smaller Images, Free | Resize-It",
-  "meta_description": "Convert JPG to WebP to make images smaller for your website. Batch convert in your browser and download a ZIP. No uploads, no sign-up.",
+  "meta_description": "Convert JPG to WebP for smaller, faster-loading images. Batch convert in your browser and download a ZIP. Nothing is uploaded, no sign-up, no watermark.",
   "h1": "JPG to WebP Converter",
-  "subtitle": "Make photos lighter for the web. Convert JPG or JPEG images to WebP, one at a time or in a batch, entirely inside your browser.",
+  "subtitle": "Turn JPG photos into WebP, the web image format that is usually smaller at similar quality. Convert one file or a batch, right in your browser, without uploading anything.",
   "tool_workspace": {
     "h2": "Convert JPG to WebP",
     "description": "Drop one or more JPG files below, then click Convert Image.",
     "features_list": [
       "Batch conversion with ZIP download",
-      "Runs in your browser: no uploads",
-      "Smaller files for the web",
+      "Processed in your browser, never uploaded",
+      "WebP saved at 90% quality",
       "No sign-up, no watermark"
     ]
   },
   "requirements": {
     "h2": "JPG vs WebP: what changes",
-    "intro": "WebP is an image format from Google built for the web. At similar visual quality it is typically noticeably smaller than JPG, which helps pages load faster and can improve Core Web Vitals.",
+    "intro": "WebP is an image format from Google built for the web. At similar visual quality it is usually smaller than JPG, which helps pages load faster.",
     "rows": [
       {
         "label": "Compression",
-        "value": "JPG: Lossy: some detail is thrown away each time it is saved. WebP: Lossy or lossless (this tool saves lossy WebP at 90% quality)."
+        "value": "JPG: lossy. WebP: lossy or lossless; this tool saves lossy WebP at 90% quality."
       },
       {
         "label": "Transparency",
-        "value": "JPG: No. Transparent areas become a solid colour. WebP: Yes, including in lossy mode."
+        "value": "JPG: no. WebP: yes, including in lossy mode."
       },
       {
         "label": "Best for",
-        "value": "JPG: Photos, and anywhere that needs maximum compatibility. WebP: Images on websites, where smaller files load faster."
+        "value": "JPG: photos, and anywhere that needs maximum compatibility. WebP: images on websites, where smaller files load faster."
       },
       {
         "label": "Compatibility",
-        "value": "JPG: Opens everywhere: every browser, phone, app, printer and upload form. WebP: All current browsers. Some older desktop software and some upload forms still reject WebP."
+        "value": "JPG: opens everywhere. WebP: all current browsers; some older desktop software and some upload forms still reject it."
       }
     ],
     "notes_h3": "Before you convert JPG to WebP",
     "notes": [
       "Good for: images on your own website or blog, product photos and anywhere page speed matters.",
       "Not ideal for: sending to people who may open it in older software, printing services, or forms that only accept JPG or PNG.",
-      "This tool saves WebP at 90% quality. Converting an already compressed JPG adds a second round of compression, so keep the original if you may need it again.",
+      "Converting an already compressed JPG adds a second round of compression, so keep the original if you may need it again.",
       "Savings depend on the image: busy, detailed photos shrink less than simple ones."
     ],
-    "sources_label": "",
-    "sources": [],
-    "checked": ""
+    "sources_label": "Sources:",
+    "sources": [
+      {
+        "label": "Google WebP overview",
+        "url": "https://developers.google.com/speed/webp"
+      },
+      {
+        "label": "Can I use: WebP",
+        "url": "https://caniuse.com/webp"
+      }
+    ],
+    "checked": "Checked December 2026."
   },
   "how_to": {
     "title": "How to convert JPG to WebP",
     "step1_title": "1. Add your images",
-    "step1_text": "Select or drag in one or more JPG files. They are read in your browser, not uploaded.",
+    "step1_text": "Select, drag in or paste one or more JPG files, up to 20 MB each. They are read in your browser, not uploaded.",
     "step2_title": "2. Check the output format",
-    "step2_text": "WebP is already selected on this page. You can switch to another format if needed.",
+    "step2_text": "WebP is already selected on this page. You can switch to JPEG or PNG in the same menu.",
     "step3_title": "3. Convert",
-    "step3_text": "Click Convert Image. Each image is redrawn and saved in the new format on your device.",
+    "step3_text": "Click Convert Image. Each image is saved as WebP at 90% quality, at the same width and height.",
     "step4_title": "4. Download",
     "step4_text": "A single image downloads directly; several images download together as a ZIP."
   },
+  "sections": [
+    {
+      "h2": "When to use WebP",
+      "paragraphs": [
+        "WebP pays off where many people download your images: a website, an online shop or a blog. Smaller images mean faster pages, less data for mobile visitors and lower hosting traffic.",
+        "For files you send to other people, print or upload to forms, JPG is still the safer choice. Some upload forms accept only JPG or PNG, and older versions of desktop programs such as Microsoft Office may not open WebP."
+      ]
+    },
+    {
+      "h2": "Where WebP works",
+      "table": {
+        "headers": [
+          "Place",
+          "WebP support"
+        ],
+        "rows": [
+          [
+            "Chrome, Edge, Firefox, Opera",
+            "Yes"
+          ],
+          [
+            "Safari",
+            "Yes, fully from Safari 16 (partly in 14 and 15)"
+          ],
+          [
+            "Android and iPhone browsers",
+            "Yes, on current versions"
+          ],
+          [
+            "WordPress media library",
+            "Yes, in current versions"
+          ],
+          [
+            "Government, exam and job upload forms",
+            "Often no: check the accepted formats"
+          ],
+          [
+            "Older desktop programs",
+            "Sometimes no"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Honest notes on quality and size",
+      "list": [
+        "The quality is fixed at 90%. There is no slider on this page. For a specific file size, use the image compressor and choose WebP as the output.",
+        "Converting cannot add detail. A JPG with visible blocks keeps those blocks in the WebP.",
+        "A JPG that was already saved at low quality may shrink only a little, and can even grow. Check the result before you replace your originals.",
+        "Camera details such as model and GPS location are not copied into the new file."
+      ]
+    }
+  ],
   "faq": {
     "h2": "JPG to WebP: common questions",
     "items": [
       {
         "q": "How much smaller is WebP than JPG?",
-        "a": "It depends on the image. Google reports lossy WebP files are commonly about 25–34% smaller than JPGs of similar quality; your results will vary."
+        "a": "It depends on the image. Google reports that lossy WebP files are 25 to 34% smaller than comparable JPGs at equal quality, measured in its own tests. Your results will vary, and an already small JPG may shrink less."
+      },
+      {
+        "q": "Is the WebP lossless?",
+        "a": "No. This tool saves lossy WebP at 90% quality, which is usually hard to tell apart from the original. Lossless WebP is not offered."
       },
       {
         "q": "Do all browsers support WebP?",
-        "a": "Yes, every current major browser displays WebP. Some older desktop programs and some upload forms still do not accept it."
+        "a": "Every current major browser displays WebP. Safari has full support from version 16. Some older desktop programs and some upload forms still do not accept it."
+      },
+      {
+        "q": "Can I choose the WebP quality?",
+        "a": "Not on this page; it is fixed at 90%. The image compressor lets you set the quality or a maximum KB and can save as WebP."
       },
       {
         "q": "Can I convert many images at once?",
-        "a": "Yes. Add multiple files and they download together as a ZIP."
+        "a": "Yes. Add multiple files and they download together as a ZIP. Each file can be up to 20 MB."
+      },
+      {
+        "q": "Can I convert WebP back to JPG later?",
+        "a": "Yes, with the WebP to JPG converter. Each conversion is another lossy save, so keep your original JPGs if you can."
       },
       {
         "q": "Are my files uploaded?",
-        "a": "No. Conversion happens locally in your browser."
+        "a": "No. Conversion happens locally in your browser. No account, no watermark."
+      },
+      {
+        "q": "Can I create WebP files in Safari?",
+        "a": "Not with this tool. Safari can show WebP images, but at the time of writing it cannot save canvas images as WebP, which is how this in-browser converter works. On a Mac or iPhone, use Chrome, Edge or Firefox to convert to WebP. If you try in Safari, the tool tells you instead of saving a file with the wrong format."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Other converters and tools",
+    "links": [
+      {
+        "label": "PNG to WebP",
+        "href": "/png-to-webp",
+        "text": "Shrink PNGs and keep transparency."
+      },
+      {
+        "label": "WebP to JPG",
+        "href": "/webp-to-jpeg",
+        "text": "Back to JPG for forms and older apps."
+      },
+      {
+        "label": "JPG to PNG",
+        "href": "/jpeg-to-png",
+        "text": "A lossless copy for editing."
+      },
+      {
+        "label": "Compress image",
+        "href": "/compress",
+        "text": "Choose quality or a maximum KB."
+      },
+      {
+        "label": "Resize image",
+        "href": "/resize",
+        "text": "Shrink large photos before converting."
+      },
+      {
+        "label": "Optimise images for the web",
+        "href": "/blogs/optimize-images-for-web",
+        "text": "A guide to faster-loading images."
       }
     ]
   }

@@ -56,7 +56,8 @@ const ImageToolContainer: React.FC<{ preset?: ResizePreset }> = ({ preset }) => 
         const img = await loadImage(imgData.dataUrl);
         const mime = mimeOfDataUrl(imgData.dataUrl);
         const resultUrl = renderResized(img, latestSettings, mime);
-        const newName = withExt(imgData.name, extForMime(mime), "_resized");
+        // Name by the format actually produced (Safari writes PNG when asked for WebP)
+        const newName = withExt(imgData.name, extForMime(mimeOfDataUrl(resultUrl)), "_resized");
         zip.file(newName, resultUrl.split(",")[1], {base64: true});
         results.push({ name: newName, url: resultUrl });
       }

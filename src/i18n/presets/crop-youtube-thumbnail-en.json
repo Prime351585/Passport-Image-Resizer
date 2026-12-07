@@ -1,30 +1,165 @@
 {
-  "meta_title": "Free YouTube Image Cropper | Crop to 16:9 Online",
-  "meta_description": "Crop images online instantly to fit the official YouTube aspect ratio (16:9). 100% private, browser-based cropping with zero quality loss.",
-  "h1": "Free YouTube Image Cropper",
-  "subtitle": "Crop photos perfectly for YouTube. Crop to exact 1280x720 pixels (16:9) instantly without server uploads.",
+  "meta_title": "Crop Image for YouTube Thumbnail (16:9, 3840x2160)",
+  "meta_description": "Crop any image to a 16:9 YouTube thumbnail and save it at 3840 × 2160 px. Drag the frame over the part you want. Runs in your browser, nothing is uploaded.",
+  "h1": "Crop Image for a YouTube Thumbnail",
+  "subtitle": "Drag a 16:9 frame over the part of the picture you want and save it at 3840 × 2160 px. Your image is processed in your browser and never uploaded.",
   "tool_workspace": {
-    "h2": "Interactive YouTube Cropping Studio",
-    "description": "Upload your file to align with the official YouTube crop box (16:9). Processed locally in your browser.",
-    "spec_badge": "1280 x 720 px",
-    "spec_ratio": "Ratio: 16:9"
+    "h2": "Crop to 16:9 at 3840 × 2160 px",
+    "description": "Add an image, move or resize the 16:9 frame, and the selected area is saved at 3840 × 2160 px.",
+    "spec_badge": "3840 x 2160 px",
+    "spec_ratio": "Ratio: 16:9",
+    "features_list": [
+      "Frame locked to 16:9",
+      "Saved at exactly 3840 × 2160 px",
+      "JPG, PNG and WebP up to 20 MB",
+      "No upload, no sign-up, no watermark"
+    ]
   },
   "how_to": {
-    "title": "How to Crop for YouTube Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select your photo. The image loads instantly in your browser memory for total privacy.",
-    "step2_title": "2. Choose YouTube Preset",
-    "step2_text": "The cropping frame locks automatically to the official 16:9 aspect ratio.",
-    "step3_title": "3. Adjust and Center",
-    "step3_text": "Drag the handles and frame your face or subject perfectly within the crop box.",
-    "step4_title": "4. Save and Download",
-    "step4_text": "Click 'Crop' to process the photo locally and download your optimized YouTube file."
+    "title": "How to crop an image for a YouTube thumbnail",
+    "step1_title": "1. Add your image",
+    "step1_text": "Select or drag in a JPG, PNG or WebP. It opens in your browser; nothing is uploaded.",
+    "step2_title": "2. Use the 16:9 frame",
+    "step2_text": "The 16:9 ratio is already selected, so the crop frame keeps the thumbnail shape.",
+    "step3_title": "3. Frame your subject",
+    "step3_text": "Drag the frame and its corner handles until the face, product or title area sits where you want it.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the crop. It is scaled to 3840 × 2160 px and keeps your original file format."
   },
+  "requirements": {
+    "h2": "YouTube thumbnail requirements",
+    "intro": "What YouTube Help says about custom thumbnails for videos, next to what this page produces.",
+    "rows": [
+      {
+        "label": "Recommended resolution",
+        "value": "3840 × 2160 px for videos (2160 × 3840 px for Shorts)"
+      },
+      {
+        "label": "Minimum size",
+        "value": "640 px wide for videos (640 px tall for Shorts)"
+      },
+      {
+        "label": "Aspect ratio",
+        "value": "16:9 for videos, 9:16 for Shorts"
+      },
+      {
+        "label": "File formats",
+        "value": "Image formats such as JPG or PNG"
+      },
+      {
+        "label": "Maximum file size",
+        "value": "50 MB on a computer; on mobile, 50 MB for video thumbnails and 10 MB for podcasts"
+      },
+      {
+        "label": "This page makes",
+        "value": "3840 × 2160 px, 16:9 (YouTube's recommended size)"
+      }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "3840 × 2160 px is the size YouTube recommends, and it meets the 16:9 ratio and 640 px minimum width.",
+      "Whatever you frame is scaled to 3840 × 2160 px. If the framed area is smaller than that, it is enlarged, which does not add detail. For a smaller file, choose Free, crop by eye, then set a smaller 16:9 size such as 1920 × 1080 in the image resizer.",
+      "Shorts thumbnails are vertical. For a Shorts thumbnail, enter 2160 × 3840 or crop at 9:16 with the image cropper."
+    ],
+    "sources_label": "Source:",
+    "sources": [
+      {
+        "label": "YouTube Help: Add custom thumbnails",
+        "url": "https://support.google.com/youtube/answer/72431"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Crop or resize?",
+      "paragraphs": [
+        "Cropping lets you decide which part of the picture becomes the thumbnail. That matters when the subject is off-centre, for example a face on the left of a wide shot or a product at the bottom of a phone photo.",
+        "If the subject is already in the middle, or you have many images to do, the YouTube thumbnail resizer is quicker: it crops from the centre automatically and handles several files at once. The cropper works on one image at a time."
+      ]
+    },
+    {
+      "h2": "How the output size is set",
+      "paragraphs": [
+        "While the 16:9 ratio is selected, whatever you frame is scaled to exactly 3840 × 2160 px. If you switch to another ratio or to Free, the crop is saved at its own pixel size instead.",
+        "JPG and WebP crops are saved at 95% quality and PNG stays PNG. A crop taken from a small part of a photo is enlarged to 3840 px wide, so it can look soft: frame a larger area or start from a bigger original."
+      ]
+    },
+    {
+      "h2": "Framing tips for small screens",
+      "list": [
+        "Fill the frame with the subject; thumbnails are often shown only a few centimetres wide.",
+        "Leave room for large, short text if you plan to add a title in an editor afterwards.",
+        "Keep key details out of the bottom-right corner, where YouTube shows the video length."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "YouTube Photo Cropper FAQs",
-    "q1": "What is the official size for YouTube posts?",
-    "a1": "The standard recommended dimensions are 1280x720 pixels, which matches the 16:9 aspect ratio.",
-    "q2": "Are my photos uploaded?",
-    "a2": "No. The tool processes your image client-side on your device's browser, keeping your data secure."
+    "h2": "YouTube thumbnail cropper: common questions",
+    "items": [
+      {
+        "q": "What is the right size for a YouTube thumbnail?",
+        "a": "YouTube Help recommends 3840 × 2160 px with a 16:9 aspect ratio and a minimum width of 640 px. This cropper saves 3840 × 2160 px."
+      },
+      {
+        "q": "Can I save a smaller thumbnail, such as 1920 × 1080?",
+        "a": "Not with the 16:9 preset: it always saves 3840 × 2160. Choose Free and crop by eye, then use the image resizer to set 1920 × 1080 or another 16:9 size at least 640 px wide."
+      },
+      {
+        "q": "Why does YouTube reject my thumbnail?",
+        "a": "Compare the file with YouTube Help: it should be an image format such as JPG or PNG, under the size limit (50 MB on a computer) and at least 640 px wide. A 3840 × 2160 crop from this page meets the size and width rules."
+      },
+      {
+        "q": "Why does my crop look blurry?",
+        "a": "If you frame only a small part of the photo, those pixels are enlarged to 3840 × 2160. Frame a larger area or use a higher-resolution original."
+      },
+      {
+        "q": "Can I crop a vertical thumbnail for Shorts?",
+        "a": "Yes. Choose the 9:16 ratio. The result is saved at the pixel size of your crop rather than a preset size, so check that it is at least 640 px tall."
+      },
+      {
+        "q": "Does cropping change the file format?",
+        "a": "No. A JPG stays JPG, a PNG stays PNG and a WebP stays WebP."
+      },
+      {
+        "q": "Are my photos uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Resize: YouTube thumbnail",
+        "href": "/resize/youtube-thumbnail",
+        "text": "Batch, centre-cropped to 3840 × 2160"
+      },
+      {
+        "label": "Crop: Instagram post",
+        "href": "/crop/instagram-post",
+        "text": "Square 1080 × 1080 px"
+      },
+      {
+        "label": "Crop: Facebook cover",
+        "href": "/crop/facebook-cover",
+        "text": "851 × 315 px"
+      },
+      {
+        "label": "Crop: Pinterest Pin",
+        "href": "/crop/pinterest-pin",
+        "text": "1000 × 1500 px, 2:3"
+      },
+      {
+        "label": "Image cropper",
+        "href": "/crop",
+        "text": "Pick exactly what stays in the frame"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Make the file smaller in KB"
+      }
+    ]
   }
 }

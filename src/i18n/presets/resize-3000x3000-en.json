@@ -1,34 +1,193 @@
 {
-  "meta_title": "Free 3000x3000 Image Resizer | Exact Square Photo Converter Online",
-  "meta_description": "Resize your images instantly to exactly 3000x3000 pixels. The perfect 3000x3000 converter for album covers, print-on-demand, and Merch. 100% private and secure.",
-  "h1": "Free 3000x3000 Image Resizer",
-  "subtitle": "Scale your photos perfectly to 3000x3000 pixels. Create exact square (1:1) dimensions for digital and print instantly with no quality loss.",
+  "meta_title": "Resize Image to 3000x3000 px – Album Cover & Print",
+  "meta_description": "Resize an image to a 3000 × 3000 px square for cover art, print or shop listings, cropped or padded, never stretched. Processed in your browser, not uploaded.",
+  "h1": "Resize Image to 3000 × 3000 Pixels",
+  "subtitle": "Make an exact 3000 × 3000 px square for cover art, print or product listings. Your image is processed in your browser and never uploaded.",
   "tool_workspace": {
-    "h2": "Interactive 3000x3000 Resizing Studio",
-    "description": "Upload your file to convert it to 3000x3000 px. Processed locally in your browser.",
+    "h2": "Resize to 3000 × 3000 px",
+    "description": "Add one or more images. Each is cropped from the centre to a square and scaled to 3000 × 3000 px.",
     "spec_badge": "3000 x 3000 px",
-    "spec_ratio": "Ratio: 1:1"
+    "spec_ratio": "Ratio: 1:1",
+    "features_list": [
+      "Starts at 3000 × 3000 px with no stretching",
+      "Several images at once, downloaded as a ZIP",
+      "JPG, PNG and WebP up to 20 MB each",
+      "No upload, no sign-up, no watermark"
+    ]
   },
   "how_to": {
-    "title": "How to Create a 3000x3000 Image Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select your JPG, PNG, or WebP. The file loads in client-side memory instantly.",
-    "step2_title": "2. Select Preset size",
-    "step2_text": "The width and height fields lock automatically to exactly 3000x3000 px.",
-    "step3_title": "3. Fit or Stretch Option",
-    "step3_text": "Choose whether to stretch the image to fit, pad the background, or crop the edges.",
-    "step4_title": "4. Download Resized Image",
-    "step4_text": "Click 'Resize' and download your perfectly scaled 3000x3000 file."
+    "title": "How to resize an image to 3000 × 3000 px",
+    "step1_title": "1. Add your image",
+    "step1_text": "Select or drag in a JPG, PNG or WebP. It opens in your browser; nothing is uploaded.",
+    "step2_title": "2. Check the size",
+    "step2_text": "Width and height are already 3000 × 3000 px, and the method is Fill, so nothing is stretched.",
+    "step3_title": "3. Crop or pad",
+    "step3_text": "Keep Fill to crop a non-square image from the centre, or pick Fit to keep it whole on a white square.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the 3000 × 3000 file, or a ZIP if you added several images."
   },
+  "requirements": {
+    "h2": "Cover art rules: Spotify and Apple Music",
+    "intro": "Streaming services publish their own cover art rules, and they are not all 3000 × 3000. Here is what two of them say.",
+    "rows": [
+      {
+        "label": "Spotify: size",
+        "value": "Square (1:1), between 640 and 10,000 px wide and tall"
+      },
+      {
+        "label": "Spotify: format",
+        "value": "TIFF, PNG or JPG using lossless encoding, sRGB, 24 bits per pixel, the highest resolution available; do not upscale"
+      },
+      {
+        "label": "Apple Music: size",
+        "value": "A perfect square of at least 4000 × 4000 px"
+      },
+      {
+        "label": "Apple Music: format",
+        "value": "JPG, PNG or GIF"
+      },
+      {
+        "label": "This page makes",
+        "value": "3000 × 3000 px, 1:1"
+      }
+    ],
+    "notes_h3": "What this means for your artwork",
+    "notes": [
+      "3000 × 3000 px is inside Spotify's 640–10,000 px range. It is below the 4000 × 4000 px minimum on Apple's artist page, so for Apple Music type 4000 × 4000 into the fields instead (if your original is at least that big).",
+      "If you release through a distributor, it may set its own size, format and file-size rules. Check its help page before you export.",
+      "Spotify asks you not to upscale. Enlarging a 1000 px image to 3000 px makes a bigger file but adds no detail."
+    ],
+    "sources_label": "Sources:",
+    "sources": [
+      {
+        "label": "Spotify for Artists: Cover art requirements",
+        "url": "https://support.spotify.com/us/artists/article/cover-art-requirements/"
+      },
+      {
+        "label": "Apple Music for Artists: Cover art",
+        "url": "https://artists.apple.com/support/1120-cover-art"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Where 3000 × 3000 px is used",
+      "paragraphs": [
+        "3000 × 3000 is a common square size for music cover art, podcast and shop artwork, and square prints. It is large enough to look sharp on high-resolution screens and to print at a decent size, while staying a manageable file."
+      ]
+    },
+    {
+      "h2": "Print size of a 3000 px image",
+      "paragraphs": [
+        "The printed size depends on the dots per inch (dpi) the printer uses: divide 3000 by the dpi."
+      ],
+      "table": {
+        "headers": [
+          "Print resolution",
+          "Printed size of 3000 × 3000 px"
+        ],
+        "rows": [
+          [
+            "300 dpi (photo quality)",
+            "10 × 10 in (25.4 × 25.4 cm)"
+          ],
+          [
+            "200 dpi",
+            "15 × 15 in (38.1 × 38.1 cm)"
+          ],
+          [
+            "150 dpi",
+            "20 × 20 in (50.8 × 50.8 cm)"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Non-square images: crop or pad",
+      "list": [
+        "Fill (the default here) trims the longer side equally so the picture fills the square. Good when the subject is centred.",
+        "Fit keeps the whole picture on a white square. Good for logos or products that must not be cut.",
+        "To choose the crop yourself, crop to 1:1 with the image cropper first, then resize the result here."
+      ]
+    },
+    {
+      "h2": "File format and quality",
+      "paragraphs": [
+        "The resizer keeps your format. PNG stays PNG, which is lossless and suits Spotify's request for lossless encoding. JPG and WebP are saved at 92% quality. A 3000 × 3000 PNG can be several megabytes, so check any file-size limit where you upload it."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "3000x3000 Image Converter FAQs",
-    "q1": "Why do I need a 3000x3000 image?",
-    "a1": "3000x3000 is an industry standard requirement for album artwork (Spotify, Apple Music) and print-on-demand merchandise platforms.",
-    "q2": "Are my images secure?",
-    "a2": "Yes. No files are uploaded to external servers. All operations happen in JavaScript on your device's browser.",
-    "q3": "How can I resize an image to 3000x3000?",
-    "a3": "Our 3000x3000 image resizer is the easiest way to make a picture 3000x3000. Just upload your file to convert photo to 3000x3000 instantly.",
-    "q4": "What is the best 3000x3000 image converter for album covers?",
-    "a4": "This tool is designed specifically as a 3000x3000 image converter to help musicians generate perfect 3000x3000 album cover art for Spotify and Apple Music."
+    "h2": "3000 × 3000 resizer: common questions",
+    "items": [
+      {
+        "q": "Does Spotify require 3000 × 3000 cover art?",
+        "a": "No. Spotify's cover art page asks for a square image between 640 and 10,000 px wide and tall, at the highest resolution available. 3000 × 3000 fits that range."
+      },
+      {
+        "q": "What size does Apple Music want?",
+        "a": "Apple's artist support page asks for a perfect square of at least 4000 × 4000 px. Type 4000 × 4000 into the fields if your original is large enough."
+      },
+      {
+        "q": "My image is smaller than 3000 px. Can I still use it?",
+        "a": "The tool will enlarge it to 3000 × 3000, but enlarging cannot add detail, so it may look soft. Spotify specifically asks you not to upscale. Use the largest original you have."
+      },
+      {
+        "q": "My image is a rectangle. What happens?",
+        "a": "In Fill mode the longer side is trimmed equally from both ends. In Fit mode the whole image is kept and white space fills the rest of the square."
+      },
+      {
+        "q": "How big can I print a 3000 × 3000 image?",
+        "a": "About 10 × 10 inches at 300 dpi, or 20 × 20 inches at 150 dpi."
+      },
+      {
+        "q": "Should I save it as PNG or JPG?",
+        "a": "Use PNG when the service asks for lossless files or the art has text and flat colours; use JPG when you need a smaller file. The tool keeps the format you upload."
+      },
+      {
+        "q": "Can I resize several images to 3000 × 3000 at once?",
+        "a": "Yes. Add several images; they are resized with the same settings and downloaded as a ZIP file."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Resize: Instagram post",
+        "href": "/resize/instagram-post",
+        "text": "1080 × 1080 px square"
+      },
+      {
+        "label": "Resize: Make an image square",
+        "href": "/resize/square",
+        "text": "Pads with white, no cropping"
+      },
+      {
+        "label": "Crop: Instagram post",
+        "href": "/crop/instagram-post",
+        "text": "Choose a square area yourself"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Any size in px, %, cm, mm or inches"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Make the file smaller in KB"
+      },
+      {
+        "label": "Compress to 500 KB",
+        "href": "/compress/500kb",
+        "text": "Smaller file, little visible change"
+      }
+    ]
   }
 }

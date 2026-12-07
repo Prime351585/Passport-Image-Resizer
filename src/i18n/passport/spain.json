@@ -1,53 +1,118 @@
 {
-  "meta_title": "Fabricante oficial de tamaño de foto de pasaporte España (30x40 mm) | 2026",
-  "meta_description": "Cree una foto de pasaporte o visa España 100% compatible en línea. Dimensiones exactas de 30x40 mm (1.18x1.57 pulgadas), se requiere un fondo de Blanco. Herramienta rápida y privada del lado del navegador.",
-  "h1": "Guía oficial de requisitos y tamaño de la foto del pasaporte España",
-  "subtitle": "Cambie el tamaño, recorte y cree una cuadrícula imprimible que coincida con los estándares oficiales de pasaportes biométricos de España.",
+  "meta_title": "Foto para pasaporte español (32 × 26 mm): requisitos | Resize-It",
+  "meta_description": "La foto del pasaporte español mide 32 × 26 mm: en color, reciente, de frente y con fondo blanco uniforme y liso. Revisa los requisitos del Ministerio del Interior y recorta la tuya.",
+  "h1": "Tamaño y requisitos de la foto del pasaporte español",
+  "subtitle": "Recorta tu foto a 32 × 26 mm con fondo blanco, según los requisitos del Ministerio del Interior.",
   "tool_workspace": {
-    "h2": "Herramienta interactiva de recorte biométrico España",
-    "description": "Cargue su archivo para alinearlo con la cuadrícula de dimensiones España incorporada. No se envían imágenes a los servidores; Todo el procesamiento del lienzo se realiza localmente en JavaScript.",
-    "spec_badge_mm": "30x40mm",
-    "spec_badge_in": "1,18 x 1,57 pulgadas",
-    "spec_background": "Fondo requerido: Blanco"
+    "h2": "Herramienta para la foto del pasaporte español",
+    "description": "Sube una foto para recortarla al tamaño oficial. Todo se procesa en tu navegador; no se sube nada a ningún servidor.",
+    "spec_badge_mm": "32 × 26 mm",
+    "spec_badge_in": "1,26 × 1,02 in",
+    "spec_background": "Fondo: blanco, uniforme y liso"
   },
-  "biometric_details": {
-    "h2": "Proporciones biométricas oficiales para España",
-    "head_size_label": "Relación de altura de cabeza",
-    "head_size_text": "La distancia desde la parte inferior de la barbilla hasta la parte superior del cabello debe ocupar aproximadamente el 75% de la altura del marco vertical.",
-    "eye_height_label": "Línea de alineación ocular",
-    "eye_height_text": "Sus ojos deben estar centrados verticalmente dentro de los límites del marco de alineación del objetivo."
+  "requirements": {
+    "h2": "Requisitos de la foto para el pasaporte español",
+    "notes_h3": "Antes de tu cita",
+    "rows": [
+      {
+        "label": "Tamaño",
+        "value": "32 × 26 mm (foto vertical: 32 mm de alto y 26 mm de ancho)"
+      },
+      {
+        "label": "Color y antigüedad",
+        "value": "En color y reciente"
+      },
+      {
+        "label": "Fondo",
+        "value": "Uniforme, blanco y liso"
+      },
+      {
+        "label": "Postura",
+        "value": "Tomada de frente"
+      },
+      {
+        "label": "Rostro",
+        "value": "Debe verse claramente el óvalo de la cara: cejas, ojos, nariz, boca y mentón"
+      },
+      {
+        "label": "Gafas y prendas",
+        "value": "Sin gafas de cristales oscuros ni ninguna prenda que impida identificarte"
+      },
+      {
+        "label": "Calidad",
+        "value": "Alta resolución, en papel fotográfico de buena calidad"
+      },
+      {
+        "label": "Si renuevas el DNI el mismo día",
+        "value": "No hace falta aportar fotografía"
+      }
+    ],
+    "notes": [
+      "Pide cita previa en el teléfono 060 o en citapreviadnie.es y acude en persona a una Unidad de Documentación con tu DNI en vigor y el pago de la tasa.",
+      "Si tienes un pasaporte en vigor, llévalo: se anula al expedir el nuevo.",
+      "Si lo solicitas en un consulado, revisa su normativa: algunos piden dos fotos de menos de 6 meses y aceptan otras medidas (por ejemplo, el Consulado General en Düsseldorf pide fotos de 30 a 40 mm de ancho).",
+      "Imprime la hoja PDF al 100 % de escala (sin «ajustar a la página») para que cada foto mida exactamente 32 × 26 mm."
+    ],
+    "sources_label": "Fuentes oficiales:",
+    "sources": [
+      {
+        "label": "Ministerio del Interior: procedimiento de expedición del pasaporte",
+        "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/pasaporte/procedimiento-de-expedicion/"
+      },
+      {
+        "label": "BOE: Real Decreto 896/2003, de expedición del pasaporte ordinario",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-13978"
+      },
+      {
+        "label": "Consulado General de España en Düsseldorf: fotografías para el pasaporte (PDF)",
+        "url": "https://www.exteriores.gob.es/Consulados/dusseldorf/es/Documents/Nacionales/Normativa%20fotograf%C3%ADas%20pasaporte%20-%20Espa%C3%B1ol.pdf"
+      }
+    ],
+    "checked": "Verificado con estas fuentes en diciembre de 2026. Las reglas pueden cambiar; confirma en la página oficial antes de tu cita."
   },
   "how_to": {
-    "title": "Cómo hacer e imprimir una foto de pasaporte España",
-    "step1_title": "1. Inicializar los ajustes preestablecidos España",
-    "step1_text": "La ventana de recorte escala automáticamente al tamaño exacto de regulación de 30x40 mm.",
-    "step2_title": "2. Carga de imágenes locales",
-    "step2_text": "Selecciona tu foto de origen. Se mantiene completamente seguro dentro de la memoria de ejecución del navegador.",
-    "step3_title": "3. Alineal con superposiciones biométricas",
-    "step3_text": "Escala y mueve la imagen hasta que tu cara coincida con las capas translúcidas de alineación de la cabeza y los ojos.",
-    "step4_title": "4. Generar cuadrícula y guardar",
-    "step4_text": "Descargue un solo archivo de imagen optimizado o una hoja de plantilla imprimible prealineada para diseños de impresión de fotos estándar de 4x6 pulgadas."
+    "title": "Cómo hacer la foto del pasaporte español",
+    "step1_title": "1. Haz la foto",
+    "step1_text": "Ponte delante de un fondo blanco y liso, con buena luz y sin sombras, y pide a otra persona que te haga la foto de frente, a la altura de los ojos.",
+    "step2_title": "2. Súbela aquí",
+    "step2_text": "Elige la foto. Se procesa en tu navegador y nunca se sube a un servidor.",
+    "step3_title": "3. Recorta y ajusta",
+    "step3_text": "Mueve el marco para centrar la cara y usa el zoom hasta que se vea todo el óvalo de la cara: cejas, ojos, nariz, boca y mentón.",
+    "step4_title": "4. Descarga e imprime",
+    "step4_text": "Descarga la hoja PDF e imprímela a tamaño real (100 %, sin «ajustar a la página») en papel fotográfico de buena calidad. Después recorta las fotos."
   },
   "faq": {
-    "h2": "Preguntas frecuentes sobre España Fotos",
-    "q1": "¿Cuál es la regla oficial de color de fondo para España?",
-    "a1": "El gobierno requiere un telón de fondo blanco sólido y uniforme sin sombras, objetos ni texturas presentes.",
-    "q2": "¿Puedo usar gafas o sombreros en mi foto del documento España?",
-    "a2": "Los anteojos deben quitarse al menos que sea estrictamente necesario desde el punto de vista médico (sin reflejos, tintes o marcos horribles). Se permiten sombreros religiosos siempre que revelen todo el óvalo de la cara desde la barbilla hasta la frente.",
-    "q3": "¿Cómo imprimimo mi archivo digital España generado?",
-    "a3": "Descargue nuestra opción de hoja imprimible compilada, guárdela en una memoria USB e imprímala en un quiosco de fotos digital local utilizando la configuración estándar de papel fotográfico 4x6 de alta calidad."
-  },
-  "cross_link_footer": {
-    "title": "Formatos de documentos relacionados",
-    "text": "¿Necesitas una talla alternativa? Consulta los requisitos para las dimensiones de la visa España o busca formatos de documentación estándar globales alternativos."
+    "h2": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Qué tamaño tiene la foto del pasaporte español?",
+        "a": "32 × 26 mm, en color, tomada de frente y con fondo blanco, uniforme y liso."
+      },
+      {
+        "q": "¿Puedo llevar gafas en la foto?",
+        "a": "No se admiten gafas de cristales oscuros ni prendas que impidan identificarte. Debe verse todo el óvalo de la cara."
+      },
+      {
+        "q": "¿Necesito foto si renuevo el DNI el mismo día?",
+        "a": "No. Según el Ministerio del Interior, no hace falta aportar fotografía si has obtenido o renovado el DNI ese mismo día."
+      },
+      {
+        "q": "¿Cuánto tiempo es válido el pasaporte español?",
+        "a": "Según el Real Decreto 896/2003, cinco años si tienes menos de 30 años al expedirlo y diez años si tienes 30 o más."
+      },
+      {
+        "q": "¿Las reglas son las mismas en un consulado?",
+        "a": "El tamaño legal es 32 × 26 mm, pero cada consulado puede pedir más fotos u otras medidas. Revisa la web del consulado donde vayas a solicitarlo."
+      }
+    ]
   },
   "country_code": "ES",
   "inLanguage": "es",
   "raw_dimensions": {
-    "width_mm": 30,
-    "height_mm": 40,
-    "width_in": 1.18,
-    "height_in": 1.57,
-    "background": "White"
+    "width_mm": 26,
+    "height_mm": 32,
+    "width_in": 1.02,
+    "height_in": 1.26,
+    "background": "Blanco liso"
   }
 }

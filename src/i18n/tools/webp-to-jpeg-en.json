@@ -1,14 +1,14 @@
 {
-  "meta_title": "WebP to JPG Converter: Free & Private | Resize-It",
-  "meta_description": "Convert WebP images to JPG so they open anywhere and upload to any form. Batch convert in your browser; transparent areas turn white.",
+  "meta_title": "WebP to JPG Converter: Open WebP Anywhere, Free | Resize-It",
+  "meta_description": "Convert WebP images to JPG so they open in any app and upload to any form. Batch convert in your browser and download a ZIP. No upload, no sign-up needed.",
   "h1": "WebP to JPG Converter",
-  "subtitle": "Saved an image from the web and got a .webp file? Convert it to JPG so it opens in any app and uploads to any form. Runs entirely in your browser.",
+  "subtitle": "Saved an image from the web and got a .webp file? Convert it to JPG so it opens in any app and uploads to any form. Runs entirely in your browser, with no upload.",
   "tool_workspace": {
     "h2": "Convert WebP to JPG",
     "description": "Drop one or more WebP files below, then click Convert Image.",
     "features_list": [
       "Batch conversion with ZIP download",
-      "Runs in your browser: no uploads",
+      "Processed in your browser, never uploaded",
       "Transparent areas filled with white",
       "No sign-up, no watermark"
     ]
@@ -17,29 +17,17 @@
     "h2": "WebP vs JPG: what changes",
     "intro": "Many websites serve images as WebP. That works in browsers, but some apps, printers and upload forms only accept JPG or PNG. Converting to JPG gives you the most widely accepted format.",
     "rows": [
-      {
-        "label": "Compression",
-        "value": "WebP: Lossy or lossless (this tool saves lossy WebP at 90% quality). JPG: Lossy: some detail is thrown away each time it is saved."
-      },
-      {
-        "label": "Transparency",
-        "value": "WebP: Yes, including in lossy mode. JPG: No. Transparent areas become a solid colour."
-      },
-      {
-        "label": "Best for",
-        "value": "WebP: Images on websites, where smaller files load faster. JPG: Photos, and anywhere that needs maximum compatibility."
-      },
-      {
-        "label": "Compatibility",
-        "value": "WebP: All current browsers. Some older desktop software and some upload forms still reject WebP. JPG: Opens everywhere: every browser, phone, app, printer and upload form."
-      }
+      { "label": "Compression", "value": "WebP: lossy or lossless. JPG: lossy; this tool saves JPG at 90% quality." },
+      { "label": "Transparency", "value": "WebP: yes. JPG: no; transparent areas become white here." },
+      { "label": "Best for", "value": "WebP: images on websites, where smaller files load faster. JPG: photos, and anywhere that needs maximum compatibility." },
+      { "label": "Compatibility", "value": "WebP: all current browsers; some older software and some upload forms reject it. JPG: opens everywhere." }
     ],
     "notes_h3": "Before you convert WebP to JPG",
     "notes": [
       "Transparent areas become white, because JPG has no transparency. If you need to keep transparency, convert WebP to PNG instead.",
-      "Animated WebP files are converted as a single still image (the first frame).",
+      "Animated WebP files are converted as a single still image.",
       "The JPG is saved at 90% quality, a good balance between size and sharpness.",
-      "Use this when a form says \"JPG or PNG only\", or a program will not open the .webp file."
+      "Use this when a form says JPG or PNG only, or a program will not open the .webp file."
     ],
     "sources_label": "",
     "sources": [],
@@ -48,33 +36,94 @@
   "how_to": {
     "title": "How to convert WebP to JPG",
     "step1_title": "1. Add your images",
-    "step1_text": "Select or drag in one or more WebP files. They are read in your browser, not uploaded.",
+    "step1_text": "Select, drag in or paste one or more WebP files, up to 20 MB each. PNG files work too. They are read in your browser, not uploaded.",
     "step2_title": "2. Check the output format",
-    "step2_text": "JPG is already selected on this page. You can switch to another format if needed.",
+    "step2_text": "JPEG is already selected on this page. You can switch to PNG or WebP in the same menu.",
     "step3_title": "3. Convert",
-    "step3_text": "Click Convert Image. Each image is redrawn and saved in the new format on your device.",
+    "step3_text": "Click Convert Image. Each image is saved as JPG at 90% quality, at the same width and height.",
     "step4_title": "4. Download",
     "step4_text": "A single image downloads directly; several images download together as a ZIP."
   },
+  "sections": [
+    {
+      "h2": "When you need JPG instead of WebP",
+      "list": [
+        "An upload form for a job, exam, visa or marketplace only accepts JPG or PNG.",
+        "You want to email a picture to someone who may open it in older software.",
+        "An older version of a program such as Microsoft Office, or a photo printing service, does not accept WebP.",
+        "You saved an image from a website and your phone or computer will not preview it."
+      ]
+    },
+    {
+      "h2": "Why browsers save images as WebP",
+      "paragraphs": [
+        "Many websites deliver images as WebP because the files are smaller and pages load faster. When you right-click and save, you get the file the site actually sent, so it arrives as .webp even if the page looked like it showed a normal photo.",
+        "Some browser extensions and image editors can save a copy as JPG directly. If you don't have one, a converter like this one is the simplest route, and it works on many files at once."
+      ]
+    },
+    {
+      "h2": "What the converter does to your image",
+      "table": {
+        "headers": ["Part of the image", "Result in the JPG"],
+        "rows": [
+          ["Width and height", "Unchanged"],
+          ["Colours and detail", "Kept, saved at 90% JPG quality"],
+          ["Transparent background", "Filled with white"],
+          ["Animation", "Not kept: one still frame"],
+          ["File name", "Original name with _converted.jpg added"]
+        ]
+      },
+      "paragraphs": [
+        "The file is saved with the common .jpg extension, which upload forms expect. JPG and JPEG are the same format."
+      ]
+    }
+  ],
   "faq": {
     "h2": "WebP to JPG: common questions",
     "items": [
       {
-        "q": "Why can’t I open a WebP file?",
+        "q": "Why can't I open a WebP file?",
         "a": "Some older programs and upload forms do not support WebP. Converting it to JPG solves that."
+      },
+      {
+        "q": "Why does my browser save images as WebP?",
+        "a": "The website served the image as WebP to load faster. Saving it keeps that format. Convert it here if you need a JPG."
       },
       {
         "q": "What happens to a transparent background?",
         "a": "JPG cannot store transparency, so transparent areas are filled with white. Use WebP to PNG to keep them transparent."
       },
       {
+        "q": "Does converting reduce quality?",
+        "a": "Very little. The JPG is saved at 90% quality, which looks almost the same as the original. The file may be larger than the WebP, because JPG compresses less efficiently."
+      },
+      {
+        "q": "What about animated WebP files?",
+        "a": "Only a single still frame is saved. Animation is not kept."
+      },
+      {
+        "q": "Is a .jpg file the same as a .jpeg file?",
+        "a": "Yes. JPEG and JPG are the same format; only the extension differs. This tool saves files as .jpg because that is what most upload forms ask for."
+      },
+      {
         "q": "Can I convert several WebP files at once?",
-        "a": "Yes. Add multiple files and download them as a ZIP."
+        "a": "Yes. Add multiple files, up to 20 MB each, and download them as a ZIP."
       },
       {
         "q": "Are my images uploaded?",
-        "a": "No. Conversion runs on your device."
+        "a": "No. Conversion runs on your device. No account, no watermark."
       }
+    ]
+  },
+  "related_tools": {
+    "h2": "Other converters and tools",
+    "links": [
+      { "label": "WebP to PNG", "href": "/webp-to-png", "text": "Keep transparent backgrounds." },
+      { "label": "JPG to WebP", "href": "/jpeg-to-webp", "text": "Go the other way for websites." },
+      { "label": "Compress image", "href": "/compress", "text": "Get the JPG under a KB limit." },
+      { "label": "Compress to 50 KB", "href": "/compress/50kb", "text": "For upload forms with a size limit." },
+      { "label": "Resize image", "href": "/resize", "text": "Set the pixel size a form asks for." },
+      { "label": "Crop image", "href": "/crop", "text": "Trim the picture before uploading." }
     ]
   }
 }

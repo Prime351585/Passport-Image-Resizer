@@ -1,45 +1,88 @@
 {
-  "meta_title": "Official Sweden Passport Photo Size Maker (35x45 mm) | 2026",
-  "meta_description": "Create a 100% compliant Sweden passport or visa photo online. Exact 35x45 mm (1.38x1.77 in) dimensions, required Light Grey background. Fast, private browser-side tool.",
-  "h1": "Official Sweden Passport Photo Size & Requirements Guide",
-  "subtitle": "Resize, crop, and compile a printable grid matching official Sweden biometric passport standards.",
-  "tool_workspace": {
-    "h2": "Interactive Sweden Biometric Cropping Tool",
-    "description": "Upload your file to align with the built-in Sweden dimensions grid. No images are sent to servers; all canvas processing happens locally in JavaScript.",
-    "spec_badge_mm": "35 x 45 mm",
-    "spec_badge_in": "1.38 x 1.77 in",
-    "spec_background": "Required Backdrop: Light Grey"
-  },
-  "biometric_details": {
-    "h2": "Official Biometric Proportions for Sweden",
-    "head_size_label": "Head Height Ratio",
-    "head_size_text": "The distance from the bottom of your chin to the top of your hair must occupy approximately 75% of the vertical frame height.",
-    "eye_height_label": "Eye Alignment Line",
-    "eye_height_text": "Your eyes must be centered vertically within the target alignment frame bounds."
+  "meta_title": "Swedish Passport Photo: Taken by the Police | Resize-It",
+  "meta_description": "For a Swedish passport or national ID card, the police take your photo at the passport office, so you don't bring one. See the official rules, fees and links.",
+  "h1": "Swedish Passport Photo: What You Need to Know",
+  "subtitle": "You don't need to bring a photo for a Swedish passport or national ID card. The police photograph you at the passport office when you apply.",
+  "requirements": {
+    "h2": "How the Photo Works for a Swedish Passport or ID Card",
+    "notes_h3": "Before you apply",
+    "rows": [
+      {
+        "label": "Photo",
+        "value": "Taken at the police passport office when you apply. Don't bring your own photo."
+      },
+      {
+        "label": "Fingerprints",
+        "value": "Taken at the passport office. Not required for children under 6."
+      },
+      {
+        "label": "Appearing in person",
+        "value": "Everyone must come to the passport office in person, including children and adolescents"
+      },
+      {
+        "label": "Fee",
+        "value": "Passport SEK 500, paid when you apply. Card payment is accepted at all passport offices."
+      },
+      {
+        "label": "Children under 18",
+        "value": "All guardians must consent to the application"
+      },
+      {
+        "label": "Validity for children under 12",
+        "value": "3 years for a passport or national ID card"
+      }
+    ],
+    "notes": [
+      "If you live abroad, contact the Swedish embassy or consulate in your country about where and how to apply."
+    ],
+    "sources_label": "Official sources:",
+    "sources": [
+      {
+        "label": "Swedish Police: Passport and national ID card",
+        "url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card/"
+      },
+      {
+        "label": "Polisen: Sök pass och nationellt id-kort (easy-read, Swedish)",
+        "url": "https://polisen.se/sv-ll/lattlast/pass-och-nationell-id-kort/sok-pass-och-nationellt-id-kort/"
+      },
+      {
+        "label": "Polisen: Pass för barn och ungdomar (Swedish)",
+        "url": "https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/barn-och-ungdomar-pass/"
+      }
+    ],
+    "checked": "Checked against these sources in December 2026. Rules can change, so confirm on the official page before you apply."
   },
   "how_to": {
-    "title": "How to Make and Print a Sweden Passport Photo",
-    "step1_title": "1. Initialize Sweden Presets",
-    "step1_text": "The cropping window scales automatically to the exact 35x45 mm regulation size.",
-    "step2_title": "2. Local Image Upload",
-    "step2_text": "Select your source photo. It stays fully secured within browser execution memory.",
-    "step3_title": "3. Align with Biometric Overlays",
-    "step3_text": "Scale and move your image until your face matches the translucent head and eye alignment layers.",
-    "step4_title": "4. Generate Grid and Save",
-    "step4_text": "Download a single optimized image file or a pre-aligned printable template sheet for standard 4x6 inch photo print layouts."
+    "title": "How to Get the Photo for a Swedish Passport",
+    "step1_title": "1. Find a passport office",
+    "step1_text": "Check polisen.se for passport offices and how to book a visit.",
+    "step2_title": "2. Go in person",
+    "step2_text": "Everyone applying must come in person, children included. You must be able to prove your identity.",
+    "step3_title": "3. Have your photo and fingerprints taken",
+    "step3_text": "The passport officer photographs you and takes your fingerprints. You don't need to bring a photo.",
+    "step4_title": "4. Pay and sign",
+    "step4_text": "Sign your application and pay the fee at the office."
   },
   "faq": {
-    "h2": "Frequently Asked Questions about Sweden Photos",
-    "q1": "What is the official background color rule for Sweden?",
-    "a1": "The government requires a solid, uniform Light Grey backdrop with no shadows, objects, or textures present.",
-    "q2": "Can I wear glasses or headgear in my Sweden document photo?",
-    "a2": "Glasses must be removed unless strictly medically necessary (no glare, tint, or thick frames). Religious headwear is permitted provided it reveals the entire oval of the face from chin to forehead.",
-    "q3": "How do I print my generated digital Sweden file?",
-    "a3": "Download our compiled printable sheet option, save it to a thumb drive, and print it at a local digital photo kiosk using high-quality 4x6 photo paper standard settings."
-  },
-  "cross_link_footer": {
-    "title": "Related Document Formats",
-    "text": "Need an alternative size? View requirements for Sweden Visa dimensions or look up alternative global standard documentation formats."
+    "h2": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Do I need to bring a photo for a Swedish passport?",
+        "a": "No. The police say you should not bring a photo; you are photographed at the passport office when you apply."
+      },
+      {
+        "q": "Does my child need a photo?",
+        "a": "No. The child is photographed at the passport office. Children under 6 do not give fingerprints."
+      },
+      {
+        "q": "How much does a Swedish passport cost?",
+        "a": "SEK 500, paid at the passport office when you apply."
+      },
+      {
+        "q": "How long is a child's passport valid?",
+        "a": "Passports and national ID cards for children under 12 are valid for 3 years, even if the child's appearance changes."
+      }
+    ]
   },
   "country_code": "SE",
   "inLanguage": "en",
@@ -49,5 +92,7 @@
     "width_in": 1.38,
     "height_in": 1.77,
     "background": "Light Grey"
-  }
+  },
+  "hide_tool": true,
+  "no_tool_note": "You don't need to bring a photo: the police photograph you at the passport office. If a different form asks you for a printed photo, use our general passport photo tool."
 }

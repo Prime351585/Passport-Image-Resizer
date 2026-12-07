@@ -2,11 +2,11 @@
   "meta_title": "Ücretsiz YouTube Resim Kırpıcı | Çevrimiçi 16:9 Kareye Kırp",
   "meta_description": "Resmi YouTube en boy oranına (16:9) uyacak şekilde görüntüleri anında çevrimiçi olarak kırpın. Sıfır kalite kaybıyla %100 özel, tarayıcı tabanlı kırpma.",
   "h1": "Ücretsiz YouTube Resim Kırpıcı",
-  "subtitle": "YouTube için fotoğrafları mükemmel bir şekilde kırpın. Sunucuya yükleme yapmadan anında tam 1280x720 piksele (16:9) kırpın.",
+  "subtitle": "YouTube için fotoğrafları mükemmel bir şekilde kırpın. Sunucuya yükleme yapmadan anında tam 3840x2160 piksele (16:9) kırpın.",
   "tool_workspace": {
     "h2": "Etkileşimli YouTube Kırpma Stüdyosu",
     "description": "Dosyanızı resmi YouTube kırpma kutusuyla (16:9) hizalanacak şekilde yükleyin. Tarayıcınızda yerel olarak işlenir.",
-    "spec_badge": "1280x720 piksel",
+    "spec_badge": "3840x2160 piksel",
     "spec_ratio": "Oran: 16:9"
   },
   "how_to": {
@@ -23,7 +23,7 @@
   "faq": {
     "h2": "YouTube Fotoğraf Kırpıcı SSS",
     "q1": "YouTube gönderilerinin resmi boyutu nedir?",
-    "a1": "Önerilen standart boyutlar, 16:9 en boy oranıyla eşleşen 1280x720 pikseldir.",
+    "a1": "Önerilen standart boyutlar, 16:9 en boy oranıyla eşleşen 3840x2160 pikseldir.",
     "q2": "Fotoğraflarım yüklendi mi?",
     "a2": "Hayır. Araç, görselinizi cihazınızın tarayıcısında istemci tarafında işleyerek verilerinizi güvende tutar."
   }

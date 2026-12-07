@@ -1,15 +1,15 @@
 {
-  "meta_title": "PNG to WebP Converter: Keep Transparency | Resize-It",
-  "meta_description": "Convert PNG to WebP and keep transparent backgrounds. Much smaller files for websites. Batch convert in your browser, no uploads.",
+  "meta_title": "PNG to WebP Converter: Keep Transparency, Free | Resize-It",
+  "meta_description": "Convert PNG to WebP to shrink logos, cut-outs and screenshots while keeping transparent backgrounds. Batch convert in your browser. Nothing is uploaded.",
   "h1": "PNG to WebP Converter",
-  "subtitle": "Shrink PNG images for your website while keeping transparent backgrounds. Convert one file or many, all processed on your own device.",
+  "subtitle": "Make PNG images much smaller by converting them to WebP. Transparent backgrounds stay transparent. Convert one file or a batch in your browser, with no upload and no sign-up.",
   "tool_workspace": {
     "h2": "Convert PNG to WebP",
     "description": "Drop one or more PNG files below, then click Convert Image.",
     "features_list": [
+      "Keeps transparent backgrounds",
       "Batch conversion with ZIP download",
-      "Runs in your browser: no uploads",
-      "Transparency kept",
+      "Processed in your browser, never uploaded",
       "No sign-up, no watermark"
     ]
   },
@@ -19,19 +19,19 @@
     "rows": [
       {
         "label": "Compression",
-        "value": "PNG: Lossless: pixels are stored exactly. WebP: Lossy or lossless (this tool saves lossy WebP at 90% quality)."
+        "value": "PNG: lossless, pixels are stored exactly. WebP: lossy or lossless; this tool saves lossy WebP at 90% quality."
       },
       {
         "label": "Transparency",
-        "value": "PNG: Yes, full transparency. WebP: Yes, including in lossy mode."
+        "value": "PNG: yes, full transparency. WebP: yes, including in lossy mode."
       },
       {
         "label": "Best for",
-        "value": "PNG: Screenshots, logos, graphics with text or sharp edges, images that need a transparent background. WebP: Images on websites, where smaller files load faster."
+        "value": "PNG: master copies, screenshots and graphics you will edit again. WebP: images on websites, where smaller files load faster."
       },
       {
         "label": "Compatibility",
-        "value": "PNG: Opens everywhere. WebP: All current browsers. Some older desktop software and some upload forms still reject WebP."
+        "value": "PNG: opens everywhere. WebP: all current browsers; some older desktop software and some upload forms still reject it."
       }
     ],
     "notes_h3": "Before you convert PNG to WebP",
@@ -41,21 +41,79 @@
       "Good for: website logos, icons, product cut-outs and illustrations.",
       "Keep the PNG as your master copy if you will edit the image again."
     ],
-    "sources_label": "",
-    "sources": [],
-    "checked": ""
+    "sources_label": "Sources:",
+    "sources": [
+      {
+        "label": "Google WebP overview",
+        "url": "https://developers.google.com/speed/webp"
+      },
+      {
+        "label": "Can I use: WebP",
+        "url": "https://caniuse.com/webp"
+      }
+    ],
+    "checked": "Checked December 2026."
   },
   "how_to": {
     "title": "How to convert PNG to WebP",
     "step1_title": "1. Add your images",
-    "step1_text": "Select or drag in one or more PNG files. They are read in your browser, not uploaded.",
+    "step1_text": "Select, drag in or paste one or more PNG files, up to 20 MB each. They are read in your browser, not uploaded.",
     "step2_title": "2. Check the output format",
-    "step2_text": "WebP is already selected on this page. You can switch to another format if needed.",
+    "step2_text": "WebP is already selected on this page. You can switch to JPEG or PNG in the same menu.",
     "step3_title": "3. Convert",
-    "step3_text": "Click Convert Image. Each image is redrawn and saved in the new format on your device.",
+    "step3_text": "Click Convert Image. Each image is saved as WebP at 90% quality, at the same width and height.",
     "step4_title": "4. Download",
     "step4_text": "A single image downloads directly; several images download together as a ZIP."
   },
+  "sections": [
+    {
+      "h2": "Why PNG files shrink so much as WebP",
+      "paragraphs": [
+        "PNG never throws detail away, which is great for editing but costly for photos and detailed graphics. Lossy WebP keeps the look of the image while dropping detail the eye barely notices, and it still supports a transparent background. That combination is why a large PNG product photo or illustration often shrinks to a small fraction of its size.",
+        "Flat graphics with few colours, such as simple icons, are already small as PNG, so the saving there is smaller. Try a few files and compare."
+      ]
+    },
+    {
+      "h2": "Which images to convert",
+      "table": {
+        "headers": [
+          "Image",
+          "Convert to WebP?"
+        ],
+        "rows": [
+          [
+            "Product photos and cut-outs on a website",
+            "Yes: large savings, transparency kept"
+          ],
+          [
+            "Logos and illustrations on a website",
+            "Usually yes; check fine edges look clean"
+          ],
+          [
+            "Screenshots with small text",
+            "Check the result; lossy compression can soften tiny text"
+          ],
+          [
+            "Images you will edit again",
+            "Keep the PNG as the master and convert a copy"
+          ],
+          [
+            "Files for forms, print or older software",
+            "No: keep PNG or use JPG"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Honest notes",
+      "list": [
+        "The WebP is lossy at a fixed 90% quality. A lossless WebP option and a quality slider are not offered on this page.",
+        "Animated PNG files are converted as a single still image.",
+        "The width and height stay the same. To make the image smaller in pixels as well, use the image resizer first.",
+        "For a WebP under a set size in KB, use the image compressor and choose WebP as the output."
+      ]
+    }
+  ],
   "faq": {
     "h2": "PNG to WebP: common questions",
     "items": [
@@ -65,7 +123,19 @@
       },
       {
         "q": "Will the image lose quality?",
-        "a": "Slightly. The tool saves WebP at 90% quality, which is usually hard to tell apart from the original but much smaller."
+        "a": "Slightly. The tool saves WebP at 90% quality, which is usually hard to tell apart from the original but much smaller. Check screenshots with small text closely."
+      },
+      {
+        "q": "Is the WebP lossless?",
+        "a": "No. This page saves lossy WebP. Google reports that lossless WebP is about 26% smaller than PNG, but that option is not available here."
+      },
+      {
+        "q": "Will an animated PNG stay animated?",
+        "a": "No. The converter saves a single still frame."
+      },
+      {
+        "q": "Can I use WebP on WordPress or Shopify?",
+        "a": "Current versions of WordPress accept WebP uploads, and most modern site builders do too. Check your platform's help page if you are unsure."
       },
       {
         "q": "Can I convert in bulk?",
@@ -73,7 +143,46 @@
       },
       {
         "q": "Are my files uploaded?",
-        "a": "No. Everything runs in your browser."
+        "a": "No. Everything runs in your browser. No account, no watermark."
+      },
+      {
+        "q": "Can I create WebP files in Safari?",
+        "a": "Not with this tool. Safari can show WebP images, but at the time of writing it cannot save canvas images as WebP, which is how this in-browser converter works. On a Mac or iPhone, use Chrome, Edge or Firefox to convert to WebP. If you try in Safari, the tool tells you instead of saving a file with the wrong format."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Other converters and tools",
+    "links": [
+      {
+        "label": "JPG to WebP",
+        "href": "/jpeg-to-webp",
+        "text": "Smaller photos for websites."
+      },
+      {
+        "label": "WebP to PNG",
+        "href": "/webp-to-png",
+        "text": "Back to PNG for editing."
+      },
+      {
+        "label": "Compress image",
+        "href": "/compress",
+        "text": "WebP under a set KB limit."
+      },
+      {
+        "label": "Resize image",
+        "href": "/resize",
+        "text": "Shrink large images in pixels."
+      },
+      {
+        "label": "Round corners",
+        "href": "/round-corners",
+        "text": "Rounded corners on a transparent image."
+      },
+      {
+        "label": "Optimise images for the web",
+        "href": "/blogs/optimize-images-for-web",
+        "text": "A guide to faster-loading images."
       }
     ]
   }

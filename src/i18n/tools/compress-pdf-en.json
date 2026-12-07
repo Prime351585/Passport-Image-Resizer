@@ -1,44 +1,179 @@
 {
-  "meta_title": "Free Online PDF Compressor | Reduce PDF File Size",
-  "meta_description": "Compress PDF documents online instantly. Shrink file sizes while maintaining text readability. 100% private, browser-based tool.",
-  "h1": "Free Online PDF Compressor",
-  "subtitle": "Reduce PDF sizes without losing document clarity. Shrink scanned docs, optimize attachments—all processed securely in your browser.",
+  "meta_title": "Compress PDF Online Free, No Upload | Resize-It",
+  "meta_description": "Reduce PDF file size in your browser. Your PDF is never uploaded. Works best on scanned and photo-heavy PDFs, and text stays sharp. Free, no sign-up.",
+  "h1": "Compress PDF Without Uploading It",
+  "subtitle": "Shrink scanned and photo-heavy PDFs right in your browser. The file stays on your device, and there is no sign-up or watermark.",
   "tool_workspace": {
-    "h2": "Interactive PDF Compression Studio",
-    "description": "Drag and drop your PDF below. Adjust quality parameters to optimize the file size.",
+    "h2": "Compress a PDF in your browser",
+    "description": "Choose one PDF, press Compress PDF, then download the smaller copy.",
     "features_list": [
-      "Client-Side Document Optimization",
-      "Text and Image Clarity Preservation",
-      "Multi-page PDF Compression Support",
-      "Zero Server Uploads (100% Secure)"
+      "Processed on your device, never uploaded",
+      "Shrinks the scans and photos inside a PDF",
+      "Text and vector graphics left untouched",
+      "Free, no sign-up, no watermark"
     ]
   },
-  "social_presets": {
-    "h2": "PDF Optimization Use Cases",
-    "description": "Optimized presets for different PDF sharing and application requirements.",
-    "preset_1": "Government Portal Submissions",
-    "preset_2": "Job Resume Attachments",
-    "preset_3": "Email File Size Optimization",
-    "preset_4": "E-book Web Optimization"
-  },
   "how_to": {
-    "title": "How to Compress a PDF Online",
-    "step1_title": "1. Upload Your PDF File",
-    "step1_text": "Select the PDF document from your device. The document loads locally in your browser memory.",
-    "step2_title": "2. Choose Compression Level",
-    "step2_text": "Select Low, Medium, or High compression depending on your desired file size reduction.",
-    "step3_title": "3. Process Document",
-    "step3_text": "Click 'Compress PDF' to run the optimization algorithms in client-side JavaScript.",
-    "step4_title": "4. Download Optimized PDF",
-    "step4_text": "Save the newly compressed PDF document to your device immediately."
+    "title": "How to compress a PDF",
+    "step1_title": "1. Choose your PDF",
+    "step1_text": "Click Choose a PDF and pick one file. Your browser reads it; nothing is sent to a server.",
+    "step2_title": "2. Press Compress PDF",
+    "step2_text": "There are no levels to pick. One setting suits screen reading and everyday printing.",
+    "step3_title": "3. Check the result",
+    "step3_text": "You see the old size, the new size and the saving. If the PDF can't be made smaller, you get the original back.",
+    "step4_title": "4. Download",
+    "step4_text": "Click Download Compressed PDF. The file name starts with \"compressed-\"."
   },
+  "sections": [
+    {
+      "h2": "Your PDF never leaves your device",
+      "paragraphs": [
+        "Many online PDF tools upload your file to their servers and delete it an hour or two later. Here the compression code runs inside your browser tab: the document is read from your device, processed in memory and saved back to your device. Nothing is sent to us or anyone else.",
+        "That matters for the documents people usually need to shrink, such as ID scans, statements, payslips and application forms. There is no server copy to worry about, because none is ever made.",
+        "To check, load this page, turn off Wi-Fi or mobile data, and compress a file. It still works, because nothing travels over the network."
+      ]
+    },
+    {
+      "h2": "What the compressor actually does",
+      "paragraphs": [
+        "Most of the weight in a large PDF is images: scanned pages, photos and screenshots. The compressor finds the JPEG images inside your PDF and re-encodes them at a JPEG quality of 70%. Very large images are also scaled down so their longest side is at most 2,200 pixels, roughly 190 pixels per inch on an A4 or Letter page. That is enough for reading on screen and a clean office print.",
+        "An image is only replaced when the new version is at least 5% smaller, and the file structure is then saved in a more compact form. In practice:"
+      ],
+      "list": [
+        "Text, fonts and vector drawings are not touched. Text you could select or search before stays selectable and searchable.",
+        "The page order, page sizes and links stay as they were.",
+        "Images stored in other ways are left alone. That includes CMYK images, which are common in print-ready files, and the black-and-white formats many office scanners use.",
+        "Grayscale photos are saved back as colour JPEGs, so they often shrink less than colour ones.",
+        "If the finished file would not be smaller than the original, you get the original back. The tool never makes your PDF bigger."
+      ]
+    },
+    {
+      "h2": "Which PDFs shrink, and which don't",
+      "paragraphs": [
+        "The result depends on what is inside the file, so we don't promise a percentage. The result screen shows exactly how much you saved. As a rough guide:"
+      ],
+      "table": {
+        "headers": [
+          "Type of PDF",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "Colour scans saved as JPEG (phone scanner apps, many copiers)",
+            "Usually the biggest savings, especially for high-resolution scans"
+          ],
+          [
+            "Photo-heavy documents such as brochures and reports",
+            "Often a good reduction, depending on the photos"
+          ],
+          [
+            "Text-only documents exported from Word or Google Docs",
+            "Little or no change; there is little to remove"
+          ],
+          [
+            "Black-and-white office scans",
+            "Often no change; their image format is left alone"
+          ],
+          [
+            "Print-ready files with CMYK images",
+            "Little change; CMYK images are skipped to avoid colour shifts"
+          ],
+          [
+            "Files already compressed by another tool",
+            "Small or no further savings"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "If your PDF is still too big",
+      "paragraphs": [
+        "Job, exam, visa and bank portals often set a limit such as 100 KB or 1 MB. This tool can't aim for an exact size, so if the result is still too big:"
+      ],
+      "list": [
+        "Scan again at 150 to 200 dpi; 300 dpi or more makes much larger files.",
+        "Scan in grayscale or black and white if colour isn't needed.",
+        "Leave out pages the portal doesn't need, such as blank backs.",
+        "If the portal accepts images, upload a JPG and use our image compressor, which can aim for a target size such as 100 KB."
+      ]
+    },
+    {
+      "h2": "Compressing a PDF on a phone",
+      "paragraphs": [
+        "The compressor works in current mobile browsers on iPhone and Android: tap Choose a PDF, pick a file from Files or Downloads, then save the result. Very large PDFs need a lot of memory, so they may be slow on a phone."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "PDF Compression FAQs",
-    "q1": "Is my PDF content secure?",
-    "a1": "Yes. Since all processing runs locally on your device, no data is sent to external servers. Your documents remain private.",
-    "q2": "Will compression affect text clarity?",
-    "a2": "No. The compressor targets image assets inside the PDF, leaving vectors, fonts, and text layout crisp.",
-    "q3": "Can I compress password-protected PDFs?",
-    "a3": "No, you must unlock password-protected PDF files before processing them."
+    "h2": "PDF compression FAQs",
+    "items": [
+      {
+        "q": "Is my PDF uploaded anywhere?",
+        "a": "No. Your browser opens and compresses the PDF on your own device. It is not sent to our servers or to any third party."
+      },
+      {
+        "q": "Is it free, and is there a limit?",
+        "a": "It's free, with no sign-up, no watermark and no daily limit. The tool compresses one PDF at a time. The largest file it can handle depends on your device's memory, not on a fixed cap."
+      },
+      {
+        "q": "Will the text stay sharp and selectable?",
+        "a": "Yes. Only JPEG images inside the PDF are re-encoded. Text, fonts and vector graphics stay exactly as they were, so text you could select or search before still can be."
+      },
+      {
+        "q": "Why didn't my PDF get smaller?",
+        "a": "It probably has little the tool can compress: text-only pages, black-and-white scans, CMYK images, or images that were already compressed. In that case the tool gives you back your original file rather than a bigger one."
+      },
+      {
+        "q": "Can I pick a compression level or a target size like 100 KB?",
+        "a": "Not at the moment. The tool uses one fixed setting (JPEG quality 70%, images capped at 2,200 pixels on the long side). For a hard limit, try the tips above, or upload an image instead and use the image compressor, which can aim for a target size."
+      },
+      {
+        "q": "Will the images look worse?",
+        "a": "Slightly, if you zoom in closely. The setting suits screen reading and office printing, not professional print work, so keep your original for that."
+      },
+      {
+        "q": "Can I compress a password-protected PDF?",
+        "a": "No. If you are allowed to, open the PDF with its password and save an unlocked copy first, then compress that copy."
+      },
+      {
+        "q": "Can I compress several PDFs at once?",
+        "a": "Not yet. Compress them one at a time, or combine them first with the Merge PDF tool and compress the merged file."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Merge PDF",
+        "href": "/merge-pdf",
+        "text": "Combine several PDFs into one file, also in your browser."
+      },
+      {
+        "label": "Compress Image",
+        "href": "/compress",
+        "text": "Shrink JPG, PNG and WebP images, with an optional target size."
+      },
+      {
+        "label": "Compress Image to 100 KB",
+        "href": "/compress/100kb",
+        "text": "For photo and document uploads with a 100 KB limit."
+      },
+      {
+        "label": "Resize Image",
+        "href": "/resize",
+        "text": "Change the pixel size of a photo or scan before you upload it."
+      },
+      {
+        "label": "Crop Image",
+        "href": "/crop",
+        "text": "Trim a scan or photo down to the part you need."
+      },
+      {
+        "label": "Screenshot to PDF guide",
+        "href": "/blogs/screenshot-to-pdf-guide",
+        "text": "How to turn screenshots into a PDF on your phone or computer."
+      }
+    ]
   }
 }

@@ -1,45 +1,98 @@
 {
-  "meta_title": "Official Philippines Passport Photo Size Maker (35x45 mm) | 2026",
-  "meta_description": "Create a 100% compliant Philippines passport or visa photo online. Exact 35x45 mm (1.38x1.77 in) dimensions, required Royal Blue background. Fast, private browser-side tool.",
-  "h1": "Official Philippines Passport Photo Size & Requirements Guide",
-  "subtitle": "Resize, crop, and compile a printable grid matching official Philippines biometric passport standards.",
-  "tool_workspace": {
-    "h2": "Interactive Philippines Biometric Cropping Tool",
-    "description": "Upload your file to align with the built-in Philippines dimensions grid. No images are sent to servers; all canvas processing happens locally in JavaScript.",
-    "spec_badge_mm": "35 x 45 mm",
-    "spec_badge_in": "1.38 x 1.77 in",
-    "spec_background": "Required Backdrop: Royal Blue"
-  },
-  "biometric_details": {
-    "h2": "Official Biometric Proportions for Philippines",
-    "head_size_label": "Head Height Ratio",
-    "head_size_text": "The distance from the bottom of your chin to the top of your hair must occupy approximately 75% of the vertical frame height.",
-    "eye_height_label": "Eye Alignment Line",
-    "eye_height_text": "Your eyes must be centered vertically within the target alignment frame bounds."
+  "meta_title": "Philippine Passport Photo: Taken by the DFA | Resize-It",
+  "meta_description": "You don't need to bring a photo for a Philippine passport: the DFA captures your photo and biometrics at your appointment. See official rules and fees.",
+  "h1": "Philippine Passport Photo: What You Need to Know",
+  "subtitle": "You don't need a passport-sized photo for a Philippine passport. The DFA Consular Office digitally captures your photo and biometrics when you appear for your appointment.",
+  "requirements": {
+    "h2": "How the Photo Works for a Philippine Passport",
+    "notes_h3": "Before you apply",
+    "rows": [
+      {
+        "label": "Photo",
+        "value": "Captured digitally by the DFA Consular Office with your biometrics. Don't bring a passport-sized photo."
+      },
+      {
+        "label": "Appointment",
+        "value": "Book online at passport.gov.ph, except applicants eligible for the Courtesy Lane"
+      },
+      {
+        "label": "Appearing in person",
+        "value": "Required for all applicants"
+      },
+      {
+        "label": "What to wear",
+        "value": "Collared tops, blouses or tops with higher necklines, in colours that contrast with the background cloth. Avoid sleeveless tops and camisoles."
+      },
+      {
+        "label": "Accessories",
+        "value": "Stud earrings may be accepted. Anything that obscures your face or casts a shadow must be removed."
+      },
+      {
+        "label": "Fee in the Philippines",
+        "value": "PHP 950 regular; PHP 1,200 expedited"
+      },
+      {
+        "label": "Processing time",
+        "value": "Regular: 10 working days in NCR, 12 outside NCR. Expedited: 5 working days in NCR, 7 outside NCR. Dates are tentative."
+      },
+      {
+        "label": "Validity",
+        "value": "10 years if you are 18 or older when you apply; 5 years if you are under 18"
+      }
+    ],
+    "notes": [
+      "Arrive no earlier than 30 minutes before your appointment, with the originals and photocopies of your documents.",
+      "Applying overseas? Fees are set by each Philippine Embassy or Consulate, so check that post's website.",
+      "The DFA follows a \"No Escort\" policy: escorts may not enter DFA consular premises to accompany applicants."
+    ],
+    "sources_label": "Official sources:",
+    "sources": [
+      {
+        "label": "DFA Office of Consular Affairs: Passport general information",
+        "url": "https://consular.dfa.gov.ph/passport-general-information/"
+      },
+      {
+        "label": "DFA Office of Consular Affairs: Passport FAQs",
+        "url": "https://consular.dfa.gov.ph/passport-faq/"
+      },
+      {
+        "label": "DFA: Passport appointment system",
+        "url": "https://www.passport.gov.ph/"
+      }
+    ],
+    "checked": "Checked against these sources in December 2026. Rules can change, so confirm on the official page before you apply."
   },
   "how_to": {
-    "title": "How to Make and Print a Philippines Passport Photo",
-    "step1_title": "1. Initialize Philippines Presets",
-    "step1_text": "The cropping window scales automatically to the exact 35x45 mm regulation size.",
-    "step2_title": "2. Local Image Upload",
-    "step2_text": "Select your source photo. It stays fully secured within browser execution memory.",
-    "step3_title": "3. Align with Biometric Overlays",
-    "step3_text": "Scale and move your image until your face matches the translucent head and eye alignment layers.",
-    "step4_title": "4. Generate Grid and Save",
-    "step4_text": "Download a single optimized image file or a pre-aligned printable template sheet for standard 4x6 inch photo print layouts."
+    "title": "How to Get the Photo for a Philippine Passport",
+    "step1_title": "1. Book an appointment",
+    "step1_text": "Set an appointment at passport.gov.ph. Your application form is generated after you book.",
+    "step2_title": "2. Prepare your documents",
+    "step2_text": "Bring the complete originals and photocopies for your type of application. You don't need a photo.",
+    "step3_title": "3. Dress for the photo",
+    "step3_text": "Wear a collared top or higher neckline in a colour that contrasts with the background. Remove anything that hides your face or casts a shadow.",
+    "step4_title": "4. Appear in person",
+    "step4_text": "The DFA Consular Office captures your photo and biometrics at your appointment."
   },
   "faq": {
-    "h2": "Frequently Asked Questions about Philippines Photos",
-    "q1": "What is the official background color rule for Philippines?",
-    "a1": "The government requires a solid, uniform Royal Blue backdrop with no shadows, objects, or textures present.",
-    "q2": "Can I wear glasses or headgear in my Philippines document photo?",
-    "a2": "Glasses must be removed unless strictly medically necessary (no glare, tint, or thick frames). Religious headwear is permitted provided it reveals the entire oval of the face from chin to forehead.",
-    "q3": "How do I print my generated digital Philippines file?",
-    "a3": "Download our compiled printable sheet option, save it to a thumb drive, and print it at a local digital photo kiosk using high-quality 4x6 photo paper standard settings."
-  },
-  "cross_link_footer": {
-    "title": "Related Document Formats",
-    "text": "Need an alternative size? View requirements for Philippines Visa dimensions or look up alternative global standard documentation formats."
+    "h2": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Do I need to bring a passport-sized photo?",
+        "a": "No. The DFA says you do not need to bring one; the Consular Office digitally captures your photo and biometrics."
+      },
+      {
+        "q": "Can I wear earrings in my passport photo?",
+        "a": "Stud earrings may be accepted. Accessories that obscure the face or cast a shadow are not allowed and you will be asked to remove them."
+      },
+      {
+        "q": "How much is a Philippine passport?",
+        "a": "In the Philippines, PHP 950 for regular processing and PHP 1,200 for expedited. Overseas, check the fees on the Philippine Embassy or Consulate website."
+      },
+      {
+        "q": "How long is a Philippine passport valid?",
+        "a": "10 years if you are 18 or older when you apply, and 5 years if you are under 18."
+      }
+    ]
   },
   "country_code": "PH",
   "inLanguage": "en",
@@ -49,5 +102,7 @@
     "width_in": 1.38,
     "height_in": 1.77,
     "background": "Royal Blue"
-  }
+  },
+  "hide_tool": true,
+  "no_tool_note": "You don't need to bring a photo: the DFA captures your photo at your appointment. If a different form asks you for a printed photo, use our general passport photo tool."
 }

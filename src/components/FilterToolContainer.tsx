@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import UploadPreview, { type UploadedImage } from './UploadPreview';
-import { applyPixelFilter, makeCanvas, mimeOfDataUrl } from '../utils/imageOutput';
+import { applyPixelFilter, extForMime, makeCanvas, mimeOfDataUrl, withExt } from '../utils/imageOutput';
 
 export type FilterType = 'invert' | 'lighten' | 'saturate';
 
@@ -63,8 +63,8 @@ export default function FilterToolContainer({ className = '', filterType }: Filt
         });
 
         const base64Data = resultUrl.split(',')[1];
-        let ext = img.name.split('.').pop() || 'jpg';
-        const newName = `${img.name.substring(0, img.name.lastIndexOf('.'))}_${filterType}.${ext}`;
+        // Name by the format actually produced (Safari writes PNG when asked for WebP)
+        const newName = withExt(img.name, extForMime(mimeOfDataUrl(resultUrl)), `_${filterType}`);
         
         zip.file(newName, base64Data, {base64: true});
         results.push({ name: newName, url: resultUrl });

@@ -2,45 +2,105 @@
 import Layout from "../layouts/Layout.astro";
 import PassportToolContainer from "../components/PassportToolContainer";
 import { getPassportUrl } from "../utils/i18n";
+import { generateFaqSchema } from "../utils/schemas";
 
 // Load all passport files to build the directory
 const allPassportFiles = import.meta.glob("../i18n/passport/*.json", {
   eager: true,
 });
+// "united-arab-emirates" -> "United Arab Emirates"
+const titleCase = (slug: string) =>
+  slug.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+const languageNames: Record<string, string> = { es: "Spanish", ar: "Arabic", "zh-Hant": "Chinese" };
 const countries = Object.entries(allPassportFiles)
   .map(([path, module]) => {
     const slug = path.split("/").pop()?.replace(".json", "") || "";
     const data = (module as any).default;
     return {
       slug,
-      name: data.country_code
-        ? `${data.country_code} - ${data.raw_dimensions?.width_mm}x${data.raw_dimensions?.height_mm}mm`
-        : slug, // Will refine this later
+      label: titleCase(slug),
       title: data.h1,
+      verified: !!data.requirements?.sources?.length,
+      language: languageNames[data.inLanguage] || "",
     };
   })
   .sort((a, b) => a.slug.localeCompare(b.slug));
+// Country pages whose rules are checked against, and linked to, official sources
+const verifiedCountries = countries.filter((c) => c.verified);
 
-const canonicalPath = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '');
-const canonicalUrl = new URL(
-  canonicalPath === '' ? '/' : canonicalPath,
-  Astro.site || "https://www.resize-it.com"
-);
+// Sizes below come only from country files with a `requirements` block and
+// official sources (checked November–December 2026). Update them together.
+const sizeRows = [
+  { slug: "united-states", country: "United States", size: "2 × 2 in (51 × 51 mm)", background: "Plain white or off-white", recent: "Last 6 months" },
+  { slug: "united-kingdom", country: "United Kingdom", size: "35 × 45 mm", background: "Plain cream or light grey (printed)", recent: "Last month" },
+  { slug: "canada", country: "Canada", size: "50 × 70 mm", background: "Plain white or light-coloured", recent: "Last 6 months" },
+  { slug: "australia", country: "Australia", size: "35–40 × 45–50 mm", background: "Plain white or light grey", recent: "Under 6 months" },
+  { slug: "netherlands", country: "Netherlands", size: "35 × 45 mm", background: "Light grey, light blue or white", recent: "Last 6 months" },
+  { slug: "pakistan", country: "Pakistan", size: "35 × 45 mm", background: "Plain white", recent: "Last 6 months" },
+  { slug: "spain", country: "Spain", size: "26 × 32 mm", background: "Plain white", recent: "Recent (no period stated)" },
+  { slug: "new-zealand", country: "New Zealand", size: "Digital photo: 3:4 JPG, 250 KB–5 MB", background: "Plain, light-coloured", recent: "Under 6 months" },
+];
+
+// Photos per sheet, from the same layout code the PDF uses (src/utils/paperLayout.ts:
+// 5 mm margins, 2 mm gaps, best orientation).
+const sheetRows = [
+  ["4 × 6 in", "6", "2", "2"],
+  ["5 × 7 in", "9", "6", "4"],
+  ["8 × 10 in", "25", "12", "9"],
+  ["A5", "12", "6", "4"],
+  ["A4", "30", "15", "12"],
+  ["US Letter", "28", "15", "10"],
+];
+
+// Shown on the page and used for FAQPage structured data, so both always match.
+const faqs = [
+  {
+    q: "Is this passport photo maker really free?",
+    a: "Yes. There is no sign-up, no watermark and no charge for the digital photo or the print sheet. You only pay for printing, if you print.",
+  },
+  {
+    q: "Are my photos uploaded?",
+    a: "No. Your photo is cropped and saved by your browser on your own device. It is not sent to our servers or to anyone else.",
+  },
+  {
+    q: "Will my photo be accepted?",
+    a: "We can't promise that. Only the passport office decides. This tool crops your photo to the right size, but it doesn't check lighting, expression, background or head size. Compare your photo with the official rules linked on your country's page before you apply.",
+  },
+  {
+    q: "Can it remove or change the background?",
+    a: "No. The tool doesn't edit the photo itself, so take it against a plain wall in the colour your country asks for. Some countries, such as Canada, don't allow any editing of the photo.",
+  },
+  {
+    q: "Is a 2 × 2 inch photo the same as 35 × 45 mm?",
+    a: "No. 2 × 2 inches is 51 × 51 mm and square, as used for US passports. 35 × 45 mm is narrower and taller. Choose the size your country asks for rather than resizing one into the other.",
+  },
+  {
+    q: "How many photos fit on a 4 × 6 inch sheet?",
+    a: "Six photos at 35 × 45 mm, or two at 2 × 2 inches or 50 × 70 mm. The paper size panel shows the count for your size before you download.",
+  },
+  {
+    q: "Can I take the photo with my phone?",
+    a: "Usually, but check your country's rules first. New Zealand rejects selfies, so someone else must take it. Canada needs a commercial photographer, and Australia needs a dye-sublimation print from a photo lab.",
+  },
+];
+const faqSchema = generateFaqSchema(faqs.map((f) => ({ question: f.q, answer: f.a })));
 ---
 
 <Layout
-  title="Passport Photo Maker - Professional ID & Visa Photos"
-  description="Create professional passport photos with precise cropping and generate printable PDF grids for 60+ countries. Perfect for visa applications and ID cards."
+  title="Passport Photo Maker Online, Free | Resize-It"
+  description="Make a passport photo online for free. Crop to the official size, download a digital JPG or a printable 4×6, A4 or Letter sheet. Nothing is uploaded."
+  structuredData={faqSchema}
 >
   {/* Hero Section */}
   <div class="bg-white text-center font-crimson mt-[80px] md:mt-10">
     <h1 class="text-[40px] md:text-[50px] leading-tight px-4">
-      Create Perfect
-      <span class="text-primary">Passport Photos</span>
+      Free Passport Photo Maker
+      <span class="text-primary">Online</span>
     </h1>
     <p class="text-gray-500 text-lg md:text-xl mt-4 max-w-3xl mx-auto px-4">
-      Select your country to get precise dimensions, crop correctly, and
-      generate a printable PDF grid instantly in your browser.
+      Crop your photo to the official size, then download a digital JPG or a
+      printable sheet. It all happens in your browser, so your photo is never
+      uploaded.
     </p>
   </div>
 
@@ -48,6 +108,33 @@ const canonicalUrl = new URL(
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 md:py-0">
     <PassportToolContainer client:load />
   </div>
+
+  {/* Countries with sourced rules */}
+  <section class="mt-16 px-5 max-w-5xl mx-auto" aria-labelledby="verified-heading">
+    <h2 id="verified-heading" class="font-crimson text-[30px] md:text-[40px] mb-3 text-center">
+      Countries checked against official sources
+    </h2>
+    <p class="text-gray-600 text-center max-w-3xl mx-auto mb-8">
+      These pages set the tool to the right size and list the photo rules,
+      with a link to the government page each rule comes from and the month
+      we last checked it.
+    </p>
+    <ul class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      {verifiedCountries.map((c) => (
+        <li>
+          <a
+            href={getPassportUrl(c.slug, "en")}
+            class="block h-full p-4 border-2 border-primary/30 bg-primary/5 rounded-xl hover:border-primary transition-colors"
+          >
+            <span class="font-crimson text-lg font-semibold text-gray-900">{c.label}</span>
+            <span class="block text-xs text-gray-600 mt-1">
+              Official sources{c.language && ` · in ${c.language}`}
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
 
   {/* Country Directory */}
   <div class="mt-16 px-5 max-w-7xl mx-auto mb-16">
@@ -61,8 +148,8 @@ const canonicalUrl = new URL(
             href={getPassportUrl(country.slug, "en")}
             class="p-4 border-2 border-gray-100 rounded-xl hover:border-primary/50 hover:bg-primary/5 transition-all group"
           >
-            <p class="font-crimson font-semibold text-gray-900 group-hover:text-primary capitalize truncate">
-              {country.slug.replace("-", " ")}
+            <p class="font-crimson font-semibold text-gray-900 group-hover:text-primary truncate">
+              {country.label}
             </p>
             <p class="text-xs text-gray-500 truncate mt-1">
               View specs & requirements
@@ -71,5 +158,150 @@ const canonicalUrl = new URL(
         ))
       }
     </div>
+  </div>
+
+  {/* Guide content */}
+  <div class="px-5 max-w-4xl mx-auto space-y-12 mb-16">
+    <section>
+      <h2 class="font-crimson text-[30px] md:text-[36px] mb-4">How to make a passport photo here</h2>
+      <ol class="list-decimal ps-6 space-y-3 text-gray-700 leading-relaxed">
+        <li>
+          <strong>Upload a photo.</strong> Choose, drop or paste a JPG, PNG or WebP image up to 10 MB.
+          Use a sharp, front-facing photo against a plain wall, with your shoulders in view.
+        </li>
+        <li>
+          <strong>Pick the size.</strong> Choose a preset (US, UK, Canada, Australia, India, China, Japan,
+          EU and Schengen) or open Custom Dimensions to enter any width and height in millimetres or inches.
+          The country pages above start with their own size already set.
+        </li>
+        <li>
+          <strong>Frame your face.</strong> Drag the frame to centre your face and use the zoom slider until
+          your head fills the amount of the frame your country asks for.
+        </li>
+        <li>
+          <strong>Download.</strong> Save a digital JPG for an online application, or a PDF sheet to print.
+          Where we have a country's official pixel size, the digital photo uses it. Otherwise it is
+          1,200 pixels tall at the photo's shape.
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2 class="font-crimson text-[30px] md:text-[36px] mb-4">Printing your photos on a sheet</h2>
+      <p class="text-gray-700 leading-relaxed mb-4">
+        The PDF sheet fills a page with copies of your photo at exactly the chosen size, rendered at
+        300 dpi, with a thin grey outline around each one to guide your scissors. Six paper sizes are
+        available, and the tool turns the page whichever way fits more photos.
+      </p>
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 mb-4">
+        <table class="w-full text-start text-sm">
+          <caption class="sr-only">Photos per sheet by paper size</caption>
+          <thead class="bg-gray-50">
+            <tr>
+              <th scope="col" class="text-start px-4 py-3 font-semibold text-gray-900">Paper</th>
+              <th scope="col" class="text-start px-4 py-3 font-semibold text-gray-900">35 × 45 mm</th>
+              <th scope="col" class="text-start px-4 py-3 font-semibold text-gray-900">2 × 2 in</th>
+              <th scope="col" class="text-start px-4 py-3 font-semibold text-gray-900">50 × 70 mm</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-200">
+            {sheetRows.map((row) => (
+              <tr>
+                {row.map((cell) => <td class="px-4 py-3 text-gray-700">{cell}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="text-gray-700 leading-relaxed mb-4">
+        Print at <strong>100% or "Actual size"</strong>, never "Fit to page", or every photo will come out
+        the wrong size. Measure one with a ruler before you cut. 4 × 6 inches is a standard photo print
+        size, so photo kiosks and online print services can usually print the sheet on photo paper.
+      </p>
+      <p class="text-gray-700 leading-relaxed">
+        Some countries don't accept home-made prints. Australia asks for a dye-sublimation print on glossy
+        paper, so take the sheet to a photo lab. Canada requires photos from a commercial photographer.
+        The rules on each <a href="#verified-heading" class="text-primary underline">country page</a> say
+        which applies.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="font-crimson text-[30px] md:text-[36px] mb-4">Passport photo sizes by country</h2>
+      <p class="text-gray-700 leading-relaxed mb-4">
+        35 × 45 mm is the most common size, but it isn't universal. The US uses a 2 × 2 inch square,
+        Canada a larger 50 × 70 mm, and Spain a smaller 26 × 32 mm. New Zealand asks for a digital
+        photo file instead of prints. A few examples, each taken from the official page linked on the country page:
+      </p>
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 mb-4">
+        <table class="w-full text-start text-sm">
+          <caption class="sr-only">Passport photo size, background and age by country</caption>
+          <thead class="bg-gray-50">
+            <tr>
+              <th scope="col" class="text-start px-4 py-3 font-semibold text-gray-900">Country</th>
+              <th scope="col" class="text-start px-4 py-3 font-semibold text-gray-900">Size</th>
+              <th scope="col" class="text-start px-4 py-3 font-semibold text-gray-900">Background</th>
+              <th scope="col" class="text-start px-4 py-3 font-semibold text-gray-900">Taken within</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-200">
+            {sizeRows.map((r) => (
+              <tr class="align-top">
+                <td class="px-4 py-3"><a href={getPassportUrl(r.slug, "en")} class="text-primary underline">{r.country}</a></td>
+                <td class="px-4 py-3 text-gray-700">{r.size}</td>
+                <td class="px-4 py-3 text-gray-700">{r.background}</td>
+                <td class="px-4 py-3 text-gray-700">{r.recent}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="text-sm text-gray-500">
+        Checked against official government sources in November and December 2026. Rules change, so
+        confirm on the official page before you apply.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="font-crimson text-[30px] md:text-[36px] mb-4">Common reasons photos are rejected</h2>
+      <p class="text-gray-700 leading-relaxed mb-4">
+        Every country sets its own rules, but the same problems come up again and again in the official
+        guidance:
+      </p>
+      <ul class="space-y-3 mb-4 text-gray-700">
+        <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span><strong>The photo is too old.</strong> Most countries in the table want it taken in the last 6 months; the UK wants the last month.</span></li>
+        <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span><strong>Wrong size or head size.</strong> Often caused by printing with "Fit to page", or by a head that is too small or large in the frame.</span></li>
+        <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span><strong>Shadows or a busy background.</strong> Stand a little away from a plain wall and light your face evenly.</span></li>
+        <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span><strong>Glasses.</strong> The US asks you to remove them; the UK allows them only if you have to wear them, with no glare.</span></li>
+        <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span><strong>Expression or pose.</strong> Most countries want a neutral face, mouth closed, eyes open, looking straight at the camera.</span></li>
+        <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span><strong>Filters or retouching.</strong> The US, Canada and New Zealand all forbid edits that change how you look.</span></li>
+        <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span><strong>A cropped photo where the original is required.</strong> For online renewal the US asks for the original, uncropped photo, and the UK online service crops your photo itself. In those cases, upload your original, not one cropped here.</span></li>
+      </ul>
+      <p class="text-gray-700 leading-relaxed">
+        This tool helps with size and framing only. It doesn't detect faces, remove backgrounds or check
+        your photo against these rules. For tips on clothes and make-up, see our guides on
+        <a href="/passport/guides/what-to-wear" class="text-primary underline">what to wear</a> and
+        <a href="/passport/guides/makeup-rules" class="text-primary underline">make-up rules</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="font-crimson text-[30px] md:text-[36px] mb-6">Passport photo FAQs</h2>
+      <div class="space-y-4">
+        {faqs.map((item) => (
+          <details class="group border-2 border-gray-200 rounded-2xl overflow-hidden hover:border-primary/50 transition-colors">
+            <summary class="flex items-center justify-between p-6 cursor-pointer font-crimson text-lg font-semibold text-gray-900 hover:text-primary transition-colors">
+              {item.q}
+              <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </summary>
+            <div class="px-6 pb-6 text-gray-600 text-sm leading-relaxed border-t border-gray-100 pt-4">
+              {item.a}
+            </div>
+          </details>
+        ))}
+      </div>
+    </section>
   </div>
 </Layout>

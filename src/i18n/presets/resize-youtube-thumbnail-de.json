@@ -1,12 +1,12 @@
 {
-  "meta_title": "Kostenloser YouTube Image Resizer | Größe online auf 1280 x 720 Pixel ändern",
-  "meta_description": "Passen Sie die Größe Ihrer Bilder sofort an die YouTube-Standardgrößen an. Ändern Sie die Größe online auf genau 1280 x 720 Pixel (16:9). 100 % privat und sicher.",
+  "meta_title": "Kostenloser YouTube Image Resizer | Größe online auf 3840 x 2160 Pixel ändern",
+  "meta_description": "Passen Sie die Größe Ihrer Bilder sofort an die YouTube-Standardgrößen an. Ändern Sie die Größe online auf genau 3840 x 2160 Pixel (16:9). 100 % privat und sicher.",
   "h1": "Kostenloser YouTube Image Resizer",
-  "subtitle": "Skalieren Sie Ihre Fotos perfekt für YouTube. Passen Sie die Größe sofort und ohne Qualitätsverlust auf exakt 1280 x 720 Pixel (16:9) an.",
+  "subtitle": "Skalieren Sie Ihre Fotos perfekt für YouTube. Passen Sie die Größe sofort und ohne Qualitätsverlust auf exakt 3840 x 2160 Pixel (16:9) an.",
   "tool_workspace": {
     "h2": "Interaktives YouTube-Größenänderungsstudio",
     "description": "Laden Sie Ihre Datei hoch, um die Größe an die offiziellen YouTube-Spezifikationen anzupassen. Lokal in Ihrem Browser verarbeitet.",
-    "spec_badge": "1280 x 720 Pixel",
+    "spec_badge": "3840 x 2160 Pixel",
     "spec_ratio": "Verhältnis: 16:9"
   },
   "how_to": {
@@ -14,7 +14,7 @@
     "step1_title": "1. Laden Sie Ihr Bild hoch",
     "step1_text": "Wählen Sie Ihr JPG, PNG oder WebP. Die Datei wird sofort in den Speicher des Clients geladen.",
     "step2_title": "2. Wählen Sie Voreingestellte Größe",
-    "step2_text": "Die Felder Breite und Höhe werden automatisch auf 1280 x 720 Pixel eingestellt.",
+    "step2_text": "Die Felder Breite und Höhe werden automatisch auf 3840 x 2160 Pixel eingestellt.",
     "step3_title": "3. Fit- oder Stretch-Option",
     "step3_text": "Wählen Sie, ob Sie das Bild passend strecken, den Hintergrund auffüllen oder die Kanten beschneiden möchten.",
     "step4_title": "4. Laden Sie das verkleinerte Bild herunter",

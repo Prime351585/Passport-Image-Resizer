@@ -1,0 +1,133 @@
+{
+  "meta_title": "Resize Image for Facebook Link Preview (1200x630)",
+  "meta_description": "Resize an image to 1200 × 630 px, the link-share size Meta recommends for Open Graph images. No stretching, batch ZIP. Processed in your browser, no upload.",
+  "h1": "Resize Image for a Facebook Link Preview",
+  "subtitle": "Make a 1200 × 630 px link-share (Open Graph) image, the size Meta recommends for sharp previews. Your images are processed in your browser and never uploaded.",
+  "tool_workspace": {
+    "h2": "Resize to 1200 × 630 px",
+    "description": "Add one or more images. Each is cropped from the centre to the link-preview shape and scaled to 1200 × 630 px.",
+    "spec_badge": "1200 x 630 px",
+    "spec_ratio": "Ratio: 1.91:1",
+    "features_list": [
+      "Starts at 1200 × 630 px with no stretching",
+      "Several images at once, downloaded as a ZIP",
+      "JPG, PNG and WebP up to 20 MB each",
+      "No upload, no sign-up, no watermark"
+    ]
+  },
+  "how_to": {
+    "title": "How to make a Facebook link preview image",
+    "step1_title": "1. Add your images",
+    "step1_text": "Select or drag in JPG, PNG or WebP files. They open in your browser; nothing is uploaded.",
+    "step2_title": "2. Check the size",
+    "step2_text": "Width and height are already 1200 × 630 and the method is Fill, so the picture is never stretched.",
+    "step3_title": "3. Crop or pad",
+    "step3_text": "Keep Fill to trim the top and bottom from the centre, or pick Fit to keep the whole picture with white bars.",
+    "step4_title": "4. Download and publish",
+    "step4_text": "Download the image, upload it to your website, and set it as the page's og:image (most CMS and SEO plugins have a field for this)."
+  },
+  "requirements": {
+    "h2": "Facebook link-share image requirements",
+    "intro": "What Meta's developer documentation says about images in link shares, next to what this page produces.",
+    "rows": [
+      { "label": "Recommended size", "value": "At least 1200 × 630 px, for the best display on high-resolution devices" },
+      { "label": "For a large link preview", "value": "At least 600 × 315 px" },
+      { "label": "Smaller than 600 × 315 px", "value": "Still shown, but much smaller" },
+      { "label": "Minimum size", "value": "200 × 200 px" },
+      { "label": "Aspect ratio", "value": "As close to 1.91:1 as possible, to show the full image in Feed without cropping" },
+      { "label": "Maximum file size", "value": "8 MB" },
+      { "label": "File formats", "value": "Not stated on this page" },
+      { "label": "This page makes", "value": "1200 × 630 px (about 1.9:1)" }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "1200 × 630 is Meta's recommended minimum and is very close to 1.91:1, so Facebook should show the whole image without cropping it.",
+      "This tool only makes the image file. Facebook finds it through the og:image tag in your page's HTML, which you set on your website or in your CMS.",
+      "Meta caches images by URL. If you replace a link image, give the new file a new URL or refresh it with Meta's Sharing Debugger, or Facebook may keep showing the old one."
+    ],
+    "sources_label": "Source:",
+    "sources": [
+      {
+        "label": "Meta for Developers: Images in Link Shares",
+        "url": "https://developers.facebook.com/docs/sharing/webmasters/images"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "What a link preview image is",
+      "paragraphs": [
+        "When someone shares a link to your website on Facebook, the post shows a preview card with an image, a title and a description. Facebook's crawler reads these from Open Graph tags in the page's HTML; the image comes from the og:image tag. If you do not set one, Facebook picks an image itself, or shows none.",
+        "This page makes the image at the right size. Publishing it is a separate step: upload the file to your site and point og:image at it."
+      ]
+    },
+    {
+      "h2": "Why 1200 × 630",
+      "paragraphs": [
+        "Meta's developer documentation recommends images of at least 1200 × 630 px for the best display on high-resolution devices, and asks you to stay as close as possible to a 1.91:1 ratio so the full image shows without cropping. 1200 × 630 meets both. Images down to 600 × 315 px still get the larger preview; below that, the image is shown much smaller."
+      ]
+    },
+    {
+      "h2": "Fill or Fit",
+      "paragraphs": [
+        "Most photos are taller than 1.91:1. With Fill, the resizer scales the image to cover 1200 × 630 and trims the overflow equally from the top and bottom. With Fit, the whole image is placed on a white 1200 × 630 background. Fit suits logos and square graphics; Fill suits photos.",
+        "If the subject is not in the middle, use the Facebook link image cropper to pick the area yourself."
+      ]
+    },
+    {
+      "h2": "File size and format",
+      "paragraphs": [
+        "Meta allows image files up to 8 MB. A 1200 × 630 JPG is normally far smaller; the resizer saves JPG and WebP at 92% quality and keeps PNG as PNG. Meta's page does not list formats, so JPG or PNG is the safest choice for a link image. If you want a lighter file for page speed, the image compressor can reduce it further."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Facebook link image resizer: common questions",
+    "items": [
+      {
+        "q": "What size should a Facebook link preview image be?",
+        "a": "Meta recommends at least 1200 × 630 px, as close to a 1.91:1 ratio as possible. This page makes 1200 × 630 px."
+      },
+      {
+        "q": "What is the minimum size?",
+        "a": "Meta's minimum is 200 × 200 px. For the larger link preview, use at least 600 × 315 px; smaller images are shown much smaller."
+      },
+      {
+        "q": "Is this the same as a Facebook cover photo?",
+        "a": "No. A Page cover photo uses a different size (Meta gives 851 × 315 px for the fastest-loading cover). 1200 × 630 is for images shown when a link is shared."
+      },
+      {
+        "q": "Does this tool add the og:image tag to my site?",
+        "a": "No. It only creates the image file. You upload it to your website and set it as og:image in your page HTML or your CMS."
+      },
+      {
+        "q": "I changed the image but Facebook still shows the old one. Why?",
+        "a": "Meta caches link images by URL. Upload the new image under a new file name, or refresh the link in Meta's Sharing Debugger."
+      },
+      {
+        "q": "Is there a file size limit?",
+        "a": "Meta says the image file must not exceed 8 MB."
+      },
+      {
+        "q": "Can I make images for several pages at once?",
+        "a": "Yes. Add several images; they are all resized to 1200 × 630 and downloaded as one ZIP file."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      { "label": "Crop: Facebook link image", "href": "/crop/facebook-link", "text": "Choose the 1200 × 630 area yourself" },
+      { "label": "Resize: Facebook cover", "href": "/resize/facebook-cover", "text": "851 × 315 px Page cover" },
+      { "label": "Resize: YouTube thumbnail", "href": "/resize/youtube-thumbnail", "text": "1280 × 720 px, 16:9" },
+      { "label": "Resize: Instagram post", "href": "/resize/instagram-post", "text": "1080 × 1080 px square" },
+      { "label": "Image compressor", "href": "/compress", "text": "Make the file smaller in KB" },
+      { "label": "Image resizer", "href": "/resize", "text": "Any size in px, %, cm, mm or inches" }
+    ]
+  }
+}

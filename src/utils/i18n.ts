@@ -113,11 +113,13 @@ export const TOOL_SLUGS: Record<ToolId, Partial<Record<SupportedLanguage, string
 
 // ─── Preset Identifiers & Slugs ─────────────────────────────────────────────────
 export const RESIZE_PRESETS = [
-  'youtube-thumbnail', 'instagram-post', 'facebook-cover', 'pinterest-pin', '3000x3000', 'square'
+  'youtube-thumbnail', 'instagram-post', 'facebook-cover', 'pinterest-pin', '3000x3000', 'square',
+  'instagram-portrait', 'instagram-story', 'facebook-link'
 ] as const;
 
 export const CROP_PRESETS = [
-  'youtube-thumbnail', 'instagram-post', 'facebook-cover', 'pinterest-pin'
+  'youtube-thumbnail', 'instagram-post', 'facebook-cover', 'pinterest-pin',
+  'instagram-portrait', 'instagram-story', 'facebook-link'
 ] as const;
 
 export type PresetId = typeof RESIZE_PRESETS[number];
@@ -127,12 +129,15 @@ export type PresetId = typeof RESIZE_PRESETS[number];
  * Must match the spec_badge text in src/i18n/presets/*.json.
  */
 export const PRESET_DIMENSIONS: Record<PresetId, { width: number; height: number } | { square: true }> = {
-  'youtube-thumbnail': { width: 1280, height: 720 },
+  'youtube-thumbnail': { width: 3840, height: 2160 },
   'instagram-post': { width: 1080, height: 1080 },
-  'facebook-cover': { width: 1200, height: 630 },
+  'facebook-cover': { width: 851, height: 315 },
   'pinterest-pin': { width: 1000, height: 1500 },
   '3000x3000': { width: 3000, height: 3000 },
   'square': { square: true },
+  'instagram-portrait': { width: 1080, height: 1350 },
+  'instagram-story': { width: 1080, height: 1920 },
+  'facebook-link': { width: 1200, height: 630 },
 };
 
 /** Crop aspect ratio ("w:h") for a preset, derived from PRESET_DIMENSIONS. */
@@ -168,6 +173,9 @@ export const PRESET_SLUGS: Record<PresetId, Partial<Record<SupportedLanguage, st
   'square': {
     en: 'square',
   },
+  'instagram-portrait': { en: 'instagram-portrait' },
+  'instagram-story': { en: 'instagram-story' },
+  'facebook-link': { en: 'facebook-link' },
 };
 
 // ─── Slug Resolution Helpers ────────────────────────────────────────────────────

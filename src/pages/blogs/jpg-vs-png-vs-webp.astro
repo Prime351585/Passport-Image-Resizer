@@ -1,0 +1,134 @@
+---
+import GuideLayout from './_GuideLayout.astro';
+---
+
+<GuideLayout
+  slug="jpg-vs-png-vs-webp"
+  metaTitle="JPG vs PNG vs WebP: Which Image Format Should You Use?"
+  description="JPG, PNG and WebP compared in plain terms: compression, transparency, quality, compatibility and file size, with a quick decision table and free in-browser converters for each direction."
+  headline="JPG vs PNG vs WebP: Which Image Format Should You Use?"
+  h1="JPG vs PNG vs WebP: Which Image Format Should You Use?"
+  breadcrumb="JPG vs PNG vs WebP"
+  category="Guides"
+  datePublished="2026-12-07"
+  dateModified="2026-12-07"
+  readTime="8 min read"
+  related={[
+    { href: '/blogs/optimize-images-for-web', title: 'Optimize Images for the Web', text: 'Resize, compress, lazy-load.' },
+    { href: '/blogs/round-corners-image-guide', title: 'Round Image Corners', text: 'Why transparent corners need PNG.' },
+    { href: '/blogs/screenshot-to-pdf-guide', title: 'Screenshot to PDF', text: 'Turn screenshots into PDFs.' },
+  ]}
+>
+  <div class="box">
+    <p><strong>Quick answer:</strong> use <strong>JPG</strong> for photos you need to send, upload or print anywhere. Use <strong>PNG</strong> for screenshots, logos, text and anything with a transparent background. Use <strong>WebP</strong> on your own website, where it is usually smaller than both at similar quality. When an upload form or app refuses WebP, convert it to JPG or PNG.</p>
+    <p><a class="btn" href="/webp-to-jpeg">WebP to JPG</a> <a class="btn alt" href="/jpeg-to-webp">JPG to WebP</a> <a class="btn alt" href="/png-to-webp">PNG to WebP</a></p>
+  </div>
+
+  <h2>The three formats side by side</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th></th><th>JPG (JPEG)</th><th>PNG</th><th>WebP</th></tr></thead>
+      <tbody>
+        <tr><td>Compression</td><td>Lossy</td><td>Lossless</td><td>Lossy or lossless</td></tr>
+        <tr><td>Transparency</td><td>No</td><td>Yes (full alpha)</td><td>Yes</td></tr>
+        <tr><td>Animation</td><td>No</td><td>Only as APNG</td><td>Yes</td></tr>
+        <tr><td>Best for</td><td>Photos</td><td>Screenshots, logos, line art, transparency</td><td>Website images of all kinds</td></tr>
+        <tr><td>Typical size for a photo</td><td>Small</td><td>Large</td><td>Usually smallest</td></tr>
+        <tr><td>Compatibility</td><td>Everywhere</td><td>Everywhere</td><td>All current browsers; some forms, apps and older software refuse it</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Format facts from MDN's image file type guide, checked December 2026.</p>
+
+  <h2>How each format compresses</h2>
+  <h3>JPG: lossy, built for photographs</h3>
+  <p>JPG throws away detail that the eye is less likely to notice, especially fine colour variation. On photos this works well: a moderate quality setting looks almost identical to the original at a fraction of the size. On sharp-edged content such as text, diagrams and screenshots, the same process leaves visible smudges and coloured fringes around edges. MDN describes JPG as a good choice for still photos and suggests PNG when more exact reproduction is needed.</p>
+  <p>Every time a JPG is edited and saved again, it loses a little more. Keep an original and export copies from it.</p>
+  <h3>PNG: lossless, exact pixels</h3>
+  <p>PNG keeps every pixel exactly. That makes it ideal for screenshots, logos, charts and images with text, where JPG artefacts are obvious, and it supports full transparency. The trade-off is size: a camera photo saved as PNG is usually much larger than the same photo as a JPG, because it stores all the fine noise and texture that JPG discards.</p>
+  <h3>WebP: both modes, smaller files</h3>
+  <p>WebP can work like JPG (lossy) or like PNG (lossless), supports transparency and animation, and generally produces smaller files. MDN, summarising Google's figures, says lossy WebP files are on average 25–35% smaller than JPGs of similar visual quality, and lossless WebP files typically about 26% smaller than PNGs. Your results will vary with the image.</p>
+  <p>The catch is compatibility outside web browsers. Some upload forms only accept JPG or PNG, some older desktop programs cannot open WebP, and some platforms list only JPG, PNG and GIF; X's help centre, for example, lists GIF, JPEG and PNG for photos in posts.</p>
+
+  <h2>Which format to use: a decision table</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Situation</th><th>Use</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Photo for an upload form, email or print lab</td><td>JPG</td><td>Accepted everywhere, small</td></tr>
+        <tr><td>Photo on your own website</td><td>WebP (JPG fallback if needed)</td><td>Smaller file, faster page</td></tr>
+        <tr><td>Screenshot with text</td><td>PNG (or lossless WebP on the web)</td><td>Sharp text, no smudging</td></tr>
+        <tr><td>Logo or icon with transparent background</td><td>PNG, or SVG if you have a vector original</td><td>Keeps transparency and crisp edges</td></tr>
+        <tr><td>Image with rounded or cut-out corners</td><td>PNG or WebP</td><td>JPG fills transparent areas with a solid colour</td></tr>
+        <tr><td>Passport or ID photo for an online application</td><td>Whatever the form asks for, usually JPG</td><td>Forms often check the file type and size</td></tr>
+        <tr><td>Simple animation</td><td>WebP, or GIF for maximum compatibility</td><td>JPG and standard PNG do not animate</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Transparency: the most common mistake</h2>
+  <p>JPG has no transparency. If you convert a logo or a cut-out image with a transparent background to JPG, the transparent area has to become a colour. Our converters fill it with white, so it does not turn black, but the transparency is gone for good in that copy. Convert to PNG or WebP instead if you need to keep it.</p>
+  <p>Going the other way does not help either: converting a JPG to PNG does not create transparency or restore detail. It only makes the file bigger.</p>
+
+  <h2>Does converting improve quality?</h2>
+  <p>No conversion can add detail that is not in the file. In particular:</p>
+  <ul>
+    <li><strong>JPG to PNG</strong> keeps the JPG's existing artefacts exactly and increases the file size. Useful only when a form demands PNG or you need to edit and re-save many times without further loss.</li>
+    <li><strong>PNG to JPG</strong> usually shrinks a photo a lot, but softens text and loses transparency.</li>
+    <li><strong>JPG to WebP</strong> often gives a smaller file at similar quality, but it is a second lossy step, so a tiny bit more detail is lost.</li>
+    <li><strong>WebP to JPG</strong> is mainly about compatibility: getting an image that a form, app or older program will accept.</li>
+  </ul>
+
+  <h2>How to convert (free, in your browser)</h2>
+  <p>All our converters run on your device; images are not uploaded. Each accepts JPG, PNG and WebP files, handles several images at once and downloads a ZIP when you convert more than one.</p>
+  <ul>
+    <li><a href="/webp-to-jpeg">WebP to JPG</a>: for forms and apps that refuse WebP. Also turns PNGs into JPGs.</li>
+    <li><a href="/webp-to-png">WebP to PNG</a>: keeps transparency.</li>
+    <li><a href="/jpeg-to-webp">JPG to WebP</a> and <a href="/png-to-webp">PNG to WebP</a>: smaller files for websites. Our WebP output is lossy (quality 90%), and transparency is kept.</li>
+    <li><a href="/jpeg-to-png">JPG to PNG</a>: when a form requires PNG.</li>
+  </ul>
+  <p>Need a specific file size instead of a specific format? The <a href="/compress">image compressor</a> can aim for a target such as <a href="/compress/50kb">50 KB</a> or <a href="/compress/100kb">100 KB</a>. In automatic mode it turns PNGs without transparency into JPG, and PNGs with transparency into WebP, because browsers cannot quality-compress PNG.</p>
+
+  <h2>What about AVIF, HEIC and GIF?</h2>
+  <ul>
+    <li><strong>AVIF</strong> compresses even further than WebP in many cases and supports transparency. Support outside browsers is patchier, and MDN recommends providing a fallback. Our tools do not create AVIF.</li>
+    <li><strong>HEIC</strong> is the default photo format on recent iPhones. Many websites and Windows programs cannot open it. Our tools do not accept HEIC; Apple's support page explains that on iPhone you can go to Settings &gt; Camera &gt; Formats and choose <strong>Most Compatible</strong>, so new photos are saved as JPEG.</li>
+    <li><strong>GIF</strong> is limited to 256 colours, so it suits only small, simple animations. WebP and video formats do the same job with smaller files.</li>
+  </ul>
+
+  <div class="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>Is WebP better than JPG?</h3>
+    <p>For websites, usually: smaller files at similar quality. For sending, uploading and printing, JPG is safer because everything accepts it.</p>
+    <h3>Why is my PNG so large?</h3>
+    <p>PNG is lossless, so photos saved as PNG keep every bit of texture and noise. Save photos as JPG or WebP instead.</p>
+    <h3>Should I use PNG or JPG for a logo?</h3>
+    <p>PNG (or SVG). It keeps edges sharp and supports a transparent background.</p>
+    <h3>Why can't I upload my WebP image?</h3>
+    <p>The site only accepts certain formats. Convert it with <a href="/webp-to-jpeg">WebP to JPG</a>.</p>
+    <h3>Does converting reduce quality?</h3>
+    <p>Converting to JPG or lossy WebP re-compresses the image, which loses a little detail. Converting to PNG does not lose anything further, but does not restore anything either.</p>
+    <h3>Are my images uploaded?</h3>
+    <p>No. Conversion happens in your browser.</p>
+  </div>
+
+  <div class="sources">
+    <h2>Sources (checked December 2026)</h2>
+    <ul>
+      <li><a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types" rel="noopener" target="_blank">MDN: Image file type and format guide</a></li>
+      <li><a href="https://developers.google.com/search/docs/appearance/google-images" rel="noopener" target="_blank">Google Search Central: Image SEO best practices</a> (supported formats)</li>
+      <li><a href="https://help.x.com/en/using-x/posting-gifs-and-pictures" rel="noopener" target="_blank">X Help Center: How to post photos or GIFs</a> (accepted formats)</li>
+      <li><a href="https://support.apple.com/en-us/116944" rel="noopener" target="_blank">Apple Support: Using HEIF or HEVC media on Apple devices</a></li>
+    </ul>
+  </div>
+
+  <div class="cta">
+    <h2>Convert your images</h2>
+    <p>Free, batch-ready, and private.</p>
+    <a class="btn" href="/webp-to-jpeg">WebP to JPG</a>
+    <a class="btn alt" href="/jpeg-to-webp">JPG to WebP</a>
+    <a class="btn alt" href="/png-to-webp">PNG to WebP</a>
+    <a class="btn alt" href="/webp-to-png">WebP to PNG</a>
+    <a class="btn alt" href="/jpeg-to-png">JPG to PNG</a>
+  </div>
+</GuideLayout>

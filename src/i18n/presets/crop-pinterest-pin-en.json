@@ -1,30 +1,167 @@
 {
-  "meta_title": "Free Pinterest Image Cropper | Crop to 2:3 Online",
-  "meta_description": "Crop images online instantly to fit the official Pinterest aspect ratio (2:3). 100% private, browser-based cropping with zero quality loss.",
-  "h1": "Free Pinterest Image Cropper",
-  "subtitle": "Crop photos perfectly for Pinterest. Crop to exact 1000x1500 pixels (2:3) instantly without server uploads.",
+  "meta_title": "Crop Image for Pinterest Pin (2:3, 1000x1500)",
+  "meta_description": "Crop any image to a 2:3 Pinterest Pin and save it at 1000 × 1500 px, the size Pinterest recommends. Drag to frame it. Runs in your browser, nothing uploaded.",
+  "h1": "Crop Image for a Pinterest Pin",
+  "subtitle": "Drag a 2:3 frame over your picture and save it at 1000 × 1500 px. Your image is processed in your browser and never uploaded.",
   "tool_workspace": {
-    "h2": "Interactive Pinterest Cropping Studio",
-    "description": "Upload your file to align with the official Pinterest crop box (2:3). Processed locally in your browser.",
+    "h2": "Crop to 1000 × 1500 px",
+    "description": "Add an image, move or resize the 2:3 frame, and the selected area is saved at 1000 × 1500 px.",
     "spec_badge": "1000 x 1500 px",
-    "spec_ratio": "Ratio: 2:3"
+    "spec_ratio": "Ratio: 2:3",
+    "features_list": [
+      "Frame locked to 2:3",
+      "Saved at exactly 1000 × 1500 px",
+      "JPG, PNG and WebP up to 20 MB",
+      "No upload, no sign-up, no watermark"
+    ]
   },
   "how_to": {
-    "title": "How to Crop for Pinterest Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select your photo. The image loads instantly in your browser memory for total privacy.",
-    "step2_title": "2. Choose Pinterest Preset",
-    "step2_text": "The cropping frame locks automatically to the official 2:3 aspect ratio.",
-    "step3_title": "3. Adjust and Center",
-    "step3_text": "Drag the handles and frame your face or subject perfectly within the crop box.",
-    "step4_title": "4. Save and Download",
-    "step4_text": "Click 'Crop' to process the photo locally and download your optimized Pinterest file."
+    "title": "How to crop an image for Pinterest",
+    "step1_title": "1. Add your image",
+    "step1_text": "Select or drag in a JPG, PNG or WebP. It opens in your browser; nothing is uploaded.",
+    "step2_title": "2. Use the Pin frame",
+    "step2_text": "The 1000×1500 ratio button is already selected, so the frame keeps the 2:3 shape.",
+    "step3_title": "3. Frame your subject",
+    "step3_text": "Drag the frame and its handles to choose the tall strip of the picture you want.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the crop at 1000 × 1500 px. It keeps your original file format."
   },
+  "requirements": {
+    "h2": "Pinterest image Pin requirements",
+    "intro": "What Pinterest's help pages say about image Pins, next to what this page produces.",
+    "rows": [
+      {
+        "label": "Recommended size",
+        "value": "2:3 aspect ratio, or 1000 × 1500 px"
+      },
+      {
+        "label": "Taller than 2:3",
+        "value": "May get cut off in people's feeds"
+      },
+      {
+        "label": "File types",
+        "value": "BMP, JPEG, PNG, TIFF or WebP for Pins; PNG or JPEG for standard image ads"
+      },
+      {
+        "label": "Maximum file size",
+        "value": "20 MB on the web (standard image ads: 20 MB on desktop, 32 MB in the app)"
+      },
+      {
+        "label": "Colour",
+        "value": "Images are converted to 8-bit RGB JPEG; Pinterest suggests uploading sRGB PNG to avoid a loss in quality"
+      },
+      {
+        "label": "This page makes",
+        "value": "1000 × 1500 px, 2:3"
+      }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "The 2:3 and 1000 × 1500 px recommendation is in Pinterest's ad specs for standard image Pins, which Pinterest says can also be used for organic (unpaid) Pins. The general Pin specs page lists file types and size limits but no pixel size.",
+      "Pinterest adds a faint colour layer to image Pins with a white or black background in the home feed, so a pure white Pin can look slightly grey. That is Pinterest, not your file."
+    ],
+    "sources_label": "Sources:",
+    "sources": [
+      {
+        "label": "Pinterest Business help: Review ad specs",
+        "url": "https://help.pinterest.com/en/business/article/pinterest-product-specs"
+      },
+      {
+        "label": "Pinterest help: Review Pin specs",
+        "url": "https://help.pinterest.com/en/article/review-pin-specs"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Why crop a Pin by hand",
+      "paragraphs": [
+        "A 2:3 Pin is tall, and most photos are wide, so a centre crop often cuts the subject in half. With the cropper you slide the tall frame to the product, person or detail that should be the Pin.",
+        "For a batch of images with centred subjects, the Pinterest Pin resizer is quicker: it crops from the centre and handles several files at once. The cropper works on one image at a time."
+      ]
+    },
+    {
+      "h2": "Output size and format",
+      "paragraphs": [
+        "While the 1000×1500 ratio is selected, the crop is saved at exactly 1000 × 1500 px. JPG and WebP are saved at 95% quality and PNG stays PNG, which matches Pinterest's suggestion to upload sRGB PNG files. A small framed area is enlarged to 1000 px wide and can look soft."
+      ]
+    },
+    {
+      "h2": "Tips for tall Pins",
+      "list": [
+        "Keep to 2:3. Pinterest says taller Pins might get cut off in feeds.",
+        "Leave space at the top or bottom if you will add a title in a design app.",
+        "Avoid pure white or black backgrounds if you want the exact colour shown; Pinterest adds a faint layer to those in the home feed."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "Pinterest Photo Cropper FAQs",
-    "q1": "What is the official size for Pinterest posts?",
-    "a1": "The standard recommended dimensions are 1000x1500 pixels, which matches the 2:3 aspect ratio.",
-    "q2": "Are my photos uploaded?",
-    "a2": "No. The tool processes your image client-side on your device's browser, keeping your data secure."
+    "h2": "Pinterest cropper: common questions",
+    "items": [
+      {
+        "q": "What size does this cropper make?",
+        "a": "1000 × 1500 px, the 2:3 size Pinterest recommends for standard image Pins."
+      },
+      {
+        "q": "Why is the ratio button labelled 1000×1500?",
+        "a": "It is the 2:3 Pin shape. It is shown as a separate button because it is not one of the cropper's standard ratios."
+      },
+      {
+        "q": "Will Pinterest cut off my Pin?",
+        "a": "Pinterest says Pins taller than 2:3 might get cut off in feeds. A crop from this page is exactly 2:3."
+      },
+      {
+        "q": "Which formats can I upload to Pinterest?",
+        "a": "Pinterest's Pin specs list BMP, JPEG, PNG, TIFF and WebP, up to 20 MB on the web."
+      },
+      {
+        "q": "Why is my crop blurry?",
+        "a": "If you frame a small area, it is enlarged to 1000 × 1500. Frame more of the picture or use a larger original."
+      },
+      {
+        "q": "Can I crop several images at once?",
+        "a": "Not with the cropper. Use the Pinterest Pin resizer for a batch with a centre crop."
+      },
+      {
+        "q": "Are my images uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Resize: Pinterest Pin",
+        "href": "/resize/pinterest-pin",
+        "text": "Batch, centre-cropped to 1000 × 1500"
+      },
+      {
+        "label": "Crop: Instagram post",
+        "href": "/crop/instagram-post",
+        "text": "Square 1080 × 1080 px"
+      },
+      {
+        "label": "Crop: Facebook cover",
+        "href": "/crop/facebook-cover",
+        "text": "851 × 315 px"
+      },
+      {
+        "label": "Crop: YouTube thumbnail",
+        "href": "/crop/youtube-thumbnail",
+        "text": "1280 × 720 px, 16:9"
+      },
+      {
+        "label": "Image cropper",
+        "href": "/crop",
+        "text": "Pick exactly what stays in the frame"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Make the file smaller in KB"
+      }
+    ]
   }
 }

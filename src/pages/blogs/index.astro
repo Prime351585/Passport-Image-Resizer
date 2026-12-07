@@ -5,132 +5,161 @@ import Layout from '../../layouts/Layout.astro';
 // Blog posts data - Add new blog posts here
 const blogPosts = [
   {
-    title: "WhatsApp Profile Picture Size Guide & Dimensions (2026)",
+    title: "How to Compress a PDF on iPhone (No App, No Upload)",
+    slug: "compress-pdf-on-iphone",
+    excerpt: "Three ways to shrink a PDF on iPhone: our in-browser compressor in Safari, the Preview app's export options (iOS 26+), and the Shortcuts action Optimize File Size of PDF.",
+    date: "2026-12-07",
+    category: "Tutorials",
+    readTime: "8 min read",
+    image: "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?w=800&h=400&fit=crop"
+  },
+  {
+    title: "JPG vs PNG vs WebP: Which Image Format Should You Use?",
+    slug: "jpg-vs-png-vs-webp",
+    excerpt: "Compression, transparency, quality and compatibility compared in plain terms, with a decision table and free in-browser converters.",
+    date: "2026-12-07",
+    category: "Guides",
+    readTime: "8 min read",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=400&fit=crop"
+  },
+  {
+    title: "What Resolution Do I Need to Print a Photo?",
+    slug: "print-resolution-dpi-guide",
+    excerpt: "Pixels = inches × PPI. How many pixels each print size needs at 300, 200 and 150 PPI, with worked examples, and why changing the DPI number doesn't help.",
+    date: "2026-12-07",
+    category: "Guides",
+    readTime: "8 min read",
+    image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&h=400&fit=crop"
+  },
+  {
+    title: "3000x3000 Image Guide: Album Cover Requirements by Platform",
+    slug: "3000x3000-image-guide",
+    excerpt: "Which platforms actually ask for 3000x3000 artwork: Spotify, Apple Music, DistroKid and CD Baby compared from their own help pages, and how to make one.",
+    date: "2025-12-03",
+    category: "Tutorials",
+    readTime: "8 min read",
+    image: "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=800&h=400&fit=crop"
+  },
+  {
+    title: "X (Twitter) Image Sizes 2026: Header, Profile Photo and Posts",
+    slug: "twitter-image-size-guide",
+    excerpt: "Header 1500 × 500, profile photo 400 × 400 (2 MB), post images up to 5 MB, checked against the X Help Center.",
+    date: "2025-12-07",
+    category: "Social Media",
+    readTime: "7 min read",
+    image: "https://images.unsplash.com/photo-1611605698335-8b1569810432?w=800&h=400&fit=crop"
+  },
+  {
+    title: "Passport Photo Requirements: US, UK, Canada and More (2026)",
+    slug: "passport-photo-requirements-guide",
+    excerpt: "Sizes, head height, background and editing rules from official government pages, with links to verified country pages.",
+    date: "2025-12-02",
+    category: "Guides",
+    readTime: "9 min read",
+    image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=400&fit=crop"
+  },
+  {
+    title: "WhatsApp DP Size Guide: Profile Picture Dimensions (2026)",
     slug: "whatsapp-dp-size-guide",
-    excerpt: "Everything you need to know about WhatsApp profile picture sizes in 2026. Learn the exact WhatsApp DP dimensions and how to resize your photos without cropping.",
+    excerpt: "WhatsApp publishes no official profile photo size. What to use instead, and how to fit a full photo into a square without cropping.",
     date: "2026-08-04",
     category: "Social Media",
-    readTime: "5 min read",
+    readTime: "6 min read",
     image: "https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?w=800&h=400&fit=crop"
   },
   {
-    title: "How to Blur a Photo (Backgrounds, Edges & Overlays)",
-    slug: "blur-photo-guide",
-    excerpt: "Step-by-step guide on how to easily blur a photo online. Learn how to add overlay blur, blur photo edges, or create a bokeh effect without any design software.",
-    date: "2026-08-04",
-    category: "Tutorials",
-    readTime: "5 min read",
-    image: "https://images.unsplash.com/photo-1493612276216-ee3925520721?w=800&h=400&fit=crop"
-  },
-  {
-    title: "How to Round the Corners of an Image (Free & Online)",
-    slug: "round-corners-image-guide",
-    excerpt: "Learn how to effortlessly round the corners of an image online for free. Step-by-step guide to creating rounded picture corners without Photoshop or design skills.",
-    date: "2026-08-04",
-    category: "Tutorials",
-    readTime: "4 min read",
-    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=400&fit=crop"
-  },
-  {
-    title: "How to Square Fit a Photo Online (Without Cropping) 2026",
-    slug: "square-fit-photo-tutorial",
-    excerpt: "Learn how to square fit an image online perfectly. Keep your full rectangular photos intact by adding borders or blurred backgrounds for Instagram.",
-    date: "2026-07-15",
-    category: "Tutorials",
-    readTime: "5 min read",
-    image: "https://images.unsplash.com/photo-1616423640778-28d1b53229bd?w=800&h=400&fit=crop"
-  },
-  {
-    title: "The Ultimate Guide to Creating a Perfect Square Image Online 2026",
-    slug: "square-image-online-guide",
-    excerpt: "Learn how to effortlessly create a square image online. Master the 1:1 aspect ratio and discover the best tools for making a perfect square pic online.",
-    date: "2026-07-15",
-    category: "Guides",
-    readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=800&h=400&fit=crop"
-  },
-  {
-    title: "Standard Photo Frame Sizes: Complete Guide to All Frame Dimensions",
-    slug: "photo-frame-sizes-guide",
-    excerpt: "Every standard photo frame size explained — from 4×6\" snapshots to 24×36\" poster frames. Includes a full frame size chart, wall art sizing tips, and pixel dimensions for printing.",
+    title: "Standard Photo Print Sizes: Chart in Inches, cm and Pixels",
+    slug: "standard-photo-print-sizes",
+    excerpt: "Every common print size with centimetres and the pixels needed at 300 and 200 PPI, plus A0 to A6 in pixels.",
     date: "2026-02-25",
     category: "Guides",
-    readTime: "10 min read",
+    readTime: "8 min read",
+    image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&h=400&fit=crop"
+  },
+  {
+    title: "Standard Picture Frame Sizes: Chart, Mats and Pixels",
+    slug: "photo-frame-sizes-guide",
+    excerpt: "What a frame size measures, how mats change the print size, A-size frames, and the pixels your photo needs.",
+    date: "2026-02-25",
+    category: "Guides",
+    readTime: "8 min read",
     image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=800&h=400&fit=crop"
   },
   {
-    title: "What to Wear for a Passport Photo: Complete Dress Code Guide",
-    slug: "passport-photo-dress-code",
-    excerpt: "Can you wear glasses, makeup, a tank top, or a turtleneck in your passport photo? Complete dress code guide answering every clothing question — so your photo is accepted first time.",
-    date: "2026-02-25",
-    category: "Guides",
-    readTime: "9 min read",
-    image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&h=400&fit=crop"
-  },
-  {
-    title: "Image Aspect Ratio Guide: Understanding Picture Ratios for Every Platform",
+    title: "Image Aspect Ratio Guide: Ratios for Every Platform",
     slug: "image-aspect-ratio-guide",
-    excerpt: "What is a 3:2 aspect ratio? Complete guide to all common image ratios — 16:9, 4:3, 1:1, 9:16 — with a platform reference table, print matching chart, and how to change ratios without stretching.",
+    excerpt: "What 16:9, 4:3, 3:2, 1:1 and 9:16 mean, a ratio calculator, platform ratios from official help pages, and how to change a ratio without stretching.",
     date: "2026-02-25",
     category: "Tutorials",
     readTime: "9 min read",
     image: "https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&h=400&fit=crop"
   },
   {
-    title: "Standard Photo Print Sizes: Complete Guide to Every Print Dimension",
-    slug: "standard-photo-print-sizes",
-    excerpt: "Full photo print size chart in inches, cm, and pixels at 300 DPI. Covers square photo prints, TikTok profile picture sizes, and how to prepare any photo for sharp results.",
+    title: "What to Wear for a Passport Photo: Dress Code Guide (2026)",
+    slug: "passport-photo-dress-code",
+    excerpt: "Glasses, head coverings, uniforms and clothing colours: US, UK and Canadian rules from official pages, plus practical tips.",
     date: "2026-02-25",
     category: "Guides",
-    readTime: "10 min read",
-    image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&h=400&fit=crop"
+    readTime: "7 min read",
+    image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&h=400&fit=crop"
   },
   {
-    title: "How to Convert a Screenshot to PDF: Step-by-Step Guide for All Platforms",
+    title: "How to Save a Screenshot as a PDF (Windows, Mac, iPhone, Android)",
     slug: "screenshot-to-pdf-guide",
-    excerpt: "Learn how to save a screenshot as a PDF on Windows, Mac, iPhone, and Android — using only built-in tools. No third-party software required for most methods.",
+    excerpt: "Built-in ways to turn a screenshot into a PDF on every major device, then merge and compress the result in your browser.",
     date: "2026-02-25",
     category: "Tutorials",
-    readTime: "8 min read",
+    readTime: "7 min read",
     image: "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?w=800&h=400&fit=crop"
   },
   {
-    title: "Twitter Image Size Guide: Perfect Dimensions for Posts, Headers & Profile Photos",
-    slug: "twitter-image-size-guide",
-    excerpt: "Complete guide to Twitter image sizes. Learn exact dimensions for profile pictures, header images, post photos, and Twitter cards. Optimize your Twitter presence with perfect sizing.",
-    date: "2025-12-07", 
-    category: "Social Media",
-    readTime: "11 min read",
-    image: "https://images.unsplash.com/photo-1611605698335-8b1569810432?w=800&h=400&fit=crop"
-  },
-  {
-    title: "3000x3000 Image Guide: Creating Perfect Square Photos for Print & Web",
-    slug: "3000x3000-image-guide",
-    excerpt: "Complete guide to creating 3000x3000 pixel images for album covers, product photos, and professional prints. Learn optimal formats, file size management, and platform requirements.",
-    date: "2025-12-03",
-    category: "Tutorials",
-    readTime: "10 min read",
-    image: "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=800&h=400&fit=crop"
-  },
-  {
-    title: "Complete Passport Photo Requirements Guide: Everything You Need to Know",
-    slug: "passport-photo-requirements-guide",
-    excerpt: "Ultimate guide to passport photo requirements for US, India, and 190+ countries. Learn exact dimensions, background rules, and create compliant photos online for free.",
-    date: "2025-12-02",
+    title: "How to Make a Square Image Online: Crop, Resize or Pad",
+    slug: "square-image-online-guide",
+    excerpt: "Three ways to make any picture 1:1, with square sizes for Instagram, X, YouTube podcasts and album art.",
+    date: "2026-07-15",
     category: "Guides",
-    readTime: "12 min read",
-    image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=400&fit=crop"
+    readTime: "7 min read",
+    image: "https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=800&h=400&fit=crop"
   },
   {
-    title: "How to Optimize Images for Web: A Complete Guide",
+    title: "How to Square Fit a Photo Without Cropping",
+    slug: "square-fit-photo-tutorial",
+    excerpt: "Keep the whole photo inside a square by padding it with white, in one step and without uploading it.",
+    date: "2026-07-15",
+    category: "Tutorials",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1616423640778-28d1b53229bd?w=800&h=400&fit=crop"
+  },
+  {
+    title: "How to Round the Corners of an Image (Free and Online)",
+    slug: "round-corners-image-guide",
+    excerpt: "How the corner radius works, how to make a circle from a square, and why the result has to be PNG.",
+    date: "2026-08-04",
+    category: "Tutorials",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=400&fit=crop"
+  },
+  {
+    title: "How to Optimize Images for the Web: A Practical Checklist",
     slug: "optimize-images-for-web",
-    excerpt: "Learn the best practices for optimizing images for faster website loading times without sacrificing quality.",
+    excerpt: "Format, dimensions, compression, srcset, lazy loading, width and height, and alt text, with links to the official guidance.",
     date: "2025-11-20",
     category: "Tutorials",
     readTime: "8 min read",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=400&fit=crop"
+  },
+  {
+    title: "How to Blur a Photo: Backgrounds, Faces and Private Details",
+    slug: "blur-photo-guide",
+    excerpt: "Blur a background with built-in tools, and why a solid box or a crop is safer than blur for hiding private details.",
+    date: "2026-08-04",
+    category: "Tutorials",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1493612276216-ee3925520721?w=800&h=400&fit=crop"
   }
 ];
+// Newest first by original publish date
+blogPosts.sort((a, b) => b.date.localeCompare(a.date));
 
 const categories = [...new Set(blogPosts.map(post => post.category))];
 ---

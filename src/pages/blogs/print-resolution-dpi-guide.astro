@@ -1,0 +1,107 @@
+---
+import GuideLayout from './_GuideLayout.astro';
+---
+
+<GuideLayout
+  slug="print-resolution-dpi-guide"
+  metaTitle="What Resolution Do I Need to Print a Photo? Pixels, DPI and PPI"
+  description="How many pixels you need for each photo print size, explained with simple maths: pixels = inches × PPI. Why 300 PPI is the usual target, when 200 or 150 is fine, and why changing the DPI number does not make a photo sharper."
+  headline="What Resolution Do I Need to Print a Photo? Pixels, DPI and PPI Explained"
+  h1="What Resolution Do I Need to Print a Photo?"
+  breadcrumb="Print Resolution and DPI"
+  category="Guides"
+  datePublished="2026-12-07"
+  dateModified="2026-12-07"
+  readTime="8 min read"
+  related={[
+    { href: '/blogs/standard-photo-print-sizes', title: 'Photo Print Size Chart', text: 'Every size in inches, cm and pixels.' },
+    { href: '/blogs/photo-frame-sizes-guide', title: 'Picture Frame Sizes', text: 'Frames, mats and openings.' },
+    { href: '/blogs/image-aspect-ratio-guide', title: 'Aspect Ratio Guide', text: 'Why prints crop photos.' },
+  ]}
+>
+  <div class="box">
+    <p><strong>The rule:</strong> pixels needed = print size in inches × PPI (pixels per inch). For sharp photo prints viewed up close, aim for <strong>300 PPI</strong>: a 4 × 6 in print needs 1200 × 1800 px, an 8 × 10 needs 2400 × 3000 px. For larger prints seen from further away, 200 or even 150 PPI usually looks fine. The DPI number stored in the file does not matter; the pixel count does.</p>
+    <p><a class="btn" href="/resize">Resize to exact print pixels</a></p>
+  </div>
+
+  <h2>Pixels needed for common print sizes</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Print size</th><th>300 PPI (close viewing)</th><th>200 PPI (arm's length)</th><th>150 PPI (wall, poster)</th></tr></thead>
+      <tbody>
+        <tr><td>4 × 6 in</td><td>1200 × 1800</td><td>800 × 1200</td><td>600 × 900</td></tr>
+        <tr><td>5 × 7 in</td><td>1500 × 2100</td><td>1000 × 1400</td><td>750 × 1050</td></tr>
+        <tr><td>8 × 10 in</td><td>2400 × 3000</td><td>1600 × 2000</td><td>1200 × 1500</td></tr>
+        <tr><td>A4 (8.3 × 11.7 in)</td><td>2480 × 3508</td><td>1654 × 2339</td><td>1240 × 1754</td></tr>
+        <tr><td>11 × 14 in</td><td>3300 × 4200</td><td>2200 × 2800</td><td>1650 × 2100</td></tr>
+        <tr><td>16 × 20 in</td><td>4800 × 6000</td><td>3200 × 4000</td><td>2400 × 3000</td></tr>
+        <tr><td>24 × 36 in</td><td>7200 × 10800</td><td>4800 × 7200</td><td>3600 × 5400</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The full chart, including square and A-series sizes, is in <a href="/blogs/standard-photo-print-sizes">standard photo print sizes</a>. A-series values are converted from millimetres (1 inch = 25.4 mm) and rounded.</p>
+
+  <h2>DPI vs PPI in one paragraph</h2>
+  <p><strong>PPI</strong> (pixels per inch) describes an image: how many of its pixels land on each inch of paper. <strong>DPI</strong> (dots per inch) strictly describes a printer: how many ink dots it lays down per inch, usually far more than the image's PPI because several dots mix each colour. In everyday use, including in most photo software and print-shop instructions, "300 DPI" means "300 pixels per inch". This guide uses PPI for the image, but if a lab asks for 300 DPI, it means the same thing.</p>
+
+  <h2>Check your own photo in three steps</h2>
+  <ol>
+    <li><strong>Find the pixel size.</strong> On Windows, right-click the file &gt; Properties &gt; Details. On a Mac, select it and press Cmd + I. On a phone, the photo's info panel usually shows it. Or simply open it in the <a href="/resize">resizer</a>, which shows the original width and height.</li>
+    <li><strong>Divide by 300.</strong> That is the largest print, in inches, at full photo quality. Divide by 200 for a comfortable upper limit on larger prints.</li>
+    <li><strong>Compare with the print you want.</strong> If the photo is smaller than needed, choose a smaller print or accept a softer result.</li>
+  </ol>
+  <h3>Worked examples</h3>
+  <ul>
+    <li><strong>12 MP phone photo, 4032 × 3024 px:</strong> 4032 ÷ 300 = 13.4 in and 3024 ÷ 300 = 10.1 in, so prints up to about 13 × 10 in at 300 PPI, or about 20 × 15 in at 200 PPI.</li>
+    <li><strong>24 MP camera photo, 6000 × 4000 px:</strong> 20 × 13.3 in at 300 PPI; at 200 PPI, 30 × 20 in.</li>
+    <li><strong>Image saved from social media, 1080 × 1350 px:</strong> 3.6 × 4.5 in at 300 PPI. Cropped to the 2:3 shape of a 4 × 6 (900 × 1350 px), it prints at 225 PPI, which is acceptable; an 8 × 10 would be about 135 PPI and noticeably soft up close.</li>
+    <li><strong>A screenshot, 1170 × 2532 px:</strong> about 3.9 × 8.4 in at 300 PPI.</li>
+  </ul>
+
+  <h2>How much PPI is enough?</h2>
+  <p>It depends on how far away people stand. The further you are, the less detail your eyes can resolve, so large prints need fewer pixels per inch than small ones:</p>
+  <ul>
+    <li><strong>Hand-held prints, albums, small frames:</strong> 300 PPI is the common target.</li>
+    <li><strong>Prints on a desk or shelf, 8 × 10 to 11 × 14:</strong> 200–300 PPI.</li>
+    <li><strong>Wall prints and posters seen from a metre or more:</strong> 150–200 PPI is usually fine.</li>
+    <li><strong>Banners and billboards</strong> viewed from far away can go much lower.</li>
+  </ul>
+  <p>These are rules of thumb, not standards. If you are unsure, order a small test print or view the image on screen at the print size.</p>
+
+  <h2>Changing the DPI number does nothing to sharpness</h2>
+  <p>Image files carry a DPI (resolution) tag, often 72 or 96. Changing it from 72 to 300 does not add a single pixel. It only changes the default print size that some software suggests. A 3000 × 2000 px image is the same image whether the tag says 72 or 300: it prints at 10 × 6.7 in at 300 PPI either way.</p>
+  <p>So when a form or lab says "300 DPI", what matters is that your image has enough pixels for the print size. If a form strictly checks the tag, use a desktop editor that lets you set the resolution field without resampling.</p>
+
+  <h2>Can I upscale a small photo for printing?</h2>
+  <p>You can increase the pixel count, but ordinary resizing invents the new pixels by blending neighbours. The result is larger but not more detailed; edges get soft and any compression blocks get bigger. A modest enlargement (for example from 200 to 300 PPI) is usually unnoticeable in print. A large one (a 1080 px social media image blown up to a 16 × 20 poster) will look blurry. AI upscalers can guess plausible detail, but they also invent it, which is not acceptable for documents such as passport or ID photos.</p>
+  <p>The better fixes, in order: find the original file (not a copy sent through a chat app), choose a smaller print, or add a wide mat so the print itself is smaller.</p>
+
+  <h2>Preparing a photo for print with Resize-It</h2>
+  <ol>
+    <li><strong>Crop to the print's shape.</strong> An 8 × 10 is 4:5; a 4 × 6 is 2:3. Use the <a href="/crop">cropper</a>.</li>
+    <li><strong>Resize in pixels, not inches.</strong> In the <a href="/resize">resizer</a>, type the pixel values from the table (for example 2400 × 3000). Our resizer converts inch and centimetre inputs at 96 pixels per inch, which suits screens, not photo prints, so entering pixels gives you control. Choose <strong>Fill</strong> under Advanced Settings if the shape still differs slightly.</li>
+    <li><strong>Keep quality high.</strong> Avoid strong compression for prints; the <a href="/compress">compressor</a> is for upload limits, not print files.</li>
+    <li><strong>Print at 100% / actual size</strong>, not "fit to page", if you print at home.</li>
+  </ol>
+  <p>Only shrink images for print when the original is much bigger than needed (for example to meet a lab's upload limit). Downsizing to the target pixels keeps all the detail the print can show.</p>
+
+  <div class="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>How many pixels do I need for a 4 × 6 print?</h3>
+    <p>1200 × 1800 px for 300 PPI. About 800 × 1200 px still gives an acceptable snapshot.</p>
+    <h3>Is 72 DPI bad for printing?</h3>
+    <p>Only the pixel count matters. A large image tagged 72 DPI prints perfectly well; a small image tagged 300 DPI does not.</p>
+    <h3>What resolution should a poster be?</h3>
+    <p>For a 24 × 36 in poster viewed from a distance, around 150 PPI (3600 × 5400 px) is a common minimum; 7200 × 10800 px gives 300 PPI.</p>
+    <h3>Does resizing to more pixels improve print quality?</h3>
+    <p>No. It makes a bigger file with the same detail. Start from a larger original when you can.</p>
+    <h3>Is my photo uploaded when I resize it?</h3>
+    <p>No. Resize-It processes images in your browser.</p>
+  </div>
+
+  <div class="cta">
+    <h2>Get your photo print-ready</h2>
+    <a class="btn" href="/resize">Resize to print pixels</a>
+    <a class="btn alt" href="/crop">Crop to the print's shape</a>
+  </div>
+</GuideLayout>

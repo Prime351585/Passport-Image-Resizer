@@ -1,0 +1,151 @@
+{
+  "target_kb": 500,
+  "meta_title": "Compress Image to 500 KB Online, Free | Resize-It",
+  "meta_description": "Compress JPG, PNG or WebP images to under 500 KB, often at full size, for uploads, email and web pages. Batch with ZIP. Runs in your browser, no upload.",
+  "h1": "Compress Image to 500 KB",
+  "subtitle": "Get large photos under 500 KB for uploads, email or a website, usually without changing their pixel size. Processed in your browser, never uploaded.",
+  "tool_workspace": {
+    "h2": "Compress to 500 KB",
+    "description": "Add one or more images; each is compressed to 500 KB or less.",
+    "features_list": [
+      "Preset to 500 KB",
+      "Quality kept at 60% or better",
+      "JPG, PNG and WebP input",
+      "No uploads, no sign-up"
+    ]
+  },
+  "requirements": {
+    "h2": "What fits in 500 KB",
+    "intro": "We compressed two photos from Wikimedia Commons to 500 KB with the same method this tool uses (Chrome, JPEG output):",
+    "rows": [
+      {
+        "label": "Simple photo (3000 × 2000 px, cat on snow)",
+        "value": "3000 × 2000 px at 71% quality (485.3 KB)"
+      },
+      {
+        "label": "Detailed photo (3840 × 2579 px, forest river)",
+        "value": "2120 × 1424 px at 67% quality (489.4 KB)"
+      }
+    ],
+    "notes_h3": "Getting a good result at 500 KB",
+    "notes": [
+      "In our tests a simple 6-megapixel photo fitted at full size, while a detailed 10-megapixel photo was scaled to about 2100 px wide.",
+      "A phone photo of several megabytes shrinks a lot without an obvious change on screen, because phones save photos at very high quality.",
+      "We count 1 KB as 1000 bytes, so the file is at most 500,000 bytes, which also fits sites that count 1 KB as 1024 bytes."
+    ],
+    "sources_label": "",
+    "sources": [],
+    "checked": ""
+  },
+  "how_to": {
+    "title": "How to compress an image to 500 KB",
+    "step1_title": "1. Add your image",
+    "step1_text": "Select or drag in a JPG, PNG or WebP image (or several). It is processed in your browser and never uploaded.",
+    "step2_title": "2. Check the limit",
+    "step2_text": "\"To a file size\" is already selected with 500 KB. Change the number if you need a different limit.",
+    "step3_title": "3. Compress",
+    "step3_text": "Click Compress Image. The tool finds the best quality that fits; if needed it also makes the image smaller in pixels and tells you the new size.",
+    "step4_title": "4. Use the result",
+    "step4_text": "The file downloads automatically and is 500 KB or less, whether the site counts 1 KB as 1000 or 1024 bytes. Several images download as a ZIP."
+  },
+  "sections": [
+    {
+      "h2": "Where a 500 KB limit comes up",
+      "list": [
+        "Upload forms that accept a full photo or a scanned page up to 500 KB.",
+        "Websites and blogs, where 500 KB is a sensible ceiling for a large header image.",
+        "Sending many photos by email or messaging without hitting attachment limits."
+      ]
+    },
+    {
+      "h2": "How the tool gets a file under 500 KB",
+      "paragraphs": [
+        "First it tries your image at full size and looks for the highest JPEG or WebP quality (up to 95%) that stays under 500 KB. If even 60% quality is too big, it does not go lower: it makes the image smaller in pixels, step by step, until it fits, and shows you the new size.",
+        "We stop at 60% because below that, JPEG blocks and smudged edges become obvious. A slightly smaller image at decent quality usually looks better than a full-size one that is badly compressed."
+      ]
+    },
+    {
+      "h2": "Is 500 KB enough to print?",
+      "paragraphs": [
+        "For small prints, often yes, as long as the image keeps most of its pixels: check the pixel size shown after compressing. For large prints, keep the original file; compression always removes some detail."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Compress to 500 KB: common questions",
+    "items": [
+      {
+        "q": "How do I compress a photo to 500 KB?",
+        "a": "Add it on this page and click Compress Image. The limit is already 500 KB; the tool finds the best quality that fits and only shrinks the pixels if it must."
+      },
+      {
+        "q": "Will the image keep its size in pixels?",
+        "a": "Often. In our tests a 3000 × 2000 photo fitted at full size; a detailed 3840 × 2579 photo was scaled down. The tool tells you whenever it changes the pixel size."
+      },
+      {
+        "q": "My image is already under 500 KB. What happens?",
+        "a": "It is saved again at the highest quality that stays under 500 KB (up to 95%), so the new file can be a little larger than the original but will still be under the limit. If your file already fits, you can also upload it as it is."
+      },
+      {
+        "q": "Does 1 KB mean 1000 or 1024 bytes?",
+        "a": "Sites differ. We count 1 KB as 1000 bytes, so a 500 KB file from this page is at most 500,000 bytes. That is also under the limit for sites that count 1 KB as 1024 bytes (512,000 bytes)."
+      },
+      {
+        "q": "Why did my PNG become a JPEG?",
+        "a": "A PNG cannot be compressed to a set size without changing format, so with the Auto output the tool saves a JPEG, or a WebP if the PNG has transparency. You can pick JPEG or WebP yourself under output format."
+      },
+      {
+        "q": "Can I compress several images to 500 KB at once?",
+        "a": "Yes. Add them all; each one is compressed to the limit and they download together as a ZIP file."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. Compression happens in your browser on your own device. The image is never sent to our server."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Other sizes and tools",
+    "links": [
+      {
+        "label": "Compress to 10 KB",
+        "href": "/compress/10kb"
+      },
+      {
+        "label": "Compress to 20 KB",
+        "href": "/compress/20kb"
+      },
+      {
+        "label": "Compress to 30 KB",
+        "href": "/compress/30kb"
+      },
+      {
+        "label": "Compress to 50 KB",
+        "href": "/compress/50kb"
+      },
+      {
+        "label": "Compress to 100 KB",
+        "href": "/compress/100kb"
+      },
+      {
+        "label": "Compress to 200 KB",
+        "href": "/compress/200kb"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Any limit, or compress by quality"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Set exact pixel dimensions first"
+      },
+      {
+        "label": "Image cropper",
+        "href": "/crop",
+        "text": "Crop to the face or signature"
+      }
+    ]
+  }
+}

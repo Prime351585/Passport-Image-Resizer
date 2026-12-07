@@ -1,0 +1,130 @@
+---
+import GuideLayout from './_GuideLayout.astro';
+---
+
+<GuideLayout
+  slug="compress-pdf-on-iphone"
+  metaTitle="How to Compress a PDF on iPhone (No App, No Upload)"
+  description="Three ways to reduce a PDF's file size on iPhone: compress it in Safari without uploading it, use the built-in Preview app's export options, or build a Shortcut with Optimize File Size of PDF. Plus why some PDFs barely shrink."
+  headline="How to Compress a PDF on iPhone Without an App or Upload"
+  h1="How to Compress a PDF on iPhone (No App, No Upload)"
+  breadcrumb="Compress a PDF on iPhone"
+  category="Tutorials"
+  datePublished="2026-12-07"
+  dateModified="2026-12-07"
+  readTime="8 min read"
+  related={[
+    { href: '/blogs/screenshot-to-pdf-guide', title: 'Screenshot to PDF', text: 'Make a PDF from screenshots on any device.' },
+    { href: '/blogs/jpg-vs-png-vs-webp', title: 'JPG vs PNG vs WebP', text: 'Why image format affects file size.' },
+    { href: '/blogs/optimize-images-for-web', title: 'Optimize Images', text: 'Resize and compress images.' },
+  ]}
+>
+  <div class="box">
+    <p><strong>Quick answer:</strong> open <a href="/compress-pdf">resize-it.com/compress-pdf</a> in Safari, tap <strong>Choose a PDF</strong>, pick the file, tap <strong>Compress PDF</strong>, and download the smaller copy. The file is processed on your iPhone and is not uploaded. If you prefer Apple's own tools: on iOS 26 or later, the <strong>Preview</strong> app can export a PDF with "Optimize Images for Screen" and "Save Images as JPEG" turned on, and on iOS 16 or later the <strong>Shortcuts</strong> app has an action called "Optimize File Size of PDF".</p>
+    <p><a class="btn" href="/compress-pdf">Compress a PDF now</a></p>
+  </div>
+
+  <h2>Your options at a glance</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Method</th><th>Needs</th><th>File leaves your phone?</th><th>Best for</th></tr></thead>
+      <tbody>
+        <tr><td>Resize-It PDF compressor in Safari</td><td>Any recent iPhone browser</td><td>No, processed in the browser</td><td>Scanned documents and photo-heavy PDFs</td></tr>
+        <tr><td>Preview app export</td><td>iOS 26 or later</td><td>No</td><td>Quick one-off exports with Apple's options</td></tr>
+        <tr><td>Shortcuts: Optimize File Size of PDF</td><td>iOS 16 or later, a shortcut you build once</td><td>No</td><td>Compressing PDFs often from the Share sheet</td></tr>
+        <tr><td>Third-party apps and websites</td><td>Download or upload</td><td>Depends; many upload to a server</td><td>Extra features like target sizes or page removal</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The iOS details come from Apple's support pages, checked December 2026 (links at the end).</p>
+
+  <h2>Method 1: compress in Safari without uploading</h2>
+  <p>Our <a href="/compress-pdf">PDF compressor</a> runs in the browser. It loads the PDF on your device, re-encodes the photos and scans inside it, and saves a new copy. Nothing is sent to a server, which matters for bank statements, ID scans and medical letters.</p>
+  <ol>
+    <li>Make sure the PDF is in the Files app. If it came as an email attachment, tap and hold it and choose Save to Files. If it is in another app, use Share &gt; Save to Files.</li>
+    <li>In Safari, go to <a href="/compress-pdf">resize-it.com/compress-pdf</a>.</li>
+    <li>Tap <strong>Choose a PDF</strong> and pick the file from Files.</li>
+    <li>Tap <strong>Compress PDF</strong>. A large scan can take a little while on an older phone.</li>
+    <li>Check the result: the page shows the original size, the new size and the percentage saved.</li>
+    <li>Tap <strong>Download Compressed PDF</strong>. Safari usually saves the file to your Downloads folder in Files, with "compressed-" added to the name.</li>
+  </ol>
+  <h3>What the tool actually does</h3>
+  <p>It finds the JPEG images embedded in the PDF and re-encodes them at a lower quality, scaling down any image whose long side is over 2200 pixels (about 200 pixels per inch on an A4 page). That is where scanned and photo-heavy PDFs keep most of their weight. Text, vector drawings and fonts are kept as they are. If the new file would not be smaller, you get your original back, so you never end up with a bigger file.</p>
+  <p>It does not offer compression levels, a target file size, or grayscale conversion, and it skips some image types (for example CMYK images used in print-ready files). Password-protected PDFs may not open.</p>
+
+  <h2>Method 2: the Preview app (iOS 26 and later)</h2>
+  <p>Apple added a Preview app to iPhone, and its support guide describes an Export screen with compression options for PDFs:</p>
+  <ol>
+    <li>Open the <strong>Preview</strong> app and open your PDF.</li>
+    <li>Tap the menu button next to the file name, then tap <strong>Export</strong>.</li>
+    <li>Choose <strong>PDF</strong> as the format.</li>
+    <li>Turn on <strong>Optimize Images for Screen</strong> (reduces image resolution for on-screen viewing, which makes a smaller file) and <strong>Save Images as JPEG</strong> (stores embedded images as JPEG for a smaller file).</li>
+    <li>Choose where to save it, rename it if you like, and tap Save.</li>
+  </ol>
+  <p>The same screen also offers "Create Linearized PDF" (faster loading on the web) and "Embed Text" (runs text recognition so the PDF is searchable). Those do not shrink the file. If you are on iOS 18 or earlier, you will not have the Preview app; use Method 1 or Method 3.</p>
+  <p>"Optimize Images for Screen" is aimed at reading on a screen. If the document will be printed, check that the scan still looks sharp at full size before you delete the original.</p>
+
+  <h2>Method 3: a Shortcut with "Optimize File Size of PDF"</h2>
+  <p>Apple's "What's new in Shortcuts" page lists an action called <strong>Optimize File Size of PDF</strong>, added in iOS 16, which compresses the images inside a PDF to give a smaller file. You build a shortcut around it once and can then run it from the Share sheet:</p>
+  <ol>
+    <li>Open the <strong>Shortcuts</strong> app and create a new shortcut.</li>
+    <li>Add the <strong>Optimize File Size of PDF</strong> action.</li>
+    <li>Set the shortcut to receive PDFs from the Share sheet, so the action works on the file you share.</li>
+    <li>Add a <strong>Save File</strong> action so the result is stored in Files.</li>
+    <li>From Files or Mail, share a PDF and pick your shortcut.</li>
+  </ol>
+  <p>Exact menu names in Shortcuts change between iOS versions, so the step to accept Share sheet input may look slightly different on your phone.</p>
+
+  <h2>Why your PDF did not get smaller</h2>
+  <ul>
+    <li><strong>It is mostly text.</strong> Text and vector graphics are already compact, so a PDF exported from a word processor has little to remove. Our tool tells you when that happens and gives back the original.</li>
+    <li><strong>It was already compressed.</strong> PDFs made by scanning apps, or sent through a compressor before, often have little left to gain.</li>
+    <li><strong>The images are not JPEG.</strong> Our compressor only re-encodes embedded JPEG images. Some PDFs store images in other formats, which are left untouched.</li>
+    <li><strong>The weight is in fonts or attachments.</strong> Embedded fonts, form data and file attachments are not reduced by image compression.</li>
+  </ul>
+
+  <h2>Getting under an upload limit</h2>
+  <p>Job portals, university forms and government sites often cap uploads, for example at 1 MB or 2 MB. If one pass is not enough:</p>
+  <ul>
+    <li><strong>Try another method.</strong> The tools work differently, so if one barely helps, try Preview's "Optimize Images for Screen" or the Shortcuts action on the original file.</li>
+    <li><strong>Remove pages you do not need.</strong> Apple's Preview guide on iPhone covers deleting pages; fewer pages means a smaller file.</li>
+    <li><strong>Re-scan at a lower setting</strong> if you made the scan yourself: grayscale and lower resolution produce much smaller files for text documents.</li>
+    <li><strong>Split it.</strong> Some forms accept several smaller files. If you later need them as one, our <a href="/merge-pdf">PDF merger</a> joins PDFs in the order you set.</li>
+  </ul>
+  <p>Always open the compressed PDF and zoom in on small print, signatures and stamps before you submit it.</p>
+
+  <h2>iPad, Android and computers</h2>
+  <p>The browser method works the same way on iPad, Android phones and computers: open <a href="/compress-pdf">the PDF compressor</a>, choose the file, compress and download. On a Mac, Preview has its own PDF export options too.</p>
+
+  <div class="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>Can I compress a PDF on iPhone without an app?</h3>
+    <p>Yes. Use our browser tool in Safari, or the Preview app that comes with iOS 26 and later.</p>
+    <h3>Is my PDF uploaded when I use Resize-It?</h3>
+    <p>No. The PDF is read and rewritten in your browser, on your phone.</p>
+    <h3>Will compressing make the text blurry?</h3>
+    <p>Real text in a PDF is not affected. In a scanned PDF the "text" is part of an image, so it can soften slightly. Zoom in to check.</p>
+    <h3>How much smaller will my PDF get?</h3>
+    <p>It depends entirely on the contents. Scans and photos can shrink a lot; text-only files barely change. The tool shows the exact saving after it runs.</p>
+    <h3>Can I choose a compression level or a target size?</h3>
+    <p>Not in our PDF compressor at the moment. Preview's export options and the Shortcuts action are alternatives to try.</p>
+    <h3>Does it work offline?</h3>
+    <p>The page has to load first, but the compression itself happens on your device.</p>
+  </div>
+
+  <div class="sources">
+    <h2>Sources (checked December 2026)</h2>
+    <ul>
+      <li><a href="https://support.apple.com/guide/iphone/export-or-compress-pdfs-and-images-iph61c20afe1/ios" rel="noopener" target="_blank">Apple Support: Export or compress PDFs and images in Preview on iPhone</a> (iOS 26 and iOS 27 guide)</li>
+      <li><a href="https://support.apple.com/guide/iphone/add-delete-rotate-move-or-crop-pdf-pages-iphbf4977cff/ios" rel="noopener" target="_blank">Apple Support: Add, delete, rotate, move or crop PDF pages in Preview on iPhone</a></li>
+      <li><a href="https://support.apple.com/en-us/101583" rel="noopener" target="_blank">Apple Support: What's new in Shortcuts</a> (Optimize File Size of PDF, iOS 16)</li>
+    </ul>
+  </div>
+
+  <div class="cta">
+    <h2>Compress your PDF privately</h2>
+    <p>Works in Safari on iPhone. No app, no upload, no sign-up.</p>
+    <a class="btn" href="/compress-pdf">Compress a PDF</a>
+    <a class="btn alt" href="/merge-pdf">Merge PDFs</a>
+  </div>
+</GuideLayout>

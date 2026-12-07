@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import UploadPreview, { type UploadedImage } from './UploadPreview';
-import { canvasToBlob, encodeToTargetSize, extForMime, hasTransparency, loadImage, makeCanvas, withExt } from '../utils/imageOutput';
+import { canvasToBlob, encodeToTargetSize, extForMime, hasTransparency, loadImage, makeCanvas, withExt, supportsWebpEncoding } from '../utils/imageOutput';
 
 interface CompressToolContainerProps {
   className?: string;
@@ -38,7 +38,7 @@ export default function CompressToolContainer({ className = '', targetKB: preset
 
   const formatBytes = (bytes: number) => {
     if (bytes === 0) return '0 Bytes';
-    const k = 1024;
+    const k = 1000; // same KB as the size target (1 KB = 1000 bytes)
     const sizes = ['Bytes', 'KB', 'MB', 'GB'];
     const i = Math.floor(Math.log(bytes) / Math.log(k));
     return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
@@ -73,9 +73,17 @@ export default function CompressToolContainer({ className = '', targetKB: preset
           outMime = `image/${format}`;
         }
 
+        // Safari can't write WebP: keep a transparent PNG as PNG when quality
+        // mode allows it, otherwise fall back to JPEG.
+        const webpOk = supportsWebpEncoding();
+        if (outMime === 'image/webp' && !webpOk) {
+          outMime = mode !== 'target' && srcMime === 'image/png' ? 'image/png' : 'image/jpeg';
+          setResizeNote('Your browser cannot create WebP files, so the result was saved in another format. Use Chrome, Edge or Firefox for WebP.');
+        }
+
         let blob: Blob;
         if (mode === 'target') {
-          const targetMime = outMime === 'image/png' ? 'image/webp' : (outMime as 'image/jpeg' | 'image/webp');
+          const targetMime = outMime === 'image/png' ? (webpOk ? 'image/webp' : 'image/jpeg') : (outMime as 'image/jpeg' | 'image/webp');
           outMime = targetMime;
           // 1 KB = 1000 bytes here, so the file fits forms that count either
           // 1000 or 1024 bytes per KB. Quality floor 60%: shrink the image

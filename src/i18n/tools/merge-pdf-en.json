@@ -1,44 +1,136 @@
 {
-  "meta_title": "Free Online PDF Merger | Combine PDF Pages & Files",
-  "meta_description": "Merge multiple PDF documents online instantly. Combine pages, reorder files, and save as one PDF. 100% private, browser-based.",
-  "h1": "Free Online PDF Merger",
-  "subtitle": "Combine PDF pages easily. Reorder sheets, join reports, and compile documents—all processed securely in your browser.",
+  "meta_title": "Merge PDF Files Online Free, No Upload | Resize-It",
+  "meta_description": "Combine PDF files into one in your browser. Nothing is uploaded. Put the files in order, merge and download. Free, no sign-up, no watermark, works on mobile.",
+  "h1": "Merge PDF Files in Your Browser",
+  "subtitle": "Combine two or more PDFs into one document. Your files stay on your device, and there is no sign-up or watermark.",
   "tool_workspace": {
-    "h2": "Interactive PDF Merger Studio",
-    "description": "Drag and drop your PDF files. Rearrange pages or files, then merge.",
+    "h2": "Merge PDF files without uploading them",
+    "description": "Add your PDFs, put them in order with the up and down arrows, then merge and download.",
     "features_list": [
-      "Drag & Drop File Reordering",
-      "Combine Unlimited PDF Documents",
-      "Instant Client-Side Compilation",
-      "Zero Server Uploads (100% Secure)"
+      "Processed on your device, never uploaded",
+      "Reorder files with up and down arrows",
+      "Pages copied as they are, not re-compressed",
+      "Free, no sign-up, no watermark"
     ]
   },
-  "social_presets": {
-    "h2": "Common PDF Merge Scenarios",
-    "description": "Combine documents to create unified files for various requirements.",
-    "preset_1": "Resume & Cover Letters",
-    "preset_2": "Contract and Addendum files",
-    "preset_3": "Academic Assignment Papers",
-    "preset_4": "Scanned Document sheets"
-  },
   "how_to": {
-    "title": "How to Merge PDF Files Online",
-    "step1_title": "1. Select PDF Files",
-    "step1_text": "Click 'Upload PDFs' and select all the documents you wish to combine.",
-    "step2_title": "2. Arrange File Order",
-    "step2_text": "Drag and drop the file cards to arrange them in the exact order you want them merged.",
-    "step3_title": "3. Click Merge Documents",
-    "step3_text": "Click 'Merge PDFs' to combine the pages instantly inside your browser.",
-    "step4_title": "4. Download Consolidated PDF",
-    "step4_text": "Save the single consolidated PDF document directly to your device."
+    "title": "How to merge PDF files",
+    "step1_title": "1. Add your PDFs",
+    "step1_text": "Click Choose PDF files and select two or more, or drop them onto the box. You can add more files later; they join the end of the list.",
+    "step2_title": "2. Put them in order",
+    "step2_text": "Use the up and down arrows next to each file to change the order. The trash icon removes a file from the list.",
+    "step3_title": "3. Merge",
+    "step3_text": "Click Merge. Every page of every file is copied into one new PDF, in the order shown in the list.",
+    "step4_title": "4. Download",
+    "step4_text": "Click Download Merged PDF to save the combined file to your device."
   },
+  "sections": [
+    {
+      "h2": "Your files never leave your device",
+      "paragraphs": [
+        "Many online PDF tools upload your documents to their servers, merge them there and delete them an hour or two later. This merger runs inside your browser instead. Your PDFs are read from your device, combined in memory and saved straight back to your device. They are not sent to us or to anyone else.",
+        "That is useful for the documents people most often combine: application packs, contracts with their annexes, payslips, bank statements and scanned IDs. There is no server copy to worry about, because none is ever made.",
+        "You can check this yourself. Load the page, turn off Wi-Fi or mobile data, and merge a few files. It still works, because nothing needs to go over the network."
+      ]
+    },
+    {
+      "h2": "Getting the order right",
+      "paragraphs": [
+        "The merged PDF follows the order of the file list, from top to bottom. Each file goes in whole, with its pages in their original order. Before you click Merge:"
+      ],
+      "list": [
+        "Use the up and down arrows to move each file into place. The first file in the list becomes the first pages of the merged PDF.",
+        "Remove anything you added by mistake with the trash icon.",
+        "Name your files with a number first (01-form.pdf, 02-id.pdf) so they are easy to spot in the list.",
+        "Changed the order after merging? The download button switches back to Merge, so you can create a new file with the new order."
+      ]
+    },
+    {
+      "h2": "What carries over into the merged PDF",
+      "paragraphs": [
+        "Pages are copied into the new file as they are. Nothing is re-compressed or converted, so quality does not change."
+      ],
+      "table": {
+        "headers": ["Part of the PDF", "In the merged file?"],
+        "rows": [
+          ["Text, fonts, images and page layout", "Yes, unchanged"],
+          ["Page sizes and orientation", "Yes. Each page keeps its own size, so A4 and Letter pages can sit in the same file"],
+          ["Links to websites", "Usually yes"],
+          ["Bookmarks (the outline in the side panel)", "No. Bookmarks from the original files are not copied"],
+          ["Fillable form fields", "May not stay fillable. Fill in and save the forms first, or print them to PDF"],
+          ["Password-protected files", "Not supported. Save an unlocked copy first, if you are allowed to"]
+        ]
+      }
+    },
+    {
+      "h2": "Making the merged PDF smaller",
+      "paragraphs": [
+        "A merged PDF is roughly as big as all its parts added together. If it is over an upload or email limit, run it through our PDF compressor next. Compression helps most with scanned pages and photos, and text-only pages barely change. If you control the scans, scanning at 150 to 200 dpi, or in grayscale when colour isn't needed, makes the files smaller before you merge them."
+      ]
+    },
+    {
+      "h2": "When people merge PDFs",
+      "list": [
+        "Application packs: a form, an ID scan, certificates and proof of address sent as a single upload.",
+        "Contracts with their schedules, annexes or signed pages.",
+        "Reports and assignments written in parts or by several people.",
+        "Monthly statements, invoices or receipts gathered into one file for a year or a claim.",
+        "Several single-page scans from a phone joined into one document."
+      ]
+    },
+    {
+      "h2": "Merging PDFs on a phone",
+      "paragraphs": [
+        "The merger works in current mobile browsers on iPhone and Android. Tap Choose PDF files and pick documents from Files, Downloads or a cloud drive app. Because the merging happens on your device, very large or very many files need a lot of memory and may be slow on a phone. A laptop or desktop copes better with big jobs."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "PDF Merger FAQs",
-    "q1": "Is there a file size limit for merging PDFs?",
-    "a1": "The limit depends on your device's memory since all processing is completed locally in the browser.",
-    "q2": "Will the merged PDF lose original document formatting?",
-    "a2": "No, the merging process preserves all text styles, layout margins, fonts, and images in the files.",
-    "q3": "Are my combined PDFs sent to servers?",
-    "a3": "Absolutely not. The merger works entirely client-side using JavaScript, keeping your documents confidential."
+    "h2": "PDF merger FAQs",
+    "items": [
+      {
+        "q": "Are my files uploaded?",
+        "a": "No. Your browser reads and combines the PDFs on your own device. They are not sent to our servers or to any third party."
+      },
+      {
+        "q": "Is there a limit on files or size?",
+        "a": "There is no fixed limit on the number of files or their size, and no daily cap. You need at least two files to merge. The practical limit is your device's memory, so very large jobs may be slow on a phone."
+      },
+      {
+        "q": "How do I change the order of the files?",
+        "a": "Use the up and down arrows next to each file in the list. The file at the top becomes the start of the merged PDF."
+      },
+      {
+        "q": "Can I reorder or remove single pages?",
+        "a": "Not yet. Each file goes in whole, with its pages in their original order. You can reorder and remove whole files."
+      },
+      {
+        "q": "Will formatting and quality stay the same?",
+        "a": "Yes. Pages are copied as they are, with their text, fonts, images and page size. Nothing is re-compressed. Bookmarks are not carried over, and fillable form fields may stop being fillable."
+      },
+      {
+        "q": "Can I merge JPG or PNG images with PDFs?",
+        "a": "Not at the moment; the tool accepts PDF files only. Turn your images into a PDF first, then merge it with the others."
+      },
+      {
+        "q": "Can I merge password-protected PDFs?",
+        "a": "No. If you are allowed to, open each locked file with its password and save an unlocked copy, then merge the copies."
+      },
+      {
+        "q": "Why is my merged PDF so big?",
+        "a": "It contains every page of every file, so its size is close to their total. Run it through the PDF compressor to shrink scanned pages and photos."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      { "label": "Compress PDF", "href": "/compress-pdf", "text": "Shrink scanned and photo-heavy PDFs, also in your browser." },
+      { "label": "Compress Image", "href": "/compress", "text": "Shrink JPG, PNG and WebP images, with an optional target size." },
+      { "label": "Resize Image", "href": "/resize", "text": "Change the pixel size of a photo or scan." },
+      { "label": "Crop Image", "href": "/crop", "text": "Trim a scan or photo down to the part you need." },
+      { "label": "Screenshot to PDF guide", "href": "/blogs/screenshot-to-pdf-guide", "text": "How to turn screenshots into a PDF on your phone or computer." },
+      { "label": "Passport Photo Maker", "href": "/passport", "text": "Crop a photo to an official size and print a sheet." }
+    ]
   }
 }

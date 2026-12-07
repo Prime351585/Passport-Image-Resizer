@@ -1,30 +1,171 @@
 {
-  "meta_title": "Free Facebook Image Cropper | Crop to 1.9:1 Online",
-  "meta_description": "Crop images online instantly to fit the official Facebook aspect ratio (1.9:1). 100% private, browser-based cropping with zero quality loss.",
-  "h1": "Free Facebook Image Cropper",
-  "subtitle": "Crop photos perfectly for Facebook. Crop to exact 1200x630 pixels (1.9:1) instantly without server uploads.",
+  "meta_title": "Crop Image for Facebook Cover (851x315 px)",
+  "meta_description": "Crop a photo to the Facebook cover shape and save it at 851 × 315 px, the size Meta says loads fastest. Drag to frame it. Runs in your browser, no upload.",
+  "h1": "Crop Image for a Facebook Cover",
+  "subtitle": "Drag a cover-shaped frame over your photo and save it at 851 × 315 px. Your image is processed in your browser and never uploaded.",
   "tool_workspace": {
-    "h2": "Interactive Facebook Cropping Studio",
-    "description": "Upload your file to align with the official Facebook crop box (1.9:1). Processed locally in your browser.",
-    "spec_badge": "1200 x 630 px",
-    "spec_ratio": "Ratio: 1.9:1"
+    "h2": "Crop to 851 × 315 px",
+    "description": "Add an image, move or resize the frame, and the selected area is saved at 851 × 315 px.",
+    "spec_badge": "851 x 315 px",
+    "spec_ratio": "Ratio: 2.7:1",
+    "features_list": [
+      "Frame locked to the 851 × 315 shape",
+      "Saved at exactly 851 × 315 px",
+      "JPG, PNG and WebP up to 20 MB",
+      "No upload, no sign-up, no watermark"
+    ]
   },
   "how_to": {
-    "title": "How to Crop for Facebook Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select your photo. The image loads instantly in your browser memory for total privacy.",
-    "step2_title": "2. Choose Facebook Preset",
-    "step2_text": "The cropping frame locks automatically to the official 1.9:1 aspect ratio.",
-    "step3_title": "3. Adjust and Center",
-    "step3_text": "Drag the handles and frame your face or subject perfectly within the crop box.",
-    "step4_title": "4. Save and Download",
-    "step4_text": "Click 'Crop' to process the photo locally and download your optimized Facebook file."
+    "title": "How to crop an image for a Facebook cover",
+    "step1_title": "1. Add your image",
+    "step1_text": "Select or drag in a JPG, PNG or WebP. It opens in your browser; nothing is uploaded.",
+    "step2_title": "2. Use the cover frame",
+    "step2_text": "The 851×315 ratio button is already selected, so the frame keeps the cover shape.",
+    "step3_title": "3. Frame your subject",
+    "step3_text": "Drag the frame and its handles. Keep faces and text near the middle, away from the bottom-left corner.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the crop at 851 × 315 px. It keeps your original file format."
   },
+  "requirements": {
+    "h2": "Facebook cover photo requirements",
+    "intro": "What Meta's Help Centre says about Facebook Page cover photos, next to what this page produces.",
+    "rows": [
+      {
+        "label": "Fastest-loading size",
+        "value": "851 × 315 px, as an sRGB JPG under 100 KB"
+      },
+      {
+        "label": "Minimum size",
+        "value": "400 × 150 px"
+      },
+      {
+        "label": "On a computer",
+        "value": "Left-aligned, full bleed, 16:9 aspect ratio"
+      },
+      {
+        "label": "On a phone",
+        "value": "Left-aligned, full bleed, 2.4:1 aspect ratio"
+      },
+      {
+        "label": "Profile picture overlap",
+        "value": "About 40 px on mobile; the left side of the cover is partly covered"
+      },
+      {
+        "label": "Logos and text",
+        "value": "A PNG file may give a better result"
+      },
+      {
+        "label": "This page makes",
+        "value": "851 × 315 px"
+      }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "Meta says the cover may be cropped and resized to fit different screens, so keep faces and text near the centre and away from the bottom left, where the profile picture sits.",
+      "The figures come from Meta's article about Facebook Page covers. We did not find a separate pixel size for personal profile covers in the Help Centre.",
+      "Meta does not give a maximum size. If you want a sharper file with the same shape, enter 1702 × 630 (twice 851 × 315), as long as your source is at least that big."
+    ],
+    "sources_label": "Source:",
+    "sources": [
+      {
+        "label": "Facebook Help Centre: Facebook Page profile picture and cover photo dimensions",
+        "url": "https://www.facebook.com/help/125379114252045"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Why crop a cover instead of resizing it",
+      "paragraphs": [
+        "A cover is very wide: 851 × 315 is about 2.7 times wider than it is tall, so most photos lose a lot from the top and bottom. Cropping lets you choose which strip of the picture survives, instead of always taking the middle.",
+        "For several images with centred subjects, the Facebook cover resizer is quicker: it crops from the centre automatically and handles a batch. The cropper works on one image at a time."
+      ]
+    },
+    {
+      "h2": "Plan for how Facebook displays it",
+      "paragraphs": [
+        "Meta says the cover is shown at 16:9 on computers and 2.4:1 on phones and may be cropped for different screens, and the profile picture overlaps the cover by about 40 px on mobile, covering part of the left side. Treat the outer edges and the bottom left as background."
+      ]
+    },
+    {
+      "h2": "Output size and file size",
+      "paragraphs": [
+        "While the 851×315 ratio is selected, the crop is saved at exactly 851 × 315 px. JPG and WebP are saved at 95% quality, which can come out above Meta's fastest-loading target of 100 KB. If it does, use the 100 KB compressor afterwards. A PNG stays PNG, which Meta suggests for logos and text."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "Facebook Photo Cropper FAQs",
-    "q1": "What is the official size for Facebook posts?",
-    "a1": "The standard recommended dimensions are 1200x630 pixels, which matches the 1.9:1 aspect ratio.",
-    "q2": "Are my photos uploaded?",
-    "a2": "No. The tool processes your image client-side on your device's browser, keeping your data secure."
+    "h2": "Facebook cover cropper: common questions",
+    "items": [
+      {
+        "q": "What size does this cropper make?",
+        "a": "851 × 315 px, the size Meta's Help Centre gives for the fastest-loading Page cover (as an sRGB JPG under 100 KB)."
+      },
+      {
+        "q": "What is the minimum Facebook cover size?",
+        "a": "Meta says at least 400 px wide and 150 px tall."
+      },
+      {
+        "q": "Why is part of my cover hidden on mobile?",
+        "a": "On phones the cover is shown at 2.4:1 and the profile picture overlaps it by about 40 px, so parts of the edges and the bottom left can be hidden. Keep key content central."
+      },
+      {
+        "q": "Why is my crop blurry?",
+        "a": "If you frame a small area, its pixels are enlarged to 851 × 315. Frame a larger part of the photo or use a bigger original."
+      },
+      {
+        "q": "My crop is over 100 KB. Is that a problem?",
+        "a": "Facebook will still accept it; 100 KB is Meta's figure for the fastest loading. To get under it, run the file through the 100 KB compressor."
+      },
+      {
+        "q": "Can I crop several covers at once?",
+        "a": "Not with the cropper; it handles one image at a time. The Facebook cover resizer can process a batch with a centre crop."
+      },
+      {
+        "q": "Are my photos uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Resize: Facebook cover",
+        "href": "/resize/facebook-cover",
+        "text": "Batch, centre-cropped to 851 × 315"
+      },
+      {
+        "label": "Crop: Facebook link image",
+        "href": "/crop/facebook-link",
+        "text": "1200 × 630 px link preview"
+      },
+      {
+        "label": "Compress to 100 KB",
+        "href": "/compress/100kb",
+        "text": "For size-capped uploads"
+      },
+      {
+        "label": "Crop: YouTube thumbnail",
+        "href": "/crop/youtube-thumbnail",
+        "text": "1280 × 720 px, 16:9"
+      },
+      {
+        "label": "Crop: Instagram post",
+        "href": "/crop/instagram-post",
+        "text": "Square 1080 × 1080 px"
+      },
+      {
+        "label": "Crop: Pinterest Pin",
+        "href": "/crop/pinterest-pin",
+        "text": "1000 × 1500 px, 2:3"
+      },
+      {
+        "label": "Image cropper",
+        "href": "/crop",
+        "text": "Pick exactly what stays in the frame"
+      }
+    ]
   }
 }

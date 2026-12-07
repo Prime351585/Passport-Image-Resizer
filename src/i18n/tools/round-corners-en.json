@@ -1,20 +1,22 @@
 {
-  "meta_title": "Rounded Corners Image Tool | Free Image Corner Rounder",
-  "meta_description": "Add rounded corners to photos instantly. The easiest image corner rounder tool online. Export as PNG with transparent corners securely.",
-  "h1": "Rounded Corners Image Tool",
-  "subtitle": "Create smooth, perfectly rounded corners for your images. Ideal for app icons, profile pictures, and web graphics.",
+  "meta_title": "Round Image Corners Online: Transparent PNG | Resize-It",
+  "meta_description": "Add rounded corners to images, or make a circle from a square photo. Transparent PNG output, batch with ZIP. Runs in your browser: no upload, no watermark.",
+  "h1": "Round Corners of an Image",
+  "subtitle": "Give photos, screenshots and icons rounded corners, or turn a square photo into a circle. The corners come out transparent. Works on one image or a batch, right in your browser.",
   "tool_workspace": {
-    "h2": "Image Corner Rounder",
-    "description": "Upload an image and adjust the radius slider to create perfect rounded corners.",
+    "h2": "Round the corners of your images",
+    "description": "Add your images, set the corner radius, then click the apply button to download.",
     "features_list": [
-      "Customizable Corner Radius",
-      "Export as Transparent PNG",
-      "Zero Server Uploads (100% Privacy)"
+      "Corner radius from 0 to 100%",
+      "Transparent PNG output",
+      "Batch with ZIP download",
+      "Processed in your browser, never uploaded",
+      "No sign-up, no watermark"
     ]
   },
   "requirements": {
-    "h2": "How the corner radius works",
-    "intro": "The slider sets the corner radius as a percentage of half the image’s shorter side, so the same setting looks the same on small and large images.",
+    "h2": "Corner radius settings",
+    "intro": "The slider sets the corner radius as a percentage of half the image's shorter side, so the same setting looks the same on small and large images.",
     "rows": [
       {
         "label": "10–25%",
@@ -26,7 +28,7 @@
       },
       {
         "label": "100% on a square image",
-        "value": "A perfect circle, ideal for profile pictures and avatars."
+        "value": "A perfect circle, for profile pictures and avatars."
       },
       {
         "label": "100% on a rectangle",
@@ -37,9 +39,9 @@
         "value": "Always PNG, so the cut-away corners are transparent rather than white or black."
       }
     ],
-    "notes_h3": "Tips",
+    "notes_h3": "Good to know",
     "notes": [
-      "For a circular profile picture, crop the photo to a square first with the image cropper, then set the radius to 100%.",
+      "All four corners get the same radius.",
       "The output is PNG to keep the corners transparent. If you need a smaller file, convert it to WebP, which also keeps transparency.",
       "If you convert the result to JPG, the transparent corners turn white."
     ],
@@ -50,18 +52,81 @@
   "how_to": {
     "title": "How to round the corners of an image",
     "step1_title": "1. Add your images",
-    "step1_text": "Select or drag in one or more JPG, PNG or WebP files. Nothing is uploaded.",
-    "step2_title": "2. Set the radius",
-    "step2_text": "Move the slider to choose how rounded the corners are. 100% gives a circle on square images.",
+    "step1_text": "Select, drag in or paste one or more JPG, PNG or WebP files, up to 20 MB each. They are processed in your browser and never uploaded.",
+    "step2_title": "2. Set the corner radius",
+    "step2_text": "The slider starts at 25%. Move it up for rounder corners; 100% gives a circle on a square image.",
     "step3_title": "3. Apply and download",
-    "step3_text": "Click the apply button to download a PNG with transparent corners, or a ZIP for several images."
+    "step3_text": "Click the apply button. You get a PNG with transparent corners; several images download together as a ZIP."
   },
+  "sections": [
+    {
+      "h2": "Make a circular profile picture",
+      "paragraphs": [
+        "A circle needs a square image. Open the image cropper, choose the 1:1 ratio, place the square over the face and download. Then add the square image here and set the radius to 100%. The result is a round photo on a transparent background, ready for a website, email signature or presentation.",
+        "Most social networks crop profile photos into a circle themselves, so for those you only need the square crop. The round PNG is useful where nothing crops it for you."
+      ]
+    },
+    {
+      "h2": "Rounded corners for icons, cards and thumbnails",
+      "paragraphs": [
+        "Rounded corners soften screenshots in slides, make product images match a card layout, and give icons an app-like shape. Because the radius is a percentage of the shorter side, a batch of different sizes gets corners that look the same, which keeps a gallery consistent.",
+        "If you are building a web page, you can also round corners with the CSS border-radius property instead of editing the file. To match a setting from this tool, multiply half the shorter side by the percentage. The table shows a few examples."
+      ],
+      "table": {
+        "headers": [
+          "Image size",
+          "Slider",
+          "Corner radius in pixels"
+        ],
+        "rows": [
+          [
+            "1080 x 1080",
+            "25%",
+            "135 px"
+          ],
+          [
+            "1080 x 1080",
+            "100%",
+            "540 px (a circle; border-radius: 50%)"
+          ],
+          [
+            "1280 x 720",
+            "25%",
+            "90 px"
+          ],
+          [
+            "1280 x 720",
+            "50%",
+            "180 px"
+          ],
+          [
+            "400 x 400",
+            "50%",
+            "100 px"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "File size and format",
+      "list": [
+        "PNG is lossless, so a rounded photo is usually bigger than the JPG it came from.",
+        "To shrink it and keep the transparent corners, convert the PNG to WebP.",
+        "The width and height stay the same; only the corners are cleared.",
+        "Animated images are not supported: an animated file becomes a single still image."
+      ]
+    }
+  ],
   "faq": {
     "h2": "Rounded corners: common questions",
     "items": [
       {
         "q": "How do I make a circular profile picture?",
         "a": "Crop the image to a square (1:1) first, then set the radius to 100%. The result is a circle with a transparent background."
+      },
+      {
+        "q": "Can I round only one or two corners?",
+        "a": "No. All four corners are rounded by the same amount."
       },
       {
         "q": "Why is the output a PNG?",
@@ -72,8 +137,50 @@
         "a": "PNG is lossless. For a smaller file that keeps the transparent corners, convert the PNG to WebP."
       },
       {
+        "q": "Can I choose a background colour for the corners?",
+        "a": "Not directly; the corners are transparent. If you need white corners, convert the PNG to JPG, which fills transparent areas with white."
+      },
+      {
+        "q": "What CSS border-radius matches my setting?",
+        "a": "Take half of the image's shorter side and multiply it by the slider percentage. For a 1080 x 1080 image at 25%, that is 135 px."
+      },
+      {
+        "q": "Can I round the corners of an animated GIF?",
+        "a": "No. GIF files are not accepted, and animated WebP or PNG files become a single still image."
+      },
+      {
         "q": "Are my images uploaded?",
-        "a": "No. Everything runs in your browser."
+        "a": "No. Everything runs in your browser. No account, no watermark."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Crop image",
+        "href": "/crop",
+        "text": "Crop to a square before making a circle."
+      },
+      {
+        "label": "PNG to WebP",
+        "href": "/png-to-webp",
+        "text": "Shrink the PNG and keep the corners transparent."
+      },
+      {
+        "label": "Resize image",
+        "href": "/resize",
+        "text": "Set the pixel size first."
+      },
+      {
+        "label": "Round corners guide",
+        "href": "/blogs/round-corners-image-guide",
+        "text": "Step-by-step guide with examples."
+      },
+      {
+        "label": "Make an image square",
+        "href": "/resize/square",
+        "text": "Square without cutting anything off."
       }
     ]
   }

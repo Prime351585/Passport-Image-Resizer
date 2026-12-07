@@ -1,7 +1,7 @@
 {
   "target_kb": 100,
   "meta_title": "Compress Image to 100 KB Online, Free | Resize-It",
-  "meta_description": "Compress a JPG, PNG or WebP image to under 100 KB for forms, email and websites. Good quality, measured results, no upload, no sign-up.",
+  "meta_description": "Compress a JPG, PNG or WebP image to under 100 KB for forms, email and websites. Good quality, measured results, batch ZIP, no upload, no sign-up.",
   "h1": "Compress Image to 100 KB",
   "subtitle": "Bring a photo under 100 KB for an application form, an email attachment or a web page, while keeping it sharp. Processed in your browser, never uploaded.",
   "tool_workspace": {
@@ -16,7 +16,7 @@
   },
   "requirements": {
     "h2": "What fits in 100 KB",
-    "intro": "We compressed three 12-megapixel (3000 × 4000) phone photos to 100 KB with this tool:",
+    "intro": "We compressed three 12-megapixel (3000 × 4000) phone photos to 100 KB with this tool: Later we ran two photos from Wikimedia Commons through the same method in Chrome (the \"Second test\" rows).",
     "rows": [
       {
         "label": "Simple portrait",
@@ -29,6 +29,14 @@
       {
         "label": "Detailed landscape",
         "value": "628 × 838 px at 67% quality (98.3 KB)"
+      },
+      {
+        "label": "Second test: simple photo (3000 × 2000 px, cat on snow)",
+        "value": "1389 × 926 px at 64% quality (98.9 KB)"
+      },
+      {
+        "label": "Second test: detailed photo (3840 × 2579 px, forest river)",
+        "value": "904 × 607 px at 69% quality (98.1 KB)"
       }
     ],
     "notes_h3": "Getting a good result at 100 KB",
@@ -36,7 +44,7 @@
       "Typical result: about 630–1100 px wide, sharp on phones and laptops and fine for most web pages.",
       "For a website, consider WebP instead of JPEG: choose WebP as the output format for a smaller file at the same quality.",
       "Crop first. If the form wants a face or a signature, crop away everything else (use the image cropper): fewer pixels to store means more detail in the part that matters.",
-      "We count 1 KB as 1000 bytes, so a \"20 KB\" file from this page is at most 20,000 bytes. That is also under the limit for forms that count 1 KB as 1024 bytes.",
+      "We count 1 KB as 1000 bytes, so a \"100 KB\" file from this page is at most 100,000 bytes. That is also under the limit for forms that count 1 KB as 1024 bytes.",
       "PNG files are converted to JPEG (or to WebP if they have transparency), because PNG cannot be compressed this far without losing its format.",
       "If a form also asks for exact pixel dimensions (for example 200 × 230 px), resize to those dimensions first with the image resizer, then compress here."
     ],
@@ -75,8 +83,91 @@
         "a": "Yes. Add several and they download together as a ZIP, each one 100 KB or less."
       },
       {
+        "q": "My image is already under 100 KB. What happens?",
+        "a": "It is saved again at the highest quality that stays under 100 KB (up to 95%), so the new file can be a little larger than the original but will still be under the limit. If your file already fits, you can also upload it as it is."
+      },
+      {
+        "q": "Does 1 KB mean 1000 or 1024 bytes?",
+        "a": "Sites differ. We count 1 KB as 1000 bytes, so a 100 KB file from this page is at most 100,000 bytes. That is also under the limit for sites that count 1 KB as 1024 bytes (102,400 bytes)."
+      },
+      {
+        "q": "My form also has a minimum size. Can I set one?",
+        "a": "There is no minimum setting. Large photos usually come out just under 100 KB, so check the size shown after compressing. If a small image ends up below the minimum, resize it to larger pixel dimensions first, then compress again."
+      },
+      {
         "q": "Is my image uploaded?",
         "a": "No. Compression runs in your browser."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "h2": "How the tool gets a file under 100 KB",
+      "paragraphs": [
+        "First it tries your image at full size and looks for the highest JPEG or WebP quality (up to 95%) that stays under 100 KB. If even 60% quality is too big, it does not go lower: it makes the image smaller in pixels, step by step, until it fits, and shows you the new size.",
+        "We stop at 60% because below that, JPEG blocks and smudged edges become obvious. A slightly smaller image at decent quality usually looks better than a full-size one that is badly compressed."
+      ]
+    },
+    {
+      "h2": "Forms with a 100 KB limit",
+      "paragraphs": [
+        "Online application forms, job portals and exam sites often set a maximum file size like 100 KB for photos or signatures. The notice for each form usually also sets the pixel size, file type and sometimes a minimum size, and these rules change between years, so always check the current official notice.",
+        "If the notice gives both pixels and KB, do it in this order:"
+      ],
+      "list": [
+        "Crop to what the form asks for (a face, or just the signature) with the image cropper.",
+        "Resize to the exact pixel size with the image resizer.",
+        "Compress here to 100 KB. If the image already fits at good quality, its pixel size will not change."
+      ]
+    },
+    {
+      "h2": "Beyond forms: email and websites",
+      "paragraphs": [
+        "100 KB is also a sensible size for images in emails and on web pages: large enough to look sharp on a phone, small enough to load quickly. For web pages, choose WebP as the output format if your site supports it; it usually makes a smaller file at the same quality."
+      ]
+    }
+  ],
+  "related_tools": {
+    "h2": "Other sizes and tools",
+    "links": [
+      {
+        "label": "Compress to 10 KB",
+        "href": "/compress/10kb"
+      },
+      {
+        "label": "Compress to 20 KB",
+        "href": "/compress/20kb"
+      },
+      {
+        "label": "Compress to 30 KB",
+        "href": "/compress/30kb"
+      },
+      {
+        "label": "Compress to 50 KB",
+        "href": "/compress/50kb"
+      },
+      {
+        "label": "Compress to 200 KB",
+        "href": "/compress/200kb"
+      },
+      {
+        "label": "Compress to 500 KB",
+        "href": "/compress/500kb"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Any limit, or compress by quality"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Set exact pixel dimensions first"
+      },
+      {
+        "label": "Image cropper",
+        "href": "/crop",
+        "text": "Crop to the face or signature"
       }
     ]
   }

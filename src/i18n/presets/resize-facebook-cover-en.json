@@ -1,30 +1,172 @@
 {
-  "meta_title": "Free Facebook Image Resizer | Resize to 1200x630 px Online",
-  "meta_description": "Resize your images instantly to fit Facebook standard sizes. Change size to exact 1200x630 px (1.9:1) online. 100% private and secure.",
-  "h1": "Free Facebook Image Resizer",
-  "subtitle": "Scale your photos perfectly for Facebook. Resize to exact 1200x630 px (1.9:1) instantly with no quality loss.",
+  "meta_title": "Resize Image to Facebook Cover Size (851x315 px)",
+  "meta_description": "Resize a photo to 851 × 315 px, the cover size Meta says loads fastest, without stretching it. Batch resize with ZIP. Processed in your browser, not uploaded.",
+  "h1": "Resize Image to Facebook Cover Size",
+  "subtitle": "Make a cover photo at 851 × 315 px, the size Meta's Help Centre gives for the fastest-loading cover. Your image is processed in your browser and never uploaded.",
   "tool_workspace": {
-    "h2": "Interactive Facebook Resizing Studio",
-    "description": "Upload your file to resize to official Facebook specs. Processed locally in your browser.",
-    "spec_badge": "1200 x 630 px",
-    "spec_ratio": "Ratio: 1.9:1"
+    "h2": "Resize to 851 × 315 px",
+    "description": "Add one or more images. Each is cropped from the centre to the cover shape and scaled to 851 × 315 px.",
+    "spec_badge": "851 x 315 px",
+    "spec_ratio": "Ratio: 2.7:1",
+    "features_list": [
+      "Starts at 851 × 315 px with no stretching",
+      "Several images at once, downloaded as a ZIP",
+      "JPG, PNG and WebP up to 20 MB each",
+      "No upload, no sign-up, no watermark"
+    ]
   },
   "how_to": {
-    "title": "How to Resize for Facebook Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select your JPG, PNG, or WebP. The file loads in client-side memory instantly.",
-    "step2_title": "2. Select Preset size",
-    "step2_text": "The width and height fields lock automatically to 1200x630 px.",
-    "step3_title": "3. Fit or Stretch Option",
-    "step3_text": "Choose whether to stretch the image to fit, pad the background, or crop the edges.",
-    "step4_title": "4. Download Resized Image",
-    "step4_text": "Click 'Resize' and download your perfectly scaled Facebook file."
+    "title": "How to resize an image for a Facebook cover",
+    "step1_title": "1. Add your image",
+    "step1_text": "Select or drag in a JPG, PNG or WebP. It opens in your browser; nothing is uploaded.",
+    "step2_title": "2. Check the size",
+    "step2_text": "Width and height are already set to 851 × 315 px, and the method is Fill, so the picture is never stretched.",
+    "step3_title": "3. Choose how to fit it",
+    "step3_text": "Keep Fill to crop the top and bottom from the centre, or pick Fit to keep the whole picture with white bars.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the cover. Check the file size; if it is over 100 KB, the 100 KB compressor can bring it down."
   },
+  "requirements": {
+    "h2": "Facebook cover photo requirements",
+    "intro": "What Meta's Help Centre says about Facebook Page cover photos, next to what this page produces.",
+    "rows": [
+      {
+        "label": "Fastest-loading size",
+        "value": "851 × 315 px, as an sRGB JPG under 100 KB"
+      },
+      {
+        "label": "Minimum size",
+        "value": "400 × 150 px"
+      },
+      {
+        "label": "On a computer",
+        "value": "Left-aligned, full bleed, 16:9 aspect ratio"
+      },
+      {
+        "label": "On a phone",
+        "value": "Left-aligned, full bleed, 2.4:1 aspect ratio"
+      },
+      {
+        "label": "Profile picture overlap",
+        "value": "About 40 px on mobile; the left side of the cover is partly covered"
+      },
+      {
+        "label": "Logos and text",
+        "value": "A PNG file may give a better result"
+      },
+      {
+        "label": "This page makes",
+        "value": "851 × 315 px"
+      }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "Meta says the cover may be cropped and resized to fit different screens, so keep faces and text near the centre and away from the bottom left, where the profile picture sits.",
+      "The figures come from Meta's article about Facebook Page covers. We did not find a separate pixel size for personal profile covers in the Help Centre.",
+      "Meta does not give a maximum size. If you want a sharper file with the same shape, enter 1702 × 630 (twice 851 × 315), as long as your source is at least that big."
+    ],
+    "sources_label": "Source:",
+    "sources": [
+      {
+        "label": "Facebook Help Centre: Facebook Page profile picture and cover photo dimensions",
+        "url": "https://www.facebook.com/help/125379114252045"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Why 851 × 315 px",
+      "paragraphs": [
+        "Meta's Help Centre says a Facebook Page cover loads fastest as an sRGB JPG that is 851 px wide, 315 px tall and under 100 KB, and that it must be at least 400 × 150 px. This page uses that 851 × 315 size."
+      ]
+    },
+    {
+      "h2": "Keeping the important part visible",
+      "paragraphs": [
+        "Meta says the cover is shown at a 16:9 ratio on computers and 2.4:1 on phones, and may be cropped and resized for different screens. The profile picture also covers part of the left side, overlapping the cover by about 40 px on mobile.",
+        "In practice: keep faces, logos and text near the centre and leave the edges and the bottom-left corner for background. If the subject is off-centre in your photo, use the Facebook cover cropper to choose the area yourself."
+      ]
+    },
+    {
+      "h2": "Getting under 100 KB",
+      "paragraphs": [
+        "The resizer saves JPG and WebP at 92% quality, which can land a little above or below 100 KB at 851 × 315 depending on the photo. If the download is over 100 KB, open the 100 KB compressor: it keeps the pixel size when it can reach the limit at 60% quality or better, and tells you if it also had to make the image smaller.",
+        "For a cover made mostly of a logo or text, Meta suggests PNG may look better. The resizer keeps a PNG as PNG."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "Facebook Photo Resizer FAQs",
-    "q1": "Will my resized image stretch or distort?",
-    "a1": "No. By using standard aspect ratios and padding options, the resizer keeps your photos perfectly proportioned.",
-    "q2": "Are my images secure?",
-    "a2": "Yes. No files are uploaded to external servers. All operations happen in JavaScript on your device's browser."
+    "h2": "Facebook cover resizer: common questions",
+    "items": [
+      {
+        "q": "What size is a Facebook cover photo?",
+        "a": "Meta's Help Centre says a Page cover loads fastest at 851 × 315 px as an sRGB JPG under 100 KB, and must be at least 400 × 150 px. This page resizes to 851 × 315 px."
+      },
+      {
+        "q": "Is 1200 × 630 the Facebook cover size?",
+        "a": "No. 1200 × 630 is a common size for link preview images. Meta's cover photo article gives 851 × 315 px."
+      },
+      {
+        "q": "Why does my cover look cropped on my phone?",
+        "a": "Meta shows covers at a 2.4:1 ratio on phones and 16:9 on computers, and may crop them for different screens. Keep important content near the centre."
+      },
+      {
+        "q": "Why is my cover photo blurry?",
+        "a": "The most common cause is a source smaller than the cover, which has to be enlarged. Start from a photo at least 851 px wide. For logos and text, try a PNG, which Meta says may give a better result."
+      },
+      {
+        "q": "Does this work for a personal profile cover?",
+        "a": "Meta's article covers Facebook Page covers. We did not find a separate pixel size for personal profiles in the Help Centre, so 851 × 315 is a reasonable starting point; check how it looks after uploading."
+      },
+      {
+        "q": "Can I resize several images at once?",
+        "a": "Yes. Add several images and download them together as a ZIP file."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Crop: Facebook cover",
+        "href": "/crop/facebook-cover",
+        "text": "Choose the cover area yourself"
+      },
+      {
+        "label": "Resize: Facebook link image",
+        "href": "/resize/facebook-link",
+        "text": "1200 × 630 px link preview"
+      },
+      {
+        "label": "Compress to 100 KB",
+        "href": "/compress/100kb",
+        "text": "For size-capped uploads"
+      },
+      {
+        "label": "Resize: YouTube thumbnail",
+        "href": "/resize/youtube-thumbnail",
+        "text": "1280 × 720 px, 16:9"
+      },
+      {
+        "label": "Resize: Instagram post",
+        "href": "/resize/instagram-post",
+        "text": "1080 × 1080 px square"
+      },
+      {
+        "label": "Resize: Pinterest Pin",
+        "href": "/resize/pinterest-pin",
+        "text": "1000 × 1500 px, 2:3"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Any size in px, %, cm, mm or inches"
+      }
+    ]
   }
 }

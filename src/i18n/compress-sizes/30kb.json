@@ -1,0 +1,160 @@
+{
+  "target_kb": 30,
+  "meta_title": "Compress Image to 30 KB Online, Free | Resize-It",
+  "meta_description": "Compress a photo or signature to under 30 KB for application forms. Quality stays at 60% or better; pixels shrink only if needed. Free, nothing is uploaded.",
+  "h1": "Compress Image to 30 KB",
+  "subtitle": "Bring a photo or signature under 30 KB for an online form. Everything runs in your browser, so your files never leave your device.",
+  "tool_workspace": {
+    "h2": "Compress to 30 KB",
+    "description": "Add one or more images; each is compressed to 30 KB or less.",
+    "features_list": [
+      "Preset to 30 KB",
+      "Quality kept at 60% or better",
+      "JPG, PNG and WebP input",
+      "No uploads, no sign-up"
+    ]
+  },
+  "requirements": {
+    "h2": "What fits in 30 KB",
+    "intro": "We compressed two photos from Wikimedia Commons to 30 KB with the same method this tool uses (Chrome, JPEG output):",
+    "rows": [
+      {
+        "label": "Simple photo (3000 × 2000 px, cat on snow)",
+        "value": "704 × 469 px at 61% quality (29.7 KB)"
+      },
+      {
+        "label": "Detailed photo (3840 × 2579 px, forest river)",
+        "value": "488 × 328 px at 68% quality (29.7 KB)"
+      }
+    ],
+    "notes_h3": "Getting a good result at 30 KB",
+    "notes": [
+      "In our tests whole photos came out about 490–700 px wide: clear enough for an ID-style photo on a form, too small to print.",
+      "Crop to the face first. Fewer pixels to store means more detail where it matters.",
+      "Plain backgrounds compress better than busy ones, so a face against a light wall keeps more detail.",
+      "We count 1 KB as 1000 bytes, so the file is at most 30,000 bytes, which also fits forms that count 1 KB as 1024 bytes."
+    ],
+    "sources_label": "",
+    "sources": [],
+    "checked": ""
+  },
+  "how_to": {
+    "title": "How to compress an image to 30 KB",
+    "step1_title": "1. Add your image",
+    "step1_text": "Select or drag in a JPG, PNG or WebP image (or several). It is processed in your browser and never uploaded.",
+    "step2_title": "2. Check the limit",
+    "step2_text": "\"To a file size\" is already selected with 30 KB. Change the number if you need a different limit.",
+    "step3_title": "3. Compress",
+    "step3_text": "Click Compress Image. The tool finds the best quality that fits; if needed it also makes the image smaller in pixels and tells you the new size.",
+    "step4_title": "4. Upload the result",
+    "step4_text": "The file downloads automatically and is 30 KB or less, whether the site counts 1 KB as 1000 or 1024 bytes. Several images download as a ZIP."
+  },
+  "sections": [
+    {
+      "h2": "How the tool gets a file under 30 KB",
+      "paragraphs": [
+        "First it tries your image at full size and looks for the highest JPEG or WebP quality (up to 95%) that stays under 30 KB. If even 60% quality is too big, it does not go lower: it makes the image smaller in pixels, step by step, until it fits, and shows you the new size.",
+        "We stop at 60% because below that, JPEG blocks and smudged edges become obvious. A slightly smaller image at decent quality usually looks better than a full-size one that is badly compressed."
+      ]
+    },
+    {
+      "h2": "Forms with a 30 KB limit",
+      "paragraphs": [
+        "Online application forms, job portals and exam sites often set a maximum file size like 30 KB for photos or signatures. The notice for each form usually also sets the pixel size, file type and sometimes a minimum size, and these rules change between years, so always check the current official notice.",
+        "If the notice gives both pixels and KB, do it in this order:"
+      ],
+      "list": [
+        "Crop to what the form asks for (a face, or just the signature) with the image cropper.",
+        "Resize to the exact pixel size with the image resizer.",
+        "Compress here to 30 KB. If the image already fits at good quality, its pixel size will not change."
+      ]
+    },
+    {
+      "h2": "Between 20 KB and 50 KB",
+      "paragraphs": [
+        "30 KB sits between the two most common small limits. If your form says \"up to 50 KB\", use the 50 KB page for a sharper result; if it says \"under 20 KB\", use the 20 KB page. Aim for the limit the form states, not a smaller one."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Compress to 30 KB: common questions",
+    "items": [
+      {
+        "q": "How do I compress a photo to 30 KB?",
+        "a": "Add it on this page and click Compress Image. The limit is already 30 KB; the tool lowers quality and, if needed, pixel size until the file fits."
+      },
+      {
+        "q": "Why did my photo get smaller in pixels?",
+        "a": "A 30 KB JPEG holds only a few hundred thousand pixels at decent quality. Rather than going below 60% quality, the tool reduces the pixel size and tells you the new dimensions."
+      },
+      {
+        "q": "My image is already under 30 KB. What happens?",
+        "a": "It is saved again at the highest quality that stays under 30 KB (up to 95%), so the new file can be a little larger than the original but will still be under the limit. If your file already fits, you can also upload it as it is."
+      },
+      {
+        "q": "Does 1 KB mean 1000 or 1024 bytes?",
+        "a": "Sites differ. We count 1 KB as 1000 bytes, so a 30 KB file from this page is at most 30,000 bytes. That is also under the limit for sites that count 1 KB as 1024 bytes (30,720 bytes)."
+      },
+      {
+        "q": "Why did my PNG become a JPEG?",
+        "a": "A PNG cannot be compressed to a set size without changing format, so with the Auto output the tool saves a JPEG, or a WebP if the PNG has transparency. You can pick JPEG or WebP yourself under output format."
+      },
+      {
+        "q": "Can I compress several images to 30 KB at once?",
+        "a": "Yes. Add them all; each one is compressed to the limit and they download together as a ZIP file."
+      },
+      {
+        "q": "My form also has a minimum size. Can I set one?",
+        "a": "There is no minimum setting. Large photos usually come out just under 30 KB, so check the size shown after compressing. If a small image ends up below the minimum, resize it to larger pixel dimensions first, then compress again."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. Compression happens in your browser on your own device. The image is never sent to our server."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Other sizes and tools",
+    "links": [
+      {
+        "label": "Compress to 10 KB",
+        "href": "/compress/10kb"
+      },
+      {
+        "label": "Compress to 20 KB",
+        "href": "/compress/20kb"
+      },
+      {
+        "label": "Compress to 50 KB",
+        "href": "/compress/50kb"
+      },
+      {
+        "label": "Compress to 100 KB",
+        "href": "/compress/100kb"
+      },
+      {
+        "label": "Compress to 200 KB",
+        "href": "/compress/200kb"
+      },
+      {
+        "label": "Compress to 500 KB",
+        "href": "/compress/500kb"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Any limit, or compress by quality"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Set exact pixel dimensions first"
+      },
+      {
+        "label": "Image cropper",
+        "href": "/crop",
+        "text": "Crop to the face or signature"
+      }
+    ]
+  }
+}

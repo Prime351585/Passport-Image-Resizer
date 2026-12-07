@@ -1,47 +1,33 @@
 {
-  "meta_title": "Image Saturation Tool | Enhance & Saturate Photos Free",
-  "meta_description": "Boost image saturation online instantly. Make colors pop and enhance dull photos securely in your browser with our free saturation tool.",
-  "h1": "Image Saturation Tool",
-  "subtitle": "Bring your photos to life by boosting their colors. Adjust the image saturation intensity to make colors pop instantly.",
+  "meta_title": "Saturate Image Online: Boost or Remove Colour | Resize-It",
+  "meta_description": "Make colours richer, softer or black and white with one saturation slider from 0 to 300%. Batch with ZIP. Runs in your browser, no upload and no watermark.",
+  "h1": "Change Image Saturation Online",
+  "subtitle": "Saturate a photo to make colours pop, tone them down for a muted look, or remove colour completely for black and white. Works on one image or a batch, right in your browser.",
   "tool_workspace": {
-    "h2": "Interactive Saturation Editor",
-    "description": "Upload your images and slide the saturation bar to enhance colors.",
+    "h2": "Saturate your images",
+    "description": "Add your images, set the saturation, then click the apply button to download.",
     "features_list": [
-      "Custom Saturation Slider",
-      "Batch Image Processing",
-      "Zero Server Uploads (100% Privacy)"
+      "Saturation from 0% (black and white) to 300%",
+      "Batch editing with ZIP download",
+      "Keeps the original format",
+      "Processed in your browser, never uploaded",
+      "No sign-up, no watermark"
     ]
   },
   "requirements": {
-    "h2": "What the saturation slider does",
+    "h2": "Saturation settings",
     "intro": "Saturation is how intense the colours are. The slider uses the same formula as the CSS saturate() filter, so 100% leaves colours unchanged.",
     "rows": [
-      {
-        "label": "0%",
-        "value": "Black and white: all colour is removed while brightness is kept."
-      },
-      {
-        "label": "50%",
-        "value": "Muted, faded colours, often used for a vintage or calm look."
-      },
-      {
-        "label": "100%",
-        "value": "No change."
-      },
-      {
-        "label": "150–200%",
-        "value": "Richer, more vivid colours. 200% is the starting value."
-      },
-      {
-        "label": "Above 200%",
-        "value": "Very strong colours. Skin tones can turn orange and bright colours can lose detail."
-      }
+      { "label": "0%", "value": "Black and white: all colour is removed while brightness is kept." },
+      { "label": "50%", "value": "Muted, faded colours, often used for a vintage or calm look." },
+      { "label": "100%", "value": "No change." },
+      { "label": "150–200%", "value": "Richer, more vivid colours. 200% is the starting value." },
+      { "label": "Above 200%", "value": "Very strong colours. Skin tones can turn orange and bright colours can lose detail." }
     ],
     "notes_h3": "Tips",
     "notes": [
       "For portraits, stay around 110–130% so skin looks natural.",
       "Landscapes, food and product photos usually handle stronger settings well.",
-      "To make a photo black and white, set the slider to 0%.",
       "Your file keeps its format: a JPG stays a JPG (saved at 92% quality), a PNG or WebP keeps its transparency."
     ],
     "sources_label": "",
@@ -51,15 +37,49 @@
   "how_to": {
     "title": "How to change the saturation of an image",
     "step1_title": "1. Add your images",
-    "step1_text": "Select or drag in one or more JPG, PNG or WebP files. They stay on your device.",
+    "step1_text": "Select, drag in or paste one or more JPG, PNG or WebP files, up to 20 MB each. They are processed in your browser and never uploaded.",
     "step2_title": "2. Set the saturation",
-    "step2_text": "Move the slider: 0% for black and white, above 100% for more vivid colours.",
+    "step2_text": "The slider starts at 200%. Move it up for stronger colour, down for softer colour, or to 0% for black and white.",
     "step3_title": "3. Apply and download",
-    "step3_text": "Click the apply button. One image downloads directly; several download as a ZIP."
+    "step3_text": "Click the apply button. One image downloads directly; several download together as a ZIP."
   },
+  "sections": [
+    {
+      "h2": "Increase saturation",
+      "paragraphs": [
+        "Raising saturation makes every colour more intense while light and dark stay where they are. It helps photos that look flat or grey, such as pictures taken on an overcast day or through a window. Food, flowers, landscapes and product shots usually look good with a clear boost.",
+        "Go easy on people. Skin is already a warm colour, so strong saturation pushes it towards orange. If a photo has both people and scenery, pick a setting that keeps the skin natural."
+      ]
+    },
+    {
+      "h2": "Desaturate or make black and white",
+      "paragraphs": [
+        "Move the slider below 100% to soften colours. Around 50% to 80% gives a calm, faded look that suits vintage styles and backgrounds behind text. At 0% all colour is removed and you get a black-and-white image. Brightness is kept, so the picture keeps its light and shade.",
+        "The black-and-white result is still saved as a colour file in its original format. It just contains only greys."
+      ]
+    },
+    {
+      "h2": "Saturation vs vibrance",
+      "paragraphs": [
+        "Many photo apps have two colour sliders. Saturation boosts all colours by the same amount. Vibrance boosts dull colours more than colours that are already strong, and usually protects skin tones. This tool offers plain saturation only."
+      ],
+      "table": {
+        "headers": ["Setting", "Effect", "In this tool?"],
+        "rows": [
+          ["Saturation", "Same boost or cut for every colour", "Yes, 0 to 300%"],
+          ["Vibrance", "Bigger boost for muted colours, gentle on skin", "No"],
+          ["Warmth or tint", "Shifts the colour balance", "No"]
+        ]
+      }
+    }
+  ],
   "faq": {
     "h2": "Saturation: common questions",
     "items": [
+      {
+        "q": "What is saturation?",
+        "a": "Saturation is how strong or pure a colour is. High saturation gives vivid colours; low saturation gives greyish, muted colours; zero gives black and white."
+      },
       {
         "q": "How do I make a photo black and white?",
         "a": "Set the saturation slider to 0%. Colour is removed and the light and dark areas stay the same."
@@ -69,13 +89,35 @@
         "a": "Skin tones are already warm, so high saturation exaggerates them. Use a lower setting such as 110–130% for portraits."
       },
       {
+        "q": "Does changing saturation affect brightness?",
+        "a": "The formula is designed to keep overall brightness about the same. Very high settings can still make some bright colours lose detail."
+      },
+      {
+        "q": "Is there a watermark?",
+        "a": "No. The tool is free, needs no account and adds nothing to your image."
+      },
+      {
+        "q": "Can I preview the result?",
+        "a": "Not yet. The effect is applied when you click the button. Try one image first, then process the rest with the setting you like."
+      },
+      {
         "q": "Can I edit several photos at once?",
         "a": "Yes. All selected images get the same setting and download together as a ZIP."
       },
       {
         "q": "Are my images uploaded?",
-        "a": "No. Processing happens in your browser."
+        "a": "No. Processing happens in your browser on your device."
       }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      { "label": "Lighten a photo", "href": "/lighten", "text": "Brighten or darken an image." },
+      { "label": "Invert colours", "href": "/invert", "text": "Make a photo negative." },
+      { "label": "Crop image", "href": "/crop", "text": "Frame the picture first." },
+      { "label": "Resize image", "href": "/resize", "text": "Change the pixel size." },
+      { "label": "Compress image", "href": "/compress", "text": "Make the result smaller in KB." }
     ]
   }
 }

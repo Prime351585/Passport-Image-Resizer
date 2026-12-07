@@ -1,53 +1,130 @@
 {
-  "meta_title": "Offizieller Deutschland Passport Photo Size Maker (35x45 mm) | 2026",
-  "meta_description": "Erstellen Sie online ein 100 % konformes Pass- oder Visa-Foto gemäß Deutschland. Genaue Abmessungen von 35 x 45 mm (1,38 x 1,77 Zoll), erforderlicher Hintergrund von Hellgrau mm. Schnelles, privates browserseitiges Tool.",
-  "h1": "Offizieller Deutschland Passfoto-Größen- und Anforderungsleitfaden",
-  "subtitle": "Ändern Sie die Größe, schneiden und kompilieren Sie ein leistungsfähiges Raster, das den offiziellen biometrischen Deutschland-Passsstandards entspricht.",
+  "meta_title": "German Passport Photo Rules (35 × 45 mm) | Resize-It",
+  "meta_description": "In Germany, printed passport photos are no longer accepted since May 2025. German missions abroad still ask for 35 × 45 mm prints. See the official rules here.",
+  "h1": "German Passport Photo: Size and Rules",
+  "subtitle": "Applying in Germany? Since 1 May 2025 your photo must be taken digitally at the authority or sent by a photographer, so a home-made print won't be accepted. Applying at a German embassy or consulate abroad? Missions still ask for printed 35 × 45 mm biometric photos.",
   "tool_workspace": {
-    "h2": "Interaktives biometrisches Zuschneidewerkzeug Deutschland",
-    "description": "Laden Sie Ihre Datei hoch, um sie an das eingebaute Raster mit den Abmessungen Deutschland anzupassen. Es werden keine Bilder an den Server gesendet; Die gesamte Canvas-Verarbeitung erfolgt lokal in JavaScript.",
-    "spec_badge_mm": "35 x 45 mm",
-    "spec_badge_in": "1,38 x 1,77 Zoll",
-    "spec_background": "Erforderlicher Hintergrund: Hellgrau"
+    "h2": "German Passport Photo Tool (for applications abroad)",
+    "description": "Use this only if your German embassy or consulate asks you to bring printed photos. It crops to 35 × 45 mm. For applications in Germany, printed photos are not accepted. Everything is processed in your browser; nothing is uploaded to a server.",
+    "spec_badge_mm": "35 × 45 mm",
+    "spec_badge_in": "1.38 × 1.77 in",
+    "spec_background": "Background: neutral and light"
   },
-  "biometric_details": {
-    "h2": "Offizielle biometrische Proportionen für Deutschland",
-    "head_size_label": "Kopfhöhenverhältnis",
-    "head_size_text": "Der Abstand von der Unterseite Ihres Kinns bis zur Haarspitze muss etwa 75 % der vertikalen Rahmenhöhe einnehmen.",
-    "eye_height_label": "Augenausrichtungslinie",
-    "eye_height_text": "Ihre Augen müssen vertikal innerhalb der Zielausrichtungsrahmengrenzen zentriert sein."
+  "requirements": {
+    "h2": "German Passport Photo Requirements",
+    "notes_h3": "Before you apply",
+    "rows": [
+      {
+        "label": "Applying in Germany",
+        "value": "Paper photos are not accepted since 1 May 2025. The photo is taken digitally at the ID authority, or a photographer uploads it to a secure cloud and gives you a printed data matrix code for the authority."
+      },
+      {
+        "label": "Applying abroad (German missions)",
+        "value": "Missions ask for printed biometric photos; check your embassy or consulate's own page"
+      },
+      {
+        "label": "Photo size (missions abroad)",
+        "value": "35 mm wide × 45 mm high"
+      },
+      {
+        "label": "Face height, chin to hairline",
+        "value": "32–36 mm for adults and children aged 10 and over; 22–36 mm for children aged 6 to 9"
+      },
+      {
+        "label": "Children up to age 5",
+        "value": "No assessment of biometric suitability, but the face must still be frontal, eyes open, sharp and with good contrast"
+      },
+      {
+        "label": "Age of photo",
+        "value": "No older than 6 months"
+      },
+      {
+        "label": "Background",
+        "value": "Neutral and light; no other person (or a parent's hands) visible"
+      },
+      {
+        "label": "Pose and expression",
+        "value": "Full frontal view, looking straight into the camera, neutral expression, no smile"
+      },
+      {
+        "label": "Glasses",
+        "value": "No reflections from glasses, sunglasses or tinted glasses"
+      },
+      {
+        "label": "Fingerprints and appearance",
+        "value": "You must attend the appointment in person; your fingerprints are taken there"
+      }
+    ],
+    "notes": [
+      "Germany: ask your local ID authority whether it can take the photo on site, or use a photographer who can send it digitally. Keep the printed data matrix code for your appointment.",
+      "Abroad: photos taken to Dutch or other local passport standards may not meet the German face-height rules.",
+      "The German Consulate General in Amsterdam asks you not to cut the photos yourself; other missions may have their own instructions.",
+      "If you print the PDF sheet, print it at 100% scale (not \"fit to page\") so each photo is exactly 35 × 45 mm."
+    ],
+    "sources_label": "Official sources:",
+    "sources": [
+      {
+        "label": "Federal Ministry of the Interior (Personalausweisportal): Passport photo for identification documents",
+        "url": "https://www.personalausweisportal.de/SharedDocs/faqs/Webs/PA/EN/Servicebox/3_paper_passport_photo.html"
+      },
+      {
+        "label": "German missions in the Netherlands: FAQs on passports and ID cards (photo size, face height)",
+        "url": "https://niederlande.diplo.de/nl-nl/service/reisepaesse/2766890-2766890"
+      },
+      {
+        "label": "German missions in India: Passports and ID cards (photos, validity, fingerprints)",
+        "url": "https://india.diplo.de/in-en/service/2773642-2773642"
+      },
+      {
+        "label": "German Embassy Dublin: Passport photos",
+        "url": "https://dublin.diplo.de/ie-en/2380534-2380534"
+      }
+    ],
+    "checked": "Checked against these sources in December 2026. Rules can change, so confirm on the official page before you apply."
   },
   "how_to": {
-    "title": "So erstellen und drucken Sie ein Deutschland-Passfoto",
-    "step1_title": "1. Deutschland Voreinstellungen initialisieren",
-    "step1_text": "Das Zuschneidefenster skaliert automatisch auf die exakte Regelgröße 35x45 mm.",
-    "step2_title": "2. Lokaler Bild-Upload",
-    "step2_text": "Wählen Sie Ihr Quellfoto aus. Es bleibt vollständig im Ausführungsspeicher des Browsers gesichert.",
-    "step3_title": "3. Ausrichtung mit biometrischen Überlagerungen",
-    "step3_text": "Skalieren und verschieben Sie Ihr Bild, bis Ihr Gesicht mit den durchscheinenden Kopf- und Augenausrichtungsschichten übereinstimmt.",
-    "step4_title": "4. Raster generieren und speichern",
-    "step4_text": "Laden Sie eine einzelne optimierte Bilddatei oder ein vorab ausgerichtetes, geeignetes Vorlagenblatt für standardmäßige 4x6-Zoll-Fotodrucklayouts herunter."
+    "title": "How to Make a German Passport Photo for a Mission Abroad",
+    "step1_title": "1. Check your mission's rules",
+    "step1_text": "Read the passport page of the German embassy or consulate where you will apply. If you apply in Germany, skip this tool: the photo must be digital.",
+    "step2_title": "2. Take and upload the photo",
+    "step2_text": "Use a neutral, light background, face the camera and keep a neutral expression. Choose your photo here; it is processed in your browser and never uploaded.",
+    "step3_title": "3. Crop to 35 × 45 mm",
+    "step3_text": "Move and zoom the frame so your face measures 32–36 mm from chin to hairline (22–36 mm for children aged 6 to 9).",
+    "step4_title": "4. Download and print",
+    "step4_text": "Download the PDF sheet and print it at actual size (100%, not \"fit to page\") on high-quality paper at 600 dpi or more, as the German Embassy in Dublin asks."
   },
   "faq": {
-    "h2": "Häufig gestellte Fragen zu Deutschland Fotos",
-    "q1": "Was ist die offizielle Hintergrundfarbenregel für Deutschland?",
-    "a1": "Die Regierung verlangt einen soliden, einheitlichen Hellgrau-Hintergrund ohne vorhandene Schatten, Objekte oder Texturen.",
-    "q2": "Kann ich auf meinem Deutschland-Dokumentenfoto eine Brille oder Kopfbedeckung tragen?",
-    "a2": "Brillen müssen abgenommen werden, es sei denn, dies ist medizinisch unbedingt erforderlich (keine Blendung, Tönung oder dicke Rahmen). Religiöse Kopfbedeckungen sind erlaubt, sofern sie das gesamte Gesichtsoval vom Kinn bis zur Stirn freigeben.",
-    "q3": "Wie drucke ich meine generierte digitale Deutschland-Datei aus?",
-    "a3": "Laden Sie unsere zusammengestellte Option für druckbare Blätter herunter, speichern Sie sie auf einem USB-Stick und drucken Sie sie an einem lokalen Digitalfoto-Kiosk mit hochwertigen 4x6-Fotopapier-Standardeinstellungen aus."
-  },
-  "cross_link_footer": {
-    "title": "Verwandte Dokumentformate",
-    "text": "Benötigen Sie eine alternative Größe? Sehen Sie sich die Anforderungen für die Abmessungen des Deutschland-Visums an oder suchen Sie nach alternativen globalen Standarddokumentationsformaten."
+    "h2": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Can I still use a printed photo for a German passport?",
+        "a": "Not if you apply in Germany. Paper photos have not been accepted for identity documents since 1 May 2025. The photo must be taken at the authority or sent digitally by a photographer. German missions abroad still ask for printed biometric photos."
+      },
+      {
+        "q": "How does the digital photo reach the authority?",
+        "a": "The photographer uploads it to a secure cloud and gives you a printed data matrix code. The authority uses the code to download your photo. Without the code, the authority cannot find it."
+      },
+      {
+        "q": "What size is a German passport photo abroad?",
+        "a": "German missions ask for a 35 × 45 mm biometric photo, no older than 6 months, with a face height of 32–36 mm for adults and children aged 10 and over."
+      },
+      {
+        "q": "Can I use my Dutch passport photo?",
+        "a": "No. The German missions in the Netherlands say Dutch passport photos are not suitable because the face-height rules differ."
+      },
+      {
+        "q": "How long is a German passport valid?",
+        "a": "10 years if you are 24 or older when you apply, and 6 years if you are younger than 24."
+      }
+    ]
   },
   "country_code": "DE",
-  "inLanguage": "de",
+  "inLanguage": "en",
   "raw_dimensions": {
     "width_mm": 35,
     "height_mm": 45,
     "width_in": 1.38,
     "height_in": 1.77,
-    "background": "Light Grey"
+    "background": "Neutral and light"
   }
 }

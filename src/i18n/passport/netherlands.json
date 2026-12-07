@@ -1,45 +1,118 @@
 {
-  "meta_title": "Official Netherlands Passport Photo Size Maker (35x45 mm) | 2026",
-  "meta_description": "Create a 100% compliant Netherlands passport or visa photo online. Exact 35x45 mm (1.38x1.77 in) dimensions, required Light Grey, Light Blue, or White background. Fast, private browser-side tool.",
-  "h1": "Official Netherlands Passport Photo Size & Requirements Guide",
-  "subtitle": "Resize, crop, and compile a printable grid matching official Netherlands biometric passport standards.",
+  "meta_title": "Dutch Passport Photo Size (35 × 45 mm) & Requirements | Resize-It",
+  "meta_description": "A Dutch passport photo is 35 × 45 mm, face 26–30 mm chin to crown, on a plain light grey, light blue or white background, under 6 months old. Check the official rules and crop yours.",
+  "h1": "Dutch Passport Photo Size and Requirements",
+  "subtitle": "Crop your photo to 35 × 45 mm for a Netherlands passport or ID card, following the Dutch government's photo rules.",
   "tool_workspace": {
-    "h2": "Interactive Netherlands Biometric Cropping Tool",
-    "description": "Upload your file to align with the built-in Netherlands dimensions grid. No images are sent to servers; all canvas processing happens locally in JavaScript.",
-    "spec_badge_mm": "35 x 45 mm",
-    "spec_badge_in": "1.38 x 1.77 in",
-    "spec_background": "Required Backdrop: Light Grey, Light Blue, or White"
+    "h2": "Dutch Passport Photo Tool",
+    "description": "Upload a photo to crop it to the official size. Everything is processed in your browser; nothing is uploaded to a server.",
+    "spec_badge_mm": "35 × 45 mm",
+    "spec_badge_in": "1.38 × 1.77 in",
+    "spec_background": "Background: light grey, light blue or white"
   },
-  "biometric_details": {
-    "h2": "Official Biometric Proportions for Netherlands",
-    "head_size_label": "Head Height Ratio",
-    "head_size_text": "The distance from the bottom of your chin to the top of your hair must occupy approximately 75% of the vertical frame height.",
-    "eye_height_label": "Eye Alignment Line",
-    "eye_height_text": "Your eyes must be centered vertically within the target alignment frame bounds."
+  "requirements": {
+    "h2": "Dutch Passport and ID Card Photo Requirements",
+    "notes_h3": "Before you apply",
+    "rows": [
+      {
+        "label": "Photo size",
+        "value": "35 mm wide × 45 mm high"
+      },
+      {
+        "label": "Face length (chin to crown)",
+        "value": "26–30 mm from age 11; 19–30 mm under 11"
+      },
+      {
+        "label": "Face width",
+        "value": "16–20 mm, not counting the ears"
+      },
+      {
+        "label": "Background",
+        "value": "Light grey, light blue or white; plain, one colour and one shade, contrasting with your head"
+      },
+      {
+        "label": "Age of photo",
+        "value": "No more than 6 months old on the day you apply"
+      },
+      {
+        "label": "Quality",
+        "value": "In colour, sharp, unaltered by software, not a copy; printed on high-quality smooth photo paper at 400 dpi or more"
+      },
+      {
+        "label": "Pose and expression",
+        "value": "Head facing forward and not tilted, eyes level, shoulders straight; neutral expression, mouth closed, looking at the camera"
+      },
+      {
+        "label": "Lighting",
+        "value": "Even, with no shadows on your face or the background and no reflections"
+      },
+      {
+        "label": "Glasses",
+        "value": "Allowed if the lenses are fully transparent, your eyes are fully visible and there is no glare or shadow"
+      },
+      {
+        "label": "Head covering",
+        "value": "Not allowed, except for religion or belief or medical hair loss; it must be plain and one colour"
+      }
+    ],
+    "notes": [
+      "Apply at the municipality where you are registered. Bring the colour photo and your old passport or ID card.",
+      "Children under 6 don't have to keep their eyes level, head straight or a neutral expression, but any support holding them must not be visible.",
+      "Your fingerprints are taken for a passport (not for children under 12).",
+      "Print the PDF sheet at 100% scale (not \"fit to page\") so each photo is exactly 35 × 45 mm."
+    ],
+    "sources_label": "Official sources:",
+    "sources": [
+      {
+        "label": "Government of the Netherlands: Requirements for ID photos",
+        "url": "https://www.government.nl/themes/justice-security-and-defence/identification-documents/requirements-for-photos"
+      },
+      {
+        "label": "RvIG: Photo specification guidelines 2020 (PDF)",
+        "url": "https://www.government.nl/site/binaries/site-content/collections/documents/2020/06/18/photo-specification-guidelines-2020/RvIG-Fotomatrix-ENG+DEF_20200908.pdf"
+      },
+      {
+        "label": "Government of the Netherlands: Passports, identity cards and Dutch citizenship certificates",
+        "url": "https://www.government.nl/themes/justice-security-and-defence/identification-documents/passports-identity-cards-and-dutch-nationality-certificates"
+      }
+    ],
+    "checked": "Checked against these sources in December 2026. Rules can change, so confirm on the official page before you apply."
   },
   "how_to": {
-    "title": "How to Make and Print a Netherlands Passport Photo",
-    "step1_title": "1. Initialize Netherlands Presets",
-    "step1_text": "The cropping window scales automatically to the exact 35x45 mm regulation size.",
-    "step2_title": "2. Local Image Upload",
-    "step2_text": "Select your source photo. It stays fully secured within browser execution memory.",
-    "step3_title": "3. Align with Biometric Overlays",
-    "step3_text": "Scale and move your image until your face matches the translucent head and eye alignment layers.",
-    "step4_title": "4. Generate Grid and Save",
-    "step4_text": "Download a single optimized image file or a pre-aligned printable template sheet for standard 4x6 inch photo print layouts."
+    "title": "How to Make a Dutch Passport Photo",
+    "step1_title": "1. Take the photo",
+    "step1_text": "Stand in front of a plain light grey, light blue or white wall with even light and no shadows. Ask someone to take the photo straight on, at eye level.",
+    "step2_title": "2. Upload it here",
+    "step2_text": "Choose your photo. It is processed in your browser and never uploaded to a server.",
+    "step3_title": "3. Crop and adjust",
+    "step3_text": "Move and zoom the frame so your whole head is centred and your face measures 26–30 mm from chin to crown (19–30 mm for children under 11).",
+    "step4_title": "4. Download and print",
+    "step4_text": "Download the PDF sheet and print it at actual size (100%, not \"fit to page\") on high-quality smooth photo paper. Then cut out the photos."
   },
   "faq": {
-    "h2": "Frequently Asked Questions about Netherlands Photos",
-    "q1": "What is the official background color rule for Netherlands?",
-    "a1": "The government requires a solid, uniform Light Grey, Light Blue, or White backdrop with no shadows, objects, or textures present.",
-    "q2": "Can I wear glasses or headgear in my Netherlands document photo?",
-    "a2": "Glasses must be removed unless strictly medically necessary (no glare, tint, or thick frames). Religious headwear is permitted provided it reveals the entire oval of the face from chin to forehead.",
-    "q3": "How do I print my generated digital Netherlands file?",
-    "a3": "Download our compiled printable sheet option, save it to a thumb drive, and print it at a local digital photo kiosk using high-quality 4x6 photo paper standard settings."
-  },
-  "cross_link_footer": {
-    "title": "Related Document Formats",
-    "text": "Need an alternative size? View requirements for Netherlands Visa dimensions or look up alternative global standard documentation formats."
+    "h2": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "What size is a Dutch passport photo?",
+        "a": "35 mm wide by 45 mm high. From age 11, your face must measure 26–30 mm from chin to crown and 16–20 mm wide."
+      },
+      {
+        "q": "Which background colours are allowed?",
+        "a": "Light grey, light blue or white. It must be plain, one colour and one shade, and contrast with your head."
+      },
+      {
+        "q": "Can I wear glasses in my Dutch passport photo?",
+        "a": "Yes, you can choose to. The lenses must be fully transparent, your eyes fully visible, and there must be no glare or shadow from the glasses."
+      },
+      {
+        "q": "Can I reuse the photo from my old passport?",
+        "a": "Preferably not. The photo may be no more than 6 months old on the day you apply."
+      },
+      {
+        "q": "How long is a Dutch passport valid?",
+        "a": "10 years for adults and 5 years for children under 18."
+      }
+    ]
   },
   "country_code": "NL",
   "inLanguage": "en",
@@ -48,6 +121,6 @@
     "height_mm": 45,
     "width_in": 1.38,
     "height_in": 1.77,
-    "background": "Light Grey, Light Blue, or White"
+    "background": "Light grey, light blue or white"
   }
 }

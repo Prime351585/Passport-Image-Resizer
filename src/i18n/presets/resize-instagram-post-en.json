@@ -1,30 +1,207 @@
 {
-  "meta_title": "Free Instagram Image Resizer | Resize to 1080x1080 px Online",
-  "meta_description": "Resize your images instantly to fit Instagram standard sizes. Change size to exact 1080x1080 px (1:1) online. 100% private and secure.",
-  "h1": "Free Instagram Image Resizer",
-  "subtitle": "Scale your photos perfectly for Instagram. Resize to exact 1080x1080 px (1:1) instantly with no quality loss.",
+  "meta_title": "Resize Image for Instagram Post (1080x1080)",
+  "meta_description": "Resize photos to a 1080 × 1080 px Instagram square, or type a 4:5 or 3:4 portrait size. No stretching, batch ZIP download. Runs in your browser, no upload.",
+  "h1": "Resize Image for an Instagram Post",
+  "subtitle": "Make a 1080 × 1080 px square post, the full width Instagram keeps. Your image is processed in your browser and never uploaded.",
   "tool_workspace": {
-    "h2": "Interactive Instagram Resizing Studio",
-    "description": "Upload your file to resize to official Instagram specs. Processed locally in your browser.",
+    "h2": "Resize to 1080 × 1080 px",
+    "description": "Add one or more images. Each is cropped from the centre to a square and scaled to 1080 × 1080 px.",
     "spec_badge": "1080 x 1080 px",
-    "spec_ratio": "Ratio: 1:1"
+    "spec_ratio": "Ratio: 1:1",
+    "features_list": [
+      "Starts at 1080 × 1080 px with no stretching",
+      "Several images at once, downloaded as a ZIP",
+      "JPG, PNG and WebP up to 20 MB each",
+      "No upload, no sign-up, no watermark"
+    ]
   },
   "how_to": {
-    "title": "How to Resize for Instagram Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select your JPG, PNG, or WebP. The file loads in client-side memory instantly.",
-    "step2_title": "2. Select Preset size",
-    "step2_text": "The width and height fields lock automatically to 1080x1080 px.",
-    "step3_title": "3. Fit or Stretch Option",
-    "step3_text": "Choose whether to stretch the image to fit, pad the background, or crop the edges.",
-    "step4_title": "4. Download Resized Image",
-    "step4_text": "Click 'Resize' and download your perfectly scaled Instagram file."
+    "title": "How to resize an image for Instagram",
+    "step1_title": "1. Add your photos",
+    "step1_text": "Select or drag in JPG, PNG or WebP files. They open in your browser; nothing is uploaded.",
+    "step2_title": "2. Check the size",
+    "step2_text": "Width and height are already 1080 × 1080. For a portrait post, type 1080 × 1350 instead.",
+    "step3_title": "3. Crop or pad",
+    "step3_text": "Keep Fill to crop from the centre, or pick Fit to keep the whole photo on a white square.",
+    "step4_title": "4. Download",
+    "step4_text": "Download the image, or a ZIP if you added several, and post it from your phone or computer."
   },
+  "requirements": {
+    "h2": "Instagram photo size rules",
+    "intro": "What Instagram's Help Centre says about photo resolution, next to what this page produces.",
+    "rows": [
+      {
+        "label": "Largest width kept",
+        "value": "1080 px"
+      },
+      {
+        "label": "Supported aspect ratios",
+        "value": "From 1.91:1 (landscape) to 3:4 (portrait); at 1080 px wide, a height of 566 to 1440 px"
+      },
+      {
+        "label": "Width 320–1080 px",
+        "value": "Kept at the original resolution if the ratio is supported"
+      },
+      {
+        "label": "Narrower than 320 px",
+        "value": "Enlarged to 320 px wide"
+      },
+      {
+        "label": "Wider than 1080 px",
+        "value": "Reduced to 1080 px wide"
+      },
+      {
+        "label": "Unsupported ratio",
+        "value": "Cropped to fit a supported ratio"
+      },
+      {
+        "label": "File formats and file size",
+        "value": "Not stated on this help page"
+      },
+      {
+        "label": "This page makes",
+        "value": "1080 × 1080 px, 1:1 (square)"
+      }
+    ],
+    "notes_h3": "What this means for your image",
+    "notes": [
+      "A 1080 × 1080 square is inside Instagram's supported range and at the full 1080 px width, so Instagram should neither crop nor enlarge it.",
+      "For a portrait post, type 1080 × 1350 (4:5) or 1080 × 1440 (3:4). For landscape, 1080 × 566 (1.91:1). All three stay inside the supported range."
+    ],
+    "sources_label": "Source:",
+    "sources": [
+      {
+        "label": "Instagram Help Centre: Image resolution of photos you share on Instagram",
+        "url": "https://help.instagram.com/1631821640426723"
+      }
+    ],
+    "checked": "Checked December 2026."
+  },
+  "sections": [
+    {
+      "h2": "Why 1080 px wide",
+      "paragraphs": [
+        "Instagram's Help Centre says photos are shared at up to 1080 px wide. Wider photos are scaled down to 1080 px and photos narrower than 320 px are enlarged. Making the image 1080 px wide yourself means you choose how it is resized and cropped, instead of the app."
+      ]
+    },
+    {
+      "h2": "Square, portrait or landscape",
+      "paragraphs": [
+        "This page starts with a square, but any shape between 1.91:1 and 3:4 is supported. Type one of these sizes into the width and height fields:"
+      ],
+      "table": {
+        "headers": [
+          "Shape",
+          "Ratio",
+          "Size at 1080 px wide"
+        ],
+        "rows": [
+          [
+            "Square",
+            "1:1",
+            "1080 × 1080 px"
+          ],
+          [
+            "Portrait",
+            "4:5",
+            "1080 × 1350 px"
+          ],
+          [
+            "Tallest portrait",
+            "3:4",
+            "1080 × 1440 px"
+          ],
+          [
+            "Landscape",
+            "1.91:1",
+            "1080 × 566 px"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Posting the whole photo without cropping",
+      "paragraphs": [
+        "If you do not want to lose the edges of a wide or tall photo, switch the method to Fit. The whole picture is placed on a white 1080 × 1080 square. To choose exactly what stays in a square crop, use the Instagram post cropper instead."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "Instagram Photo Resizer FAQs",
-    "q1": "Will my resized image stretch or distort?",
-    "a1": "No. By using standard aspect ratios and padding options, the resizer keeps your photos perfectly proportioned.",
-    "q2": "Are my images secure?",
-    "a2": "Yes. No files are uploaded to external servers. All operations happen in JavaScript on your device's browser."
+    "h2": "Instagram resizer: common questions",
+    "items": [
+      {
+        "q": "What size should an Instagram post be?",
+        "a": "Instagram keeps photos up to 1080 px wide with an aspect ratio between 1.91:1 and 3:4. A 1080 × 1080 square, which this page makes, is within that range."
+      },
+      {
+        "q": "Why does Instagram crop my photo?",
+        "a": "Instagram crops photos whose aspect ratio is outside 1.91:1 to 3:4, such as a very tall 9:16 phone screenshot. Resize to one of the sizes in the table above, or use Fit to pad the photo onto a square."
+      },
+      {
+        "q": "What size is a portrait Instagram post?",
+        "a": "At the full 1080 px width, 4:5 is 1080 × 1350 px and 3:4 is 1080 × 1440 px. Type either size into the fields."
+      },
+      {
+        "q": "Why does my photo look blurry on Instagram?",
+        "a": "A photo narrower than 320 px is enlarged by Instagram, and any small photo you enlarge yourself will look soft. Start from a photo at least 1080 px wide."
+      },
+      {
+        "q": "Which file format should I use?",
+        "a": "The Instagram help page we checked does not list formats. This tool keeps your format: JPG stays JPG, PNG stays PNG, WebP stays WebP. JPG is the safest choice for photos."
+      },
+      {
+        "q": "Can I resize a whole carousel at once?",
+        "a": "Yes. Add all the photos; they are resized with the same settings and downloaded as one ZIP file."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. The image is processed by your browser on your own device. It is never sent to our server, and nothing is stored after you close the page."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Crop: Instagram post",
+        "href": "/crop/instagram-post",
+        "text": "Pick the square area yourself"
+      },
+      {
+        "label": "Resize: Instagram portrait",
+        "href": "/resize/instagram-portrait",
+        "text": "1080 × 1350 px, 4:5"
+      },
+      {
+        "label": "Resize: Instagram story",
+        "href": "/resize/instagram-story",
+        "text": "1080 × 1920 px, 9:16"
+      },
+      {
+        "label": "Resize: YouTube thumbnail",
+        "href": "/resize/youtube-thumbnail",
+        "text": "1280 × 720 px, 16:9"
+      },
+      {
+        "label": "Resize: Pinterest Pin",
+        "href": "/resize/pinterest-pin",
+        "text": "1000 × 1500 px, 2:3"
+      },
+      {
+        "label": "Resize: Make an image square",
+        "href": "/resize/square",
+        "text": "Pads with white, no cropping"
+      },
+      {
+        "label": "Image resizer",
+        "href": "/resize",
+        "text": "Any size in px, %, cm, mm or inches"
+      },
+      {
+        "label": "Image compressor",
+        "href": "/compress",
+        "text": "Make the file smaller in KB"
+      }
+    ]
   }
 }

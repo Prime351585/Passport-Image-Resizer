@@ -325,6 +325,54 @@ if (breadcrumbs && breadcrumbs.length > 0) {
     )
   }
 
+  {/* Long-form guide sections (optional). Each: { h2, paragraphs?, list?, table?: { headers, rows } } */}
+  {
+    toolData.sections && toolData.sections.length > 0 && (
+      <div class="mt-16 px-5 max-w-4xl mx-auto space-y-12">
+        {toolData.sections.map((s: { h2: string; paragraphs?: string[]; list?: string[]; table?: { headers: string[]; rows: string[][] } }) => (
+          <section>
+            <h2 class="font-crimson text-[30px] md:text-[36px] mb-4">{s.h2}</h2>
+            {s.paragraphs?.map((p) => (
+              <p class="text-gray-700 leading-relaxed mb-4">{p}</p>
+            ))}
+            {s.list && s.list.length > 0 && (
+              <ul class="space-y-3 mb-4">
+                {s.list.map((li) => (
+                  <li class="flex gap-3 text-gray-700">
+                    <span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
+                    <span>{li}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {s.table && (
+              <div class="overflow-x-auto rounded-2xl border border-gray-200">
+                <table class="w-full text-start text-sm">
+                  <thead class="bg-gray-50">
+                    <tr>
+                      {s.table.headers.map((h) => (
+                        <th scope="col" class="text-start px-4 py-3 font-semibold text-gray-900">{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-gray-200">
+                    {s.table.rows.map((row) => (
+                      <tr class="align-top">
+                        {row.map((cell) => (
+                          <td class="px-4 py-3 text-gray-700">{cell}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </section>
+        ))}
+      </div>
+    )
+  }
+
   {/* FAQ Section */}
   {
     toolData.faq && (
@@ -358,6 +406,27 @@ if (breadcrumbs && breadcrumbs.length > 0) {
             ))}
         </div>
       </div>
+    )
+  }
+
+  {/* Related tools (optional). { h2, links: [{ label, href, text? }] } */}
+  {
+    toolData.related_tools && toolData.related_tools.links?.length > 0 && (
+      <nav aria-labelledby="related-tools-heading" class="mt-4 mb-16 px-5 max-w-5xl mx-auto">
+        <h2 id="related-tools-heading" class="font-crimson text-[30px] md:text-[36px] mb-6 text-center">
+          {toolData.related_tools.h2}
+        </h2>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+          {toolData.related_tools.links.map((l: { label: string; href: string; text?: string }) => (
+            <li>
+              <a href={l.href} class="block h-full p-4 border-2 border-gray-200 rounded-xl hover:border-primary hover:bg-primary/5 transition-colors">
+                <span class="font-crimson text-lg font-semibold text-gray-900">{l.label}</span>
+                {l.text && <span class="block text-sm text-gray-600 mt-1">{l.text}</span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
     )
   }
 

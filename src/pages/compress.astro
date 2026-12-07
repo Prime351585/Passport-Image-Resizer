@@ -6,6 +6,12 @@ import { getToolHreflangAlternates, getToolUrl } from '../utils/i18n';
 // Load English compress i18n data
 import toolData from '../i18n/tools/compress-en.json';
 
+// Exact-size pages that exist (src/i18n/compress-sizes/<n>kb.json), smallest first.
+const kbSizes = Object.keys(import.meta.glob('../i18n/compress-sizes/*.json'))
+  .map((fp) => parseInt((fp.split('/').pop() || '').replace('kb.json', ''), 10))
+  .filter((kb) => !Number.isNaN(kb))
+  .sort((x, y) => x - y);
+
 const canonicalUrl = getToolUrl('compress', 'en');
 const hreflangAlternates = getToolHreflangAlternates('compress');
 const breadcrumbs = [
@@ -25,9 +31,9 @@ const breadcrumbs = [
     <CompressToolContainer client:load />
     <nav aria-label="Compress to a set size" class="max-w-3xl mx-auto mt-6 px-4 text-center text-sm text-gray-600">
       Need a specific limit for a form?
-      <a href="/compress/20kb" class="text-primary underline">Compress to 20 KB</a> ·
-      <a href="/compress/50kb" class="text-primary underline">50 KB</a> ·
-      <a href="/compress/100kb" class="text-primary underline">100 KB</a>
+      {kbSizes.map((kb, i) => (
+        <>{i > 0 && ' · '}<a href={`/compress/${kb}kb`} class="text-primary underline">{i === 0 ? `Compress to ${kb} KB` : `${kb} KB`}</a></>
+      ))}
     </nav>
   </div>
 </ToolPageLayout>

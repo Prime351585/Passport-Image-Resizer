@@ -1,44 +1,172 @@
 {
-  "meta_title": "Free Online Image Compressor | Reduce Image File Size",
-  "meta_description": "Compress JPG, PNG, and WebP images online instantly. Set target file size in KB or adjust compression ratio. 100% private, browser-based.",
-  "h1": "Free Online Image Compressor",
-  "subtitle": "Reduce file sizes without losing visual quality. Set target file sizes, optimize web assets—all processed securely in your browser.",
+  "meta_title": "Compress Image Online: Target KB or Quality | Resize-It",
+  "meta_description": "Compress JPG, PNG or WebP by quality or to a maximum size such as 20, 50 or 100 KB. Batch with ZIP download. Runs in your browser; nothing is uploaded.",
+  "h1": "Compress Image Online",
+  "subtitle": "Make photos smaller in KB, either by choosing a quality level or by setting a maximum file size. Compress one image or a batch. Everything runs in your browser, so nothing is uploaded.",
   "tool_workspace": {
-    "h2": "Interactive Photo Compression Studio",
-    "description": "Upload your file to compress. Set the desired quality level or target file size.",
+    "h2": "Compress your images",
+    "description": "Add one or more images, choose By quality or To a file size, then click Compress.",
     "features_list": [
-      "Target Size (KB) Control Mode",
-      "Adjustable Compression Ratio",
-      "Real-Time File Size Preview",
-      "Zero Server Uploads (100% Secure)"
+      "Compress to a maximum KB",
+      "Or set the quality yourself",
+      "Batch compress with ZIP download",
+      "Processed in your browser, never uploaded",
+      "No sign-up, no watermark"
     ]
   },
-  "social_presets": {
-    "h2": "Compress for Fast Web Loading",
-    "description": "Optimize images for faster load speeds across various platforms.",
-    "preset_1": "Email Attachments Size",
-    "preset_2": "E-commerce Product Pages",
-    "preset_3": "Website Asset Compression",
-    "preset_4": "Portfolio Galleries"
-  },
   "how_to": {
-    "title": "How to Compress an Image Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select your JPG, PNG, or WebP file. It loads securely in browser execution memory.",
-    "step2_title": "2. Select Compression Mode",
-    "step2_text": "Choose either Quality slider compression or enter a Target File Size (KB).",
-    "step3_title": "3. Adjust Settings",
-    "step3_text": "Slide to lower quality or specify the KB limit to reach your desired file size.",
-    "step4_title": "4. Compress and Download",
-    "step4_text": "Click 'Compress Image' to save the optimized file directly to your downloads."
+    "title": "How to compress an image",
+    "step1_title": "1. Add your images",
+    "step1_text": "Click to choose files, drag them in, or paste with Ctrl+V. JPG, PNG and WebP up to 20 MB each.",
+    "step2_title": "2. Choose a mode",
+    "step2_text": "By quality lets you set a level from 10% to 100%. To a file size lets you type a maximum in KB, or tap 20, 50, 100, 200 or 500 KB.",
+    "step3_title": "3. Pick the output format",
+    "step3_text": "Leave it on Auto, or choose JPEG, WebP or PNG. Auto keeps JPG and WebP in their format and turns PNG into JPEG or WebP.",
+    "step4_title": "4. Compress and download",
+    "step4_text": "Click Compress. You see the original size, the new size and the saving. One image downloads directly; several download as a ZIP."
   },
+  "sections": [
+    {
+      "h2": "By quality or to a file size: which to use",
+      "paragraphs": [
+        "Use By quality when you want a smaller file but have no exact limit, for example for a website or an email. The slider runs from 10% to 100% and starts at 80%. Lower numbers give smaller files and more visible blur and blockiness. Around 70% to 85% is a sensible range for most photos.",
+        "Use To a file size when a form or site gives you a limit, such as under 50 KB. The tool searches for the highest quality that fits. It does not go below 60% quality, because lower settings make photos look blocky. If the image still does not fit at 60%, it is made smaller in pixels, step by step, until it does. The result panel then tells you the new width and height.",
+        "If a very small limit cannot be reached even then, the tool drops the quality further and tells you if the file is still too big. Cropping away background first often helps more than lowering quality."
+      ]
+    },
+    {
+      "h2": "Output format: Auto, JPEG, WebP or PNG",
+      "paragraphs": [
+        "In Auto, a JPG stays a JPG and a WebP stays a WebP. A PNG becomes JPEG if it has no transparent areas, or WebP if it does, so a transparent background is kept. You can also pick a format yourself."
+      ],
+      "table": {
+        "headers": [
+          "Format",
+          "Compression",
+          "Transparency",
+          "Good for"
+        ],
+        "rows": [
+          [
+            "JPEG",
+            "Lossy, quality setting works",
+            "No (transparent areas turn white)",
+            "Photos, and forms that only accept JPG"
+          ],
+          [
+            "WebP",
+            "Lossy here, quality setting works, often smaller than JPEG",
+            "Yes",
+            "Websites, and PNGs with transparent backgrounds"
+          ],
+          [
+            "PNG",
+            "Lossless, so the quality slider has no effect",
+            "Yes",
+            "Screenshots and graphics where you need every pixel exact; rarely smaller"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Why a PNG comes back as JPG or WebP",
+      "paragraphs": [
+        "PNG is a lossless format. A browser can save PNG, but it cannot save it at a lower quality, so there is nothing for a quality slider to adjust. To make a PNG meaningfully smaller, the tool saves it as JPEG or, when it has transparency, as WebP. Both formats can trade a little detail for a much smaller file.",
+        "If you choose PNG as the output in By quality mode, the image is saved as PNG again. If that file would be larger than your original, you get your original file back. In To a file size mode, PNG output is saved as WebP, because PNG cannot be aimed at a size."
+      ]
+    },
+    {
+      "h2": "KB, KiB and why limits differ",
+      "paragraphs": [
+        "Some systems count 1 KB as 1000 bytes. Others, including Windows, count 1 KB as 1024 bytes. So a 50 KB limit can mean 50,000 or 51,200 bytes.",
+        "When you set a maximum file size here, the tool uses 1 KB = 1000 bytes, the stricter of the two. The file therefore fits a form that uses either rule. The result panel uses the same 1000-byte KB, so the sizes you see match the limit you set."
+      ]
+    },
+    {
+      "h2": "Tips for smaller files",
+      "list": [
+        "Crop first. Removing empty background reduces the size more than lowering quality does.",
+        "Resize first if the image is far bigger than it will be shown. A 4000 px photo used at 1000 px wide carries a lot of unneeded data.",
+        "Plain backgrounds compress better than busy ones, and noisy night photos compress worst.",
+        "Compress from the original, not from a file that has already been compressed several times.",
+        "Need a PDF smaller instead? Use the PDF compressor."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "Compression Tool FAQs",
-    "q1": "Will my compressed image look blurry?",
-    "a1": "No. The compressor optimizes the file structure and metadata to reduce size while keeping visual details sharp.",
-    "q2": "Are my files uploaded?",
-    "a2": "Absolutely not. The compressor runs client-side in browser memory with total privacy.",
-    "q3": "Does it support PNG compression?",
-    "a3": "Yes! PNG files are optimized using lossless compression or conversion to indexed colors."
+    "h2": "Image compressor: common questions",
+    "items": [
+      {
+        "q": "Will my compressed image look blurry?",
+        "a": "At 70% quality or higher, most photos look almost the same as the original. In To a file size mode the tool never goes below 60% unless a very small limit forces it to; it makes the image smaller in pixels first."
+      },
+      {
+        "q": "Why did my image get smaller in pixels?",
+        "a": "In To a file size mode, if the image does not fit your limit at 60% quality, it is scaled down until it does. The result panel shows the new width and height. Choose a larger limit if you need to keep the full size."
+      },
+      {
+        "q": "Why is my PNG now a JPG or WebP?",
+        "a": "Browsers cannot save PNG at a lower quality, so a PNG cannot be compressed much while staying PNG. In Auto, an opaque PNG becomes JPEG and a PNG with transparency becomes WebP, which keeps the transparency."
+      },
+      {
+        "q": "Does 1 KB mean 1000 or 1024 bytes here?",
+        "a": "Both the maximum size and the result panel use 1000 bytes per KB. A file made for a 50 KB limit is at most 50,000 bytes, so it fits forms that use either rule."
+      },
+      {
+        "q": "Can I compress many images at once?",
+        "a": "Yes. Add several images. They all use the same settings and download together as one ZIP file."
+      },
+      {
+        "q": "My form needs an image of at least a certain KB. Can this help?",
+        "a": "Partly. There is no minimum-size setting. Use By quality at a higher percentage, which gives a larger file, or check the size of your original first; it may already be inside the range."
+      },
+      {
+        "q": "Is camera information removed?",
+        "a": "Usually, yes. The image is redrawn and saved as a new file, so details such as camera model and GPS location are not copied. The exception is when re-saving in the same format would make the file bigger: then your original file is returned unchanged."
+      },
+      {
+        "q": "Can I compress a PDF?",
+        "a": "Not with this tool. Use the PDF compressor, which also runs in your browser."
+      },
+      {
+        "q": "Are my images uploaded?",
+        "a": "No. Compression runs in your browser on your own device. Nothing is sent to our server, and there is no account and no watermark."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      {
+        "label": "Compress to 20 KB",
+        "href": "/compress/20kb",
+        "text": "For exam and job forms with strict limits."
+      },
+      {
+        "label": "Compress to 50 KB",
+        "href": "/compress/50kb",
+        "text": "A common limit for photo uploads."
+      },
+      {
+        "label": "Compress to 100 KB",
+        "href": "/compress/100kb",
+        "text": "Smaller photos that still look clear."
+      },
+      {
+        "label": "Resize image",
+        "href": "/resize",
+        "text": "Set exact pixel sizes before compressing."
+      },
+      {
+        "label": "PNG to WebP",
+        "href": "/png-to-webp",
+        "text": "Smaller files that keep transparency."
+      },
+      {
+        "label": "Compress PDF",
+        "href": "/compress-pdf",
+        "text": "Reduce the size of a PDF file."
+      }
+    ]
   }
 }

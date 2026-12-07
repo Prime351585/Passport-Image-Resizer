@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import UploadPreview, { type UploadedImage } from './UploadPreview';
-import { makeCanvas } from '../utils/imageOutput';
+import { makeCanvas, extForMime, mimeOfDataUrl, supportsWebpEncoding } from '../utils/imageOutput';
 
 interface ConvertToolContainerProps {
   className?: string;
@@ -33,6 +33,10 @@ export default function ConvertToolContainer({ className = '', defaultFormat = '
 
   const processBatch = async () => {
     if (images.length === 0) return;
+    if (targetFormat === 'webp' && !supportsWebpEncoding()) {
+      alert('This browser (Safari) cannot create WebP files. Please use Chrome, Edge or Firefox to convert to WebP, or choose JPEG or PNG.');
+      return;
+    }
     setIsProcessing(true);
     setProcessedUrls([]);
     
@@ -61,7 +65,8 @@ export default function ConvertToolContainer({ className = '', defaultFormat = '
 
         const base64Data = resultUrl.split(',')[1];
         const baseName = img.name.substring(0, img.name.lastIndexOf('.'));
-        const newName = `${baseName}_converted.${targetFormat}`;
+        // Name by the format actually produced (.jpg, not .jpeg)
+        const newName = `${baseName || 'image'}_converted.${extForMime(mimeOfDataUrl(resultUrl))}`;
         
         zip.file(newName, base64Data, {base64: true});
         results.push({ name: newName, url: resultUrl });

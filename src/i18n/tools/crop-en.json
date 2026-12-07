@@ -1,48 +1,127 @@
 {
-  "meta_title": "Free Online Image Cropper | Crop Photos & Pictures Securely",
-  "meta_description": "Crop images online instantly. Use custom aspect ratios or presets for Instagram, YouTube, and Facebook. 100% private, browser-based cropping with no quality loss.",
+  "meta_title": "Crop Image Online: Free Photo Cropper, No Upload | Resize-It",
+  "meta_description": "Crop a photo freehand or to 1:1, 16:9, 4:3, 3:2 or 9:16. Drag the box, then download in the same format. Runs in your browser: no upload, no watermark.",
   "h1": "Crop Image Online",
-  "subtitle": "Frame your photos perfectly. Crop out distractions, adjust aspect ratios, and format for social media instantly—all processed securely within your browser.",
+  "subtitle": "Cut away the parts of a photo you don't want, freehand or to a fixed shape such as square or 16:9. The image never leaves your device, and there is no sign-up and no watermark.",
   "tool_workspace": {
-    "h2": "Interactive Photo Cropping Studio",
-    "description": "Drag and drop your image below. Use the handles to define your crop box or select a preset ratio.",
+    "h2": "Crop your image",
+    "description": "Add an image, pick a ratio, drag the crop box into place, then download.",
     "features_list": [
-      "Custom Freeform Cropping",
-      "Fixed Aspect Ratios (1:1, 16:9, 4:3, 3:2)",
-      "Circular Crop for Profile Pictures",
-      "Zero Server Uploads (Total Privacy)"
+      "Freehand or fixed ratios: 1:1, 16:9, 4:3, 3:2, 9:16",
+      "Drag to move, pull corners to resize",
+      "Keeps full resolution and original format",
+      "Processed in your browser, never uploaded",
+      "No sign-up, no watermark"
     ]
   },
   "social_presets": {
-    "h2": "Crop for Social Media Instantly",
-    "description": "Don't guess the dimensions. Use our one-click presets to perfectly frame your content for any platform.",
+    "h2": "Crop presets for social media",
+    "description": "Our preset pages open the cropper with the platform's ratio selected and save the crop at a fixed pixel size. They are linked at the bottom of this page.",
     "preset_1": "Instagram Square (1:1)",
     "preset_2": "YouTube Thumbnail (16:9)",
-    "preset_3": "Twitter/X Header (3:1)",
+    "preset_3": "Facebook Cover",
     "preset_4": "Pinterest Pin (2:3)"
   },
   "how_to": {
-    "title": "How to Crop an Image Online",
-    "step1_title": "1. Upload Your Image",
-    "step1_text": "Select a JPG, PNG, or WebP file. The image loads instantly in your browser without uploading to a remote server.",
-    "step2_title": "2. Choose Your Ratio",
-    "step2_text": "Select a fixed aspect ratio or drag the corner handles to create a custom crop frame.",
-    "step3_title": "3. Adjust and Frame",
-    "step3_text": "Pan your image within the crop box to center your main subject and eliminate background distractions.",
-    "step4_title": "4. Apply and Download",
-    "step4_text": "Click 'Crop Image' to process the file locally and download your perfectly framed photo."
+    "title": "How to crop an image",
+    "step1_title": "1. Add your image",
+    "step1_text": "Click to choose a file, drag it in, or paste a screenshot with Ctrl+V. JPG, PNG or WebP up to 20 MB. The cropper works on one image at a time.",
+    "step2_title": "2. Pick a ratio",
+    "step2_text": "Choose FREE to crop any shape, or a fixed ratio: 1:1, 16:9, 4:3, 3:2 or 9:16. The crop box snaps to that shape.",
+    "step3_title": "3. Position the crop box",
+    "step3_text": "Drag inside the box to move it. Pull a corner handle to make it bigger or smaller. The grid lines help you place the subject on a third.",
+    "step4_title": "4. Download",
+    "step4_text": "Click Download Cropped Image. The file keeps its original format and the full resolution of the area you selected."
   },
+  "sections": [
+    {
+      "h2": "Which aspect ratio to choose",
+      "paragraphs": [
+        "An aspect ratio is the shape of the image: width compared with height. A 1:1 image is square, 16:9 is a wide screen shape and 9:16 is the same shape turned on its side. Picking the right ratio before you crop stops a website or app from trimming your photo for you."
+      ],
+      "table": {
+        "headers": ["Ratio", "Shape", "Typical uses"],
+        "rows": [
+          ["1:1", "Square", "Profile pictures, Instagram square posts, product thumbnails"],
+          ["16:9", "Wide", "YouTube thumbnails, video frames, presentation slides, desktop wallpapers"],
+          ["9:16", "Tall", "Stories, Reels, Shorts, phone wallpapers"],
+          ["4:3", "Slightly wide", "Many phone and compact camera photos, older screens"],
+          ["3:2", "Classic photo", "DSLR photos and 4 x 6 in prints"],
+          ["FREE", "Any shape", "Removing clutter, cropping screenshots, cutting out part of a document"]
+        ]
+      }
+    },
+    {
+      "h2": "Cropping for social media",
+      "paragraphs": [
+        "The crop preset pages for Instagram posts, YouTube thumbnails, Facebook covers and Pinterest pins select the matching ratio for you. While that ratio is selected, the download is scaled to the preset's exact pixel size, so it is ready to upload.",
+        "There is no 4:5 or 3:1 button yet. For a 4:5 portrait post or a wide header, use FREE and judge the shape by eye, or use the image resizer with the Fill method, which trims a photo from the center to any exact size, such as 1080 x 1350 or 1500 x 500."
+      ]
+    },
+    {
+      "h2": "Crop vs resize",
+      "paragraphs": [
+        "Cropping removes part of the picture. The pixels you keep are not changed, so the result is smaller in pixels but just as sharp. Resizing keeps the whole picture and changes how many pixels it has.",
+        "Often you need both: crop first to choose the framing, then resize to the exact pixel size a site asks for. If you then need to meet a KB limit, finish with the compressor."
+      ]
+    },
+    {
+      "h2": "What the download contains",
+      "list": [
+        "On this page the cropped area is saved at its full original resolution. Nothing is scaled down.",
+        "The format stays the same: a JPG stays a JPG, a PNG stays a PNG, a WebP stays a WebP.",
+        "PNG is saved losslessly. JPG and WebP are saved at 95% quality, which is visually very close to the original.",
+        "Transparent areas in a PNG or WebP stay transparent.",
+        "The file name gets -cropped added, so your original is not overwritten."
+      ]
+    }
+  ],
   "faq": {
-    "h2": "Cropping Tool FAQs",
-    "q1": "Will my cropped image lose quality?",
-    "a1": "No. Our tool performs a high-fidelity crop, retaining the original resolution and color profile of the selected area.",
-    "q2": "Are my images uploaded to your servers?",
-    "a2": "Absolutely not. This tool utilizes modern HTML5 Canvas technology to perform all cropping locally on your device's browser.",
-    "q3": "Can I crop an image into a circle?",
-    "a3": "Yes! Select the 'Circular Crop' option in the toolbar, which is perfect for generating profile pictures or avatars with transparent PNG backgrounds.",
-    "q4": "How do I crop an image for Instagram?",
-    "a4": "Simply upload your photo and select our 'Instagram Square (1:1)' preset. Adjust the frame to capture the perfect square, then download and post.",
-    "q5": "Is this online cropper free to use?",
-    "a5": "Yes, our online crop tool is completely free. There are no hidden fees, watermarks, or registration requirements."
+    "h2": "Cropping: common questions",
+    "items": [
+      {
+        "q": "Does cropping reduce image quality?",
+        "a": "No visible loss. The pixels inside the crop box are kept at full resolution. PNG is saved losslessly and JPG or WebP at 95% quality. The image does have fewer pixels afterwards, because the rest was cut away."
+      },
+      {
+        "q": "How do I crop a screenshot?",
+        "a": "Take the screenshot, then click on this page and press Ctrl+V (Cmd+V on a Mac) to paste it. Choose FREE, drag the box over the part you want, and download."
+      },
+      {
+        "q": "How do I crop a photo to a square?",
+        "a": "Choose the 1:1 ratio. The crop box becomes a square; move it over your subject and pull a corner to change how much is included."
+      },
+      {
+        "q": "Can I crop an image into a circle?",
+        "a": "Not in one step. Crop to 1:1 here, then open the round corners tool and set the radius to 100%. That gives a circle with a transparent background, saved as PNG."
+      },
+      {
+        "q": "Can I enter the crop size in pixels?",
+        "a": "No. You set the crop by dragging the box. If you need an exact pixel size, crop roughly here and then use the image resizer, or use one of the crop preset pages, which save at a fixed size."
+      },
+      {
+        "q": "Can I crop several images at once?",
+        "a": "No, the cropper handles one image at a time, because each photo needs its own framing. To trim many photos to the same size from the center, use the image resizer with the Fill method; it works in batches."
+      },
+      {
+        "q": "Which formats are supported?",
+        "a": "JPG, PNG and WebP up to 20 MB. The cropped image is saved in the same format as the original."
+      },
+      {
+        "q": "Are my images uploaded?",
+        "a": "No. The image is cropped by your browser on your own device and is never sent to our server. The tool is free, with no account and no watermark."
+      }
+    ]
+  },
+  "related_tools": {
+    "h2": "Related tools",
+    "links": [
+      { "label": "Resize image", "href": "/resize", "text": "Set an exact width and height, in batches." },
+      { "label": "Round corners", "href": "/round-corners", "text": "Turn a square crop into a circle." },
+      { "label": "Crop for Instagram", "href": "/crop/instagram-post", "text": "Square crop saved at a fixed size." },
+      { "label": "Crop a YouTube thumbnail", "href": "/crop/youtube-thumbnail", "text": "16:9 crop saved at a fixed size." },
+      { "label": "Compress image", "href": "/compress", "text": "Make the cropped file smaller in KB." },
+      { "label": "Aspect ratio guide", "href": "/blogs/image-aspect-ratio-guide", "text": "Ratios explained, with common uses." }
+    ]
   }
 }

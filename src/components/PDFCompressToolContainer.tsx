@@ -1,5 +1,6 @@
 import React, { useState, useRef } from 'react';
-import { PDFDocument, PDFName, PDFNumber, PDFRawStream, PDFArray, PDFDict } from 'pdf-lib';
+import { PDFDocument, PDFName, PDFNumber, PDFRawStream, PDFArray } from 'pdf-lib';
+import type { PDFDict } from 'pdf-lib';
 
 // Embedded JPEG images are re-encoded at this quality, and scaled down so the
 // long side is at most MAX_SIDE px (about 200 dpi on an A4 page).
@@ -68,15 +69,33 @@ export default function PDFCompressToolContainer({ className = '' }: { className
   const [compressionStats, setCompressionStats] = useState<{original: number, compressed: number} | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  const handleFileSelect = (e: React.ChangeEvent<HTMLInputElement>) => {
-    if (e.target.files && e.target.files.length > 0) {
-      const file = e.target.files[0];
-      if (file.type === 'application/pdf') {
-        setPdfFile(file);
-        setCompressedPdfUrl(null);
-        setCompressionStats(null);
-      }
+  const [isDragging, setIsDragging] = useState(false);
+
+  const selectFile = (file: File | undefined) => {
+    if (!file) return;
+    if (file.type !== 'application/pdf' && !file.name.toLowerCase().endsWith('.pdf')) {
+      alert('Please choose a PDF file.');
+      return;
     }
+    setPdfFile(file);
+    setCompressedPdfUrl(null);
+    setCompressionStats(null);
+  };
+
+  const handleFileSelect = (e: React.ChangeEvent<HTMLInputElement>) => {
+    selectFile(e.target.files?.[0]);
+    e.target.value = '';
+  };
+
+  const handleDragOver = (e: React.DragEvent) => {
+    e.preventDefault();
+    setIsDragging(true);
+  };
+
+  const handleDrop = (e: React.DragEvent) => {
+    e.preventDefault();
+    setIsDragging(false);
+    selectFile(e.dataTransfer.files?.[0]);
   };
 
   const handleCompress = async () => {
@@ -90,6 +109,10 @@ export default function PDFCompressToolContainer({ className = '' }: { className
       const arrayBuffer = await pdfFile.arrayBuffer();
       // Load the PDF. We don't update metadata to keep it small.
       const pdf = await PDFDocument.load(arrayBuffer, { ignoreEncryption: true });
+      if (pdf.isEncrypted) {
+        alert('This PDF is password-protected, so it cannot be compressed here. Remove the password first (for example by printing it to a new PDF), then try again.');
+        return;
+      }
       
       await recompressImages(pdf);
       const compressedBytes = await pdf.save({ useObjectStreams: true });
@@ -145,8 +168,11 @@ export default function PDFCompressToolContainer({ className = '' }: { className
       
       {!pdfFile ? (
         <div 
-          className="relative group border-2 border-dashed rounded-3xl p-10 md:p-16 text-center transition-all duration-300 cursor-pointer overflow-hidden border-gray-300 hover:border-primary/50 hover:bg-gray-50/50 bg-[#F8F9FA]"
+          className={`relative group border-2 border-dashed rounded-3xl p-10 md:p-16 text-center transition-all duration-300 cursor-pointer overflow-hidden hover:border-primary/50 hover:bg-gray-50/50 bg-[#F8F9FA] ${isDragging ? 'border-primary bg-primary/5' : 'border-gray-300'}`}
           onClick={() => fileInputRef.current?.click()}
+          onDragOver={handleDragOver}
+          onDragLeave={() => setIsDragging(false)}
+          onDrop={handleDrop}
         >
           {/* Decorative background circles */}
           <div className="absolute -top-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl transition-opacity duration-300 group-hover:opacity-70 pointer-events-none" />
@@ -217,7 +243,7 @@ export default function PDFCompressToolContainer({ className = '' }: { className
                 )}
               </button>
               <p className="text-center text-sm text-gray-500 mt-4">
-                Note: In-browser compression optimizes PDF structure. Highly image-heavy PDFs might require advanced tools for significant reduction.
+                Works best on scanned pages and photos: their images are re-saved at a lower quality. Text-only PDFs barely shrink, and you never get a bigger file back.
               </p>
             </div>
           ) : (

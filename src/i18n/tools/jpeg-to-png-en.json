@@ -1,6 +1,6 @@
 {
-  "meta_title": "JPG to PNG Converter: Free, Private, Batch | Resize-It",
-  "meta_description": "Convert JPG to PNG in your browser. Batch convert many files at once and download a ZIP. Nothing is uploaded, no sign-up, no watermark.",
+  "meta_title": "JPG to PNG Converter: Free, Batch, No Upload | Resize-It",
+  "meta_description": "Convert JPG to PNG in your browser. Convert one photo or a whole batch and download a ZIP. Nothing is uploaded, no sign-up and no watermark. Free to use.",
   "h1": "JPG to PNG Converter",
   "subtitle": "Turn JPG or JPEG photos into PNG files in a few seconds. Convert one image or a whole batch; everything runs on your device, so your photos are never uploaded.",
   "tool_workspace": {
@@ -8,7 +8,7 @@
     "description": "Drop one or more JPG files below, then click Convert Image.",
     "features_list": [
       "Batch conversion with ZIP download",
-      "Runs in your browser: no uploads",
+      "Processed in your browser, never uploaded",
       "Lossless PNG output",
       "No sign-up, no watermark"
     ]
@@ -17,28 +17,16 @@
     "h2": "JPG vs PNG: what changes",
     "intro": "PNG stores every pixel exactly and supports transparency, so it suits graphics, screenshots and anything you will keep editing. For ordinary photos a PNG is usually several times larger than the JPG it came from.",
     "rows": [
-      {
-        "label": "Compression",
-        "value": "JPG: Lossy: some detail is thrown away each time it is saved. PNG: Lossless: pixels are stored exactly."
-      },
-      {
-        "label": "Transparency",
-        "value": "JPG: No. Transparent areas become a solid colour. PNG: Yes, full transparency."
-      },
-      {
-        "label": "Best for",
-        "value": "JPG: Photos, and anywhere that needs maximum compatibility. PNG: Screenshots, logos, graphics with text or sharp edges, images that need a transparent background."
-      },
-      {
-        "label": "Compatibility",
-        "value": "JPG: Opens everywhere: every browser, phone, app, printer and upload form. PNG: Opens everywhere."
-      }
+      { "label": "Compression", "value": "JPG: lossy, some detail is thrown away each time it is saved. PNG: lossless, pixels are stored exactly." },
+      { "label": "Transparency", "value": "JPG: no. PNG: yes, full transparency." },
+      { "label": "Best for", "value": "JPG: photos, and anywhere that needs maximum compatibility. PNG: screenshots, logos, graphics with text or sharp edges, images that need a transparent background." },
+      { "label": "Compatibility", "value": "Both open in every browser, phone, image editor and office program." }
     ],
     "notes_h3": "Before you convert JPG to PNG",
     "notes": [
       "Converting to PNG does not bring back detail the JPG already lost. It stops further loss: a PNG can be opened, edited and saved again without getting worse each time.",
       "Expect a bigger file. If you only need a smaller photo, use the image compressor instead.",
-      "A JPG has no transparency, so the PNG will not have a transparent background either. Remove the background in an editor first if you need one.",
+      "A JPG has no transparency, so the PNG will not have a transparent background either.",
       "Use PNG when a site or app asks for it, when you plan to edit the image further, or for graphics with text and sharp edges."
     ],
     "sources_label": "",
@@ -48,14 +36,44 @@
   "how_to": {
     "title": "How to convert JPG to PNG",
     "step1_title": "1. Add your images",
-    "step1_text": "Select or drag in one or more JPG files. They are read in your browser, not uploaded.",
+    "step1_text": "Select, drag in or paste one or more JPG files, up to 20 MB each. They are read in your browser, not uploaded.",
     "step2_title": "2. Check the output format",
-    "step2_text": "PNG is already selected on this page. You can switch to another format if needed.",
+    "step2_text": "PNG is already selected on this page. You can switch to JPEG or WebP in the same menu.",
     "step3_title": "3. Convert",
-    "step3_text": "Click Convert Image. Each image is redrawn and saved in the new format on your device.",
+    "step3_text": "Click Convert Image. Each image is redrawn and saved as PNG on your device, at the same width and height.",
     "step4_title": "4. Download",
     "step4_text": "A single image downloads directly; several images download together as a ZIP."
   },
+  "sections": [
+    {
+      "h2": "When converting JPG to PNG makes sense",
+      "list": [
+        "A website, app or template only accepts PNG.",
+        "You will edit the image several more times. Each JPG save loses a little detail; PNG does not.",
+        "The image is a screenshot, chart or graphic with text. PNG keeps edges crisp when you edit it later.",
+        "You plan to cut out the background in an editor. Start from PNG so the transparent result can be saved."
+      ],
+      "paragraphs": [
+        "It does not make sense when you just want a smaller or sharper photo. The PNG will be larger and look the same as the JPG."
+      ]
+    },
+    {
+      "h2": "What to expect from the file",
+      "paragraphs": [
+        "The PNG has exactly the same width and height in pixels as your JPG. Every pixel is copied as it is, including any blockiness the JPG already had. Because PNG stores every pixel without loss, a photo often ends up several times the size of its JPG. Simple graphics with flat colours grow much less.",
+        "The new file is drawn fresh from the pixels, so camera details stored in the JPG, such as the camera model or GPS location, are not carried over. The file name ends in _converted.png."
+      ],
+      "table": {
+        "headers": ["You want", "Best choice"],
+        "rows": [
+          ["Lossless copy for editing", "PNG (this page)"],
+          ["Smaller photo for the web", "JPG to WebP"],
+          ["Smaller photo under a KB limit", "Image compressor"],
+          ["Transparent background", "Remove it in an editor, then save as PNG"]
+        ]
+      }
+    }
+  ],
   "faq": {
     "h2": "JPG to PNG: common questions",
     "items": [
@@ -68,13 +86,40 @@
         "a": "JPG throws away detail to save space; PNG keeps every pixel. For photos that usually makes the PNG several times larger."
       },
       {
+        "q": "Does converting to PNG make the background transparent?",
+        "a": "No. A JPG has no transparency, so the PNG has the same solid background. You need an editor to remove the background."
+      },
+      {
         "q": "Can I convert several JPGs at once?",
-        "a": "Yes. Select or drop multiple files. One file downloads directly; several download together as a ZIP."
+        "a": "Yes. Select or drop multiple files. One file downloads directly; several download together as a ZIP. Each file can be up to 20 MB."
+      },
+      {
+        "q": "Can I convert PNG back to JPG?",
+        "a": "Yes. Choose JPEG in the Convert To menu, or use the WebP to JPG page, which accepts PNG files too. Transparent areas become white in a JPG."
+      },
+      {
+        "q": "Is JPEG the same as JPG?",
+        "a": "Yes. They are two names for the same format. Both .jpg and .jpeg files work here."
+      },
+      {
+        "q": "Does it work on iPhone and Android?",
+        "a": "Yes, in the phone's browser. iPhone photos in HEIC format are not accepted; set Camera > Formats to Most Compatible to take photos as JPG."
       },
       {
         "q": "Are my images uploaded?",
-        "a": "No. The conversion runs in your browser using the HTML canvas, so files never leave your device."
+        "a": "No. The conversion runs in your browser using the HTML canvas, so files never leave your device. No account, no watermark."
       }
+    ]
+  },
+  "related_tools": {
+    "h2": "Other converters and tools",
+    "links": [
+      { "label": "JPG to WebP", "href": "/jpeg-to-webp", "text": "Smaller files for websites." },
+      { "label": "PNG to WebP", "href": "/png-to-webp", "text": "Shrink PNGs and keep transparency." },
+      { "label": "WebP to PNG", "href": "/webp-to-png", "text": "Open WebP images in any editor." },
+      { "label": "WebP to JPG", "href": "/webp-to-jpeg", "text": "For forms that only take JPG." },
+      { "label": "Compress image", "href": "/compress", "text": "Make photos smaller in KB." },
+      { "label": "Round corners", "href": "/round-corners", "text": "Rounded corners on a transparent PNG." }
     ]
   }
 }

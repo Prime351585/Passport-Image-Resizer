@@ -1,45 +1,33 @@
 {
-  "meta_title": "WebP to PNG Converter: Keep Transparency | Resize-It",
-  "meta_description": "Convert WebP to PNG and keep transparent backgrounds. Lossless PNG output for editing. Batch convert in your browser with no uploads.",
+  "meta_title": "WebP to PNG Converter: Keep Transparency, Free | Resize-It",
+  "meta_description": "Convert WebP to PNG and keep transparent backgrounds. Open WebP images in any editor. Batch convert in your browser with a ZIP download. Nothing is uploaded.",
   "h1": "WebP to PNG Converter",
-  "subtitle": "Convert WebP images to PNG to edit them anywhere and keep transparent backgrounds. One file or a whole batch, processed on your own device.",
+  "subtitle": "Turn WebP images into PNG files that open in every editor, with transparent backgrounds kept. Convert one file or a batch in your browser, with no upload and no sign-up.",
   "tool_workspace": {
     "h2": "Convert WebP to PNG",
     "description": "Drop one or more WebP files below, then click Convert Image.",
     "features_list": [
+      "Keeps transparent backgrounds",
+      "Lossless PNG output",
       "Batch conversion with ZIP download",
-      "Runs in your browser: no uploads",
-      "Transparency kept",
-      "No sign-up, no watermark"
+      "Processed in your browser, never uploaded"
     ]
   },
   "requirements": {
     "h2": "WebP vs PNG: what changes",
     "intro": "PNG is supported by every editor and keeps transparency, so it is the safest format to convert a WebP into when you plan to edit it or need a transparent background.",
     "rows": [
-      {
-        "label": "Compression",
-        "value": "WebP: Lossy or lossless (this tool saves lossy WebP at 90% quality). PNG: Lossless: pixels are stored exactly."
-      },
-      {
-        "label": "Transparency",
-        "value": "WebP: Yes, including in lossy mode. PNG: Yes, full transparency."
-      },
-      {
-        "label": "Best for",
-        "value": "WebP: Images on websites, where smaller files load faster. PNG: Screenshots, logos, graphics with text or sharp edges, images that need a transparent background."
-      },
-      {
-        "label": "Compatibility",
-        "value": "WebP: All current browsers. Some older desktop software and some upload forms still reject WebP. PNG: Opens everywhere."
-      }
+      { "label": "Compression", "value": "WebP: lossy or lossless. PNG: lossless, pixels are stored exactly." },
+      { "label": "Transparency", "value": "WebP: yes. PNG: yes, full transparency." },
+      { "label": "Best for", "value": "WebP: images on websites, where smaller files load faster. PNG: editing, screenshots, logos and graphics that need a transparent background." },
+      { "label": "Compatibility", "value": "WebP: all current browsers; some older software and some upload forms reject it. PNG: opens everywhere." }
     ],
     "notes_h3": "Before you convert WebP to PNG",
     "notes": [
       "Transparency is kept: transparent areas in the WebP stay transparent in the PNG.",
       "The PNG is usually larger than the WebP, because PNG is lossless.",
       "Converting does not restore detail lost when the WebP was created, but further edits will not reduce quality.",
-      "Animated WebP files are converted as a single still image (the first frame)."
+      "Animated WebP files are converted as a single still image."
     ],
     "sources_label": "",
     "sources": [],
@@ -48,33 +36,83 @@
   "how_to": {
     "title": "How to convert WebP to PNG",
     "step1_title": "1. Add your images",
-    "step1_text": "Select or drag in one or more WebP files. They are read in your browser, not uploaded.",
+    "step1_text": "Select, drag in or paste one or more WebP files, up to 20 MB each. They are read in your browser, not uploaded.",
     "step2_title": "2. Check the output format",
-    "step2_text": "PNG is already selected on this page. You can switch to another format if needed.",
+    "step2_text": "PNG is already selected on this page. You can switch to JPEG or WebP in the same menu.",
     "step3_title": "3. Convert",
-    "step3_text": "Click Convert Image. Each image is redrawn and saved in the new format on your device.",
+    "step3_text": "Click Convert Image. Each image is saved as a lossless PNG at the same width and height.",
     "step4_title": "4. Download",
     "step4_text": "A single image downloads directly; several images download together as a ZIP."
   },
+  "sections": [
+    {
+      "h2": "When to choose PNG over JPG",
+      "paragraphs": [
+        "Both PNG and JPG open almost everywhere, so the choice comes down to the image. Pick PNG when the WebP has a transparent background, such as a logo, sticker or product cut-out, or when you plan to edit the image and save it several times. Pick JPG when it is an ordinary photo you want to share or upload, because the file will be much smaller."
+      ],
+      "table": {
+        "headers": ["Your WebP is", "Convert to"],
+        "rows": [
+          ["A logo, icon or cut-out with a transparent background", "PNG (this page)"],
+          ["A screenshot or graphic you will edit", "PNG (this page)"],
+          ["An ordinary photo to share or upload", "JPG, using WebP to JPG"],
+          ["A photo that must stay small", "Keep the WebP, or compress it"]
+        ]
+      }
+    },
+    {
+      "h2": "What to expect",
+      "list": [
+        "The PNG has the same width and height as the WebP.",
+        "Files usually get bigger, sometimes much bigger for photos, because PNG stores every pixel exactly.",
+        "Any blur or blockiness already in the WebP stays. PNG simply stops further loss when you edit and save again.",
+        "Animated WebP files become a single still frame.",
+        "Camera details such as model and GPS location are not copied into the new file."
+      ]
+    }
+  ],
   "faq": {
     "h2": "WebP to PNG: common questions",
     "items": [
       {
         "q": "Does WebP to PNG keep transparency?",
-        "a": "Yes. PNG supports full transparency."
+        "a": "Yes. PNG supports full transparency, and transparent areas stay transparent."
       },
       {
         "q": "Why is the PNG larger?",
-        "a": "PNG stores every pixel exactly, while WebP usually uses compression. The bigger file is normal."
+        "a": "PNG stores every pixel exactly, while WebP usually uses lossy compression. The bigger file is normal."
+      },
+      {
+        "q": "Does converting improve quality?",
+        "a": "No. The PNG is an exact copy of what the WebP shows. It prevents further loss but cannot add detail."
+      },
+      {
+        "q": "Should I convert to PNG or JPG?",
+        "a": "PNG for transparent images and images you will edit. JPG for ordinary photos you want to share or upload, because it is much smaller."
+      },
+      {
+        "q": "What about animated WebP files?",
+        "a": "Only a single still frame is saved. Animation is not kept."
       },
       {
         "q": "Can I convert in bulk?",
-        "a": "Yes. Select several files and download a ZIP."
+        "a": "Yes. Select several files, up to 20 MB each, and download a ZIP."
       },
       {
         "q": "Are my files uploaded?",
-        "a": "No. Everything is processed in your browser."
+        "a": "No. Everything is processed in your browser. No account, no watermark."
       }
+    ]
+  },
+  "related_tools": {
+    "h2": "Other converters and tools",
+    "links": [
+      { "label": "WebP to JPG", "href": "/webp-to-jpeg", "text": "Smaller files for photos." },
+      { "label": "PNG to WebP", "href": "/png-to-webp", "text": "Go back to WebP for websites." },
+      { "label": "JPG to PNG", "href": "/jpeg-to-png", "text": "A lossless copy of a JPG." },
+      { "label": "Compress image", "href": "/compress", "text": "Shrink the result in KB." },
+      { "label": "Round corners", "href": "/round-corners", "text": "Add rounded, transparent corners." },
+      { "label": "Crop image", "href": "/crop", "text": "Trim the image after converting." }
     ]
   }
 }

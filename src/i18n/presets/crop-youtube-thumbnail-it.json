@@ -2,11 +2,11 @@
   "meta_title": "Ritaglia immagini YouTube gratuito | Ritaglia in formato quadrato 16:9 online",
   "meta_description": "Ritaglia istantaneamente le immagini online per adattarle alle proporzioni ufficiali di YouTube (16:9). Ritaglio privato al 100% basato su browser con perdita di qualità pari a zero.",
   "h1": "Ritaglia immagini YouTube gratuito",
-  "subtitle": "Ritaglia perfettamente le foto per YouTube. Ritaglia istantaneamente a 1280x720 pixel esatti (16:9) senza caricamenti sul server.",
+  "subtitle": "Ritaglia perfettamente le foto per YouTube. Ritaglia istantaneamente a 3840x2160 pixel esatti (16:9) senza caricamenti sul server.",
   "tool_workspace": {
     "h2": "Studio interattivo di ritaglio di YouTube",
     "description": "Carica il tuo file per allinearlo al riquadro di ritaglio ufficiale di YouTube (16:9). Elaborato localmente nel tuo browser.",
-    "spec_badge": "1280 x 720 pixel",
+    "spec_badge": "3840 x 2160 pixel",
     "spec_ratio": "Rapporto: 16:9"
   },
   "how_to": {
@@ -23,7 +23,7 @@
   "faq": {
     "h2": "Domande frequenti sul ritaglio di foto di YouTube",
     "q1": "Qual è la dimensione ufficiale dei post di YouTube?",
-    "a1": "Le dimensioni standard consigliate sono 1280x720 pixel, che corrispondono alle proporzioni 16:9.",
+    "a1": "Le dimensioni standard consigliate sono 3840x2160 pixel, che corrispondono alle proporzioni 16:9.",
     "q2": "Le mie foto vengono caricate?",
     "a2": "No. Lo strumento elabora la tua immagine lato client sul browser del tuo dispositivo, mantenendo i tuoi dati al sicuro."
   }

@@ -2,11 +2,11 @@
   "meta_title": "Kostenloser YouTube-Bildbeschnitt | Online auf 16:9 quadratisch zuschneiden",
   "meta_description": "Schneiden Sie Bilder sofort online zu, um sie an das offizielle YouTube-Seitenverhältnis (16:9) anzupassen. 100 % privates, browserbasiertes Zuschneiden ohne Qualitätsverlust.",
   "h1": "Kostenloser YouTube-Bildbeschneider",
-  "subtitle": "Fotos perfekt für YouTube zuschneiden. Schneiden Sie sofort und ohne Server-Uploads auf exakt 1280 x 720 Pixel (16:9) zu.",
+  "subtitle": "Fotos perfekt für YouTube zuschneiden. Schneiden Sie sofort und ohne Server-Uploads auf exakt 3840 x 2160 Pixel (16:9) zu.",
   "tool_workspace": {
     "h2": "Interaktives YouTube-Zuschneidestudio",
     "description": "Laden Sie Ihre Datei hoch, um sie an den offiziellen YouTube-Zuschnittrahmen (16:9) anzupassen. Lokal in Ihrem Browser verarbeitet.",
-    "spec_badge": "1280 x 720 Pixel",
+    "spec_badge": "3840 x 2160 Pixel",
     "spec_ratio": "Verhältnis: 16:9"
   },
   "how_to": {
@@ -23,7 +23,7 @@
   "faq": {
     "h2": "Häufig gestellte Fragen zum YouTube Photo Cropper",
     "q1": "Was ist die offizielle Größe für YouTube-Beiträge?",
-    "a1": "Die empfohlenen Standardabmessungen betragen 1280 x 720 Pixel, was dem Seitenverhältnis 16:9 entspricht.",
+    "a1": "Die empfohlenen Standardabmessungen betragen 3840 x 2160 Pixel, was dem Seitenverhältnis 16:9 entspricht.",
     "q2": "Werden meine Fotos hochgeladen?",
     "a2": "Nein. Das Tool verarbeitet Ihr Bild clientseitig im Browser Ihres Geräts und sorgt so für die Sicherheit Ihrer Daten."
   }

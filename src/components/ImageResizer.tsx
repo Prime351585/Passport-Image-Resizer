@@ -52,8 +52,12 @@ export function renderResized(img: HTMLImageElement, s: ResizeSettings, mime: Ou
   if (s.resizeMethod === 'fit') {
     const k = Math.min(tw / ow, th / oh);
     ctx.drawImage(img, (tw - ow * k) / 2, (th - oh * k) / 2, ow * k, oh * k);
+  } else if (s.resizeMethod === 'crop' && ow >= tw && oh >= th) {
+    // Cut a tw×th window from the centre at the original scale (no resampling).
+    ctx.drawImage(img, Math.round((ow - tw) / 2), Math.round((oh - th) / 2), tw, th, 0, 0, tw, th);
   } else if (s.resizeMethod === 'fill' || s.resizeMethod === 'crop') {
     // Cover the target and centre-crop the overflow (no distortion).
+    // "crop" lands here only when the image is smaller than the target.
     const k = Math.max(tw / ow, th / oh);
     const sw = tw / k, sh = th / k;
     ctx.drawImage(img, (ow - sw) / 2, (oh - sh) / 2, sw, sh, 0, 0, tw, th);
@@ -80,12 +84,12 @@ export function initialSettingsFor(w: number, h: number, preset?: ResizePreset):
 const RESIZE_PRESETS = {
   'instagram-post': { width: 1080, height: 1080, unit: 'px' as const, label: 'Instagram Post (Square)' },
   'instagram-story': { width: 1080, height: 1920, unit: 'px' as const, label: 'Instagram Story' },
-  'facebook-cover': { width: 1200, height: 630, unit: 'px' as const, label: 'Facebook Cover' },
+  'facebook-cover': { width: 851, height: 315, unit: 'px' as const, label: 'Facebook Cover' },
   'twitter-header': { width: 1500, height: 500, unit: 'px' as const, label: 'Twitter Header' },
-  'youtube-thumbnail': { width: 1280, height: 720, unit: 'px' as const, label: 'YouTube Thumbnail' },
+  'youtube-thumbnail': { width: 3840, height: 2160, unit: 'px' as const, label: 'YouTube Thumbnail' },
   'whatsapp-dp': { width: 640, height: 640, unit: 'px' as const, label: 'WhatsApp Profile' },
   'linkedin-post': { width: 1200, height: 627, unit: 'px' as const, label: 'LinkedIn Post' },
-  'pinterest-pin': { width: 735, height: 1102, unit: 'px' as const, label: 'Pinterest Pin' },
+  'pinterest-pin': { width: 1000, height: 1500, unit: 'px' as const, label: 'Pinterest Pin' },
   'web-banner': { width: 1920, height: 1080, unit: 'px' as const, label: 'Web Banner (Full HD)' },
   'profile-pic': { width: 400, height: 400, unit: 'px' as const, label: 'Profile Picture' }
 };
@@ -175,7 +179,8 @@ const ImageResizer: React.FC<ImageResizerProps> = ({
         width: preset.width,
         height: preset.height,
         unit: preset.unit,
-        maintainAspectRatio: false // Presets use exact dimensions
+        maintainAspectRatio: false, // Presets use exact dimensions...
+        resizeMethod: 'fill' // ...filled and centre-cropped, so photos are never stretched
       }));
     }
   }, []);
@@ -432,7 +437,7 @@ const ImageResizer: React.FC<ImageResizerProps> = ({
                 {settings.resizeMethod === 'exact' && '⚠️ Image will be stretched to exact dimensions'}
                 {settings.resizeMethod === 'fit' && '✓ Image will fit inside dimensions, maintaining aspect ratio'}
                 {settings.resizeMethod === 'fill' && '✓ Image will fill dimensions, may crop edges'}
-                {settings.resizeMethod === 'crop' && '✂️ Image will be cropped from center to fit dimensions'}
+                {settings.resizeMethod === 'crop' && '✂️ A window of this size is cut from the center without scaling (scaled up first if the image is smaller)'}
               </p>
             </div>
           </div>
